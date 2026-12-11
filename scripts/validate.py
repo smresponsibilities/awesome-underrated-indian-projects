@@ -1,6 +1,7 @@
 import json, re, sys
 from pathlib import Path
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,7 +31,7 @@ def validate(entries, config):
         for k in ('primary_source', 'affiliation_source'):
             if urlsplit(e[k]).scheme != 'https' or not urlsplit(e[k]).hostname:
                 raise ValueError('Missing evidence URL')
-        if date.fromisoformat(e['verified_on']) > date.today():
+        if date.fromisoformat(e['verified_on']) > datetime.now(ZoneInfo('Asia/Kolkata')).date():
             raise ValueError('Future verification date')
         if e['status'] not in ('documented', 'graduated'):
             raise ValueError('Unqualified status')
