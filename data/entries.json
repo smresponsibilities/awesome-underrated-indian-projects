@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Red",
+    "category": "Desktop software",
+    "url": "https://github.com/keshavbhatt/red",
+    "primary_source": "https://github.com/keshavbhatt/red",
+    "affiliation_source": "https://ktechpit.com/USS/public/index.php",
+    "affiliation_evidence": "Studio identifies itself as based in Kotdwara, Uttarakhand, India.",
+    "description": "Qt 6 desktop YouTube client with media-key integration, music and TV modes, and a download queue.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "license": "GPL-3.0",
+      "stars_at_admission": 87,
+      "stars_observed": 87,
+      "release": "v10.4.1",
+      "release_date": "2026-12-01",
+      "implementation": "README and source tree inspected; binary not executed"
+    }
+  }
+]
