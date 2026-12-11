@@ -17,5 +17,43 @@
       "release_date": "2026-12-01",
       "implementation": "README and source tree inspected; binary not executed"
     }
+  },
+  {
+    "name": "ClaudeClip",
+    "category": "Developer tools",
+    "url": "https://github.com/Abbhiishek/claudeclip",
+    "primary_source": "https://github.com/Abbhiishek/claudeclip",
+    "affiliation_source": "https://github.com/Abbhiishek",
+    "affiliation_evidence": "Profile README explicitly states Kolkata, India.",
+    "description": "Windows clipboard listener writes screenshots to PNG files and adds their paths as text while preserving the original clipboard image.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 1,
+      "stars_observed": 1,
+      "release": "v0.2.0",
+      "release_date": "2026-06-18",
+      "implementation": "README describes Win32 clipboard listener and Rust build; release exists; binary not run"
+    }
+  },
+  {
+    "name": "VarnamIME for macOS",
+    "category": "Desktop software",
+    "url": "https://github.com/varnamproject/varnam-macOS",
+    "primary_source": "https://github.com/varnamproject/varnam-macOS",
+    "affiliation_source": "https://indicproject.org/",
+    "affiliation_evidence": "Indic Project identifies Varnam as its Indian-language computing work; README identifies FOSS Hack 2021 origin.",
+    "description": "A macOS input method using Varnam's transliteration engine, a documented hard fork of Lipika with a different engine.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "license": "GPL-3.0",
+      "stars_at_admission": 16,
+      "stars_observed": 16,
+      "release": "v0.3",
+      "release_date": "2022-02-28",
+      "implementation": "Documented source build and release; last push 2023-11-14; current compatibility untested"
+    }
   }
 ]
