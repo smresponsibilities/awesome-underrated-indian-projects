@@ -1,0 +1,2362 @@
+{
+  "date": "2026-12-12",
+  "method": "GitHub repository search; results are unqualified and may include false positives. Profile results restricted to matching owner/repository name. Maintainer repositories excluded. Duplicates within this batch collapsed; reconcile with other queues before publication.",
+  "queries": [
+    {
+      "query": "topic:india stars:0..99 archived:false fork:false",
+      "returned": 100
+    },
+    {
+      "query": "India in:readme topic:open-source stars:0..99 archived:false",
+      "returned": 100
+    },
+    {
+      "query": "India in:readme topic:foss stars:0..99 archived:false",
+      "returned": 21
+    }
+  ],
+  "unique_leads": 212,
+  "records": [
+    {
+      "url": "https://github.com/abhisek2004/45-Days-Python-Development-Challenge",
+      "repository": "abhisek2004/45-Days-Python-Development-Challenge",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abhisek2004/62Days-CodeSprint-WebDev-Challenge",
+      "repository": "abhisek2004/62Days-CodeSprint-WebDev-Challenge",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abhisek2004/Dev-Elevate",
+      "repository": "abhisek2004/Dev-Elevate",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abinauv/dental-erp",
+      "repository": "abinauv/dental-erp",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/addypy/datagovindia",
+      "repository": "addypy/datagovindia",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Aftab48/Haemologix",
+      "repository": "Aftab48/Haemologix",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AION-Analytics-India/aion-indian-market-intelligence",
+      "repository": "AION-Analytics-India/aion-indian-market-intelligence",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aiwatchdogsindia/aiwatchdogs.in",
+      "repository": "aiwatchdogsindia/aiwatchdogs.in",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ajayraj5/bulki",
+      "repository": "ajayraj5/bulki",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "develop",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/akagr/finance-tools",
+      "repository": "akagr/finance-tools",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AkashPriyadarshii/exifdrop",
+      "repository": "AkashPriyadarshii/exifdrop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Akasxh/Terrain-Recognition",
+      "repository": "Akasxh/Terrain-Recognition",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/allswebtech/inregistry-registrars-whmcs-module",
+      "repository": "allswebtech/inregistry-registrars-whmcs-module",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Alnyz/spotifry",
+      "repository": "Alnyz/spotifry",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/amajaying/amajaying",
+      "repository": "amajaying/amajaying",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Aman9026/Predict-COVID-19",
+      "repository": "Aman9026/Predict-COVID-19",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/amazeyourself/m3u",
+      "repository": "amazeyourself/m3u",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ambakick/vriksha",
+      "repository": "ambakick/vriksha",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Amey-Thakur/COMPUTER-ENGINEERING",
+      "repository": "Amey-Thakur/COMPUTER-ENGINEERING",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anamritraj/livecovid.in-webapp",
+      "repository": "anamritraj/livecovid.in-webapp",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AnayDhawan/tourneyradar",
+      "repository": "AnayDhawan/tourneyradar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AninditaBasu/indica",
+      "repository": "AninditaBasu/indica",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ankithans/Covid-19-Tracker",
+      "repository": "ankithans/Covid-19-Tracker",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false",
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ankitjha67/JARVIS",
+      "repository": "ankitjha67/JARVIS",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AnojSKunte/career-ops-india",
+      "repository": "AnojSKunte/career-ops-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anshuthopsee/nse-oi-visualizer",
+      "repository": "anshuthopsee/nse-oi-visualizer",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AnubhavChaturvedi-GitHub/AnubhavChaturvedi-GitHub",
+      "repository": "AnubhavChaturvedi-GitHub/AnubhavChaturvedi-GitHub",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AshayK003/hackathon-problem-statements",
+      "repository": "AshayK003/hackathon-problem-statements",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/atharhive/niti",
+      "repository": "atharhive/niti",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AvinashDalvi89/virtual-photobooth",
+      "repository": "AvinashDalvi89/virtual-photobooth",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ayushcmd/atmos-grid",
+      "repository": "ayushcmd/atmos-grid",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ayushcmd/india-crime-analytics",
+      "repository": "ayushcmd/india-crime-analytics",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bagdeabhishek/prepare-india-tax-return",
+      "repository": "bagdeabhishek/prepare-india-tax-return",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Bansify/browser",
+      "repository": "Bansify/browser",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bhavishyaPlawat/ThunderLean",
+      "repository": "bhavishyaPlawat/ThunderLean",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bkoustoov-oss/openhomeo",
+      "repository": "bkoustoov-oss/openhomeo",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/breathe-OSS/breathe-ios",
+      "repository": "breathe-OSS/breathe-ios",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/captn3m0/india-isin-data",
+      "repository": "captn3m0/india-isin-data",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/captn3m0/sanskari-proxy",
+      "repository": "captn3m0/sanskari-proxy",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Centre-for-Information-Technology-India/upi-pg",
+      "repository": "Centre-for-Information-Technology-India/upi-pg",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/chethanyadav456/hyderabad-tech-events",
+      "repository": "chethanyadav456/hyderabad-tech-events",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/civictech-India/Indian-Law-Penal-Code-Json",
+      "repository": "civictech-India/Indian-Law-Penal-Code-Json",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/cocomantis/Hacktoberfest2024",
+      "repository": "cocomantis/Hacktoberfest2024",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/codeone-github/access",
+      "repository": "codeone-github/access",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ComplyEaze/bridge",
+      "repository": "ComplyEaze/bridge",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Coronasafe/life",
+      "repository": "Coronasafe/life",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/COVID19-SARS-CoV-2/web-covid-api",
+      "repository": "COVID19-SARS-CoV-2/web-covid-api",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DarkWorldCoder/market-mirror",
+      "repository": "DarkWorldCoder/market-mirror",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/datameet/indian_village_boundaries",
+      "repository": "datameet/indian_village_boundaries",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/datameet/PincodeBoundary",
+      "repository": "datameet/PincodeBoundary",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/datapartnership/covid-19",
+      "repository": "datapartnership/covid-19",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/deedy/cbse_schools_data",
+      "repository": "deedy/cbse_schools_data",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dev-AshishRanjan/Hello-World-starter-project",
+      "repository": "dev-AshishRanjan/Hello-World-starter-project",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "dev",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devag7/Indian-Option-MCP",
+      "repository": "devag7/Indian-Option-MCP",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Developer-RONNIE/BeyondFAANGM",
+      "repository": "Developer-RONNIE/BeyondFAANGM",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devspacemx/hacktoberfest-2020",
+      "repository": "devspacemx/hacktoberfest-2020",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DhananjayBhosale/Indian-Health-Insurance-Claim-Help",
+      "repository": "DhananjayBhosale/Indian-Health-Insurance-Claim-Help",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/divyanshu-rawat/Open-source-Conferences",
+      "repository": "divyanshu-rawat/Open-source-Conferences",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dsawithaditi/Hacktoberfest2025",
+      "repository": "dsawithaditi/Hacktoberfest2025",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ErrorxCode/EarAcuity",
+      "repository": "ErrorxCode/EarAcuity",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/EthicalAesthetic/riscv-learning-journal",
+      "repository": "EthicalAesthetic/riscv-learning-journal",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/faiz4sure/Vexil",
+      "repository": "faiz4sure/Vexil",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/feritzcan2/AutoJob",
+      "repository": "feritzcan2/AutoJob",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/festivitymishra/PyraDox",
+      "repository": "festivitymishra/PyraDox",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/folography/netafilter",
+      "repository": "folography/netafilter",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "gh-pages",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ForceGT/india-toll-plazas",
+      "repository": "ForceGT/india-toll-plazas",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/gdscigdtuw/DSC-HacktoberFest2021",
+      "repository": "gdscigdtuw/DSC-HacktoberFest2021",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Ghongha007/india-osint",
+      "repository": "Ghongha007/india-osint",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/gitcommitshow/awesome-fintech-india",
+      "repository": "gitcommitshow/awesome-fintech-india",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/grammerhub/tech-community-discords",
+      "repository": "grammerhub/tech-community-discords",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/HeatBlock/HeatBlock",
+      "repository": "HeatBlock/HeatBlock",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hemanth/bangalore-startups",
+      "repository": "hemanth/bangalore-startups",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/heyitsabhijeet/International-Debt-Statistics",
+      "repository": "heyitsabhijeet/International-Debt-Statistics",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/heysanjeevv/mws-charts",
+      "repository": "heysanjeevv/mws-charts",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hicodersofficial/learn-github-contribution",
+      "repository": "hicodersofficial/learn-github-contribution",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/HimanshuMohanty-Git24/RakshaQuant",
+      "repository": "HimanshuMohanty-Git24/RakshaQuant",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/IamRamgarhia/free-ai-watermark-remover",
+      "repository": "IamRamgarhia/free-ai-watermark-remover",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/iamtekson/awesome-geospatial-data-sources",
+      "repository": "iamtekson/awesome-geospatial-data-sources",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Iankitsinghak/HerFlow",
+      "repository": "Iankitsinghak/HerFlow",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/iharsh234/WebApp",
+      "repository": "iharsh234/WebApp",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/IIT-BHU-SPORTS-FEST/spardha-24",
+      "repository": "IIT-BHU-SPORTS-FEST/spardha-24",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ILUGD/ILUGD.github.io",
+      "repository": "ILUGD/ILUGD.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/imanishbarnwal/Events-And-Hackathons",
+      "repository": "imanishbarnwal/Events-And-Hackathons",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/imdevskp/covid-19-india-data",
+      "repository": "imdevskp/covid-19-india-data",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/imsoumya18/upsc_bot",
+      "repository": "imsoumya18/upsc_bot",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/in-rolls/electoral_rolls",
+      "repository": "in-rolls/electoral_rolls",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/indiainvestments/content",
+      "repository": "indiainvestments/content",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/indiavpn/indiavpn.github.io",
+      "repository": "indiavpn/indiavpn.github.io",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/InertExpert2911/Mutual-Fund-Data",
+      "repository": "InertExpert2911/Mutual-Fund-Data",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Infrasity-Labs/awesome-developer-conferences",
+      "repository": "Infrasity-Labs/awesome-developer-conferences",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Infrasity-Labs/developer-marketing-jobs",
+      "repository": "Infrasity-Labs/developer-marketing-jobs",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/IOSD/IOSD-BPIT-Hacktoberfest-2022",
+      "repository": "IOSD/IOSD-BPIT-Hacktoberfest-2022",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/IPTVmine-org/IPTVmine",
+      "repository": "IPTVmine-org/IPTVmine",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/itxshakil/laravel-fast2sms",
+      "repository": "itxshakil/laravel-fast2sms",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Itz-Agasta/Atlas",
+      "repository": "Itz-Agasta/Atlas",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Jay-Lokhande/oss-programs-and-hackathons",
+      "repository": "Jay-Lokhande/oss-programs-and-hackathons",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/JDhruv14/tatva",
+      "repository": "JDhruv14/tatva",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/justkamal07/fosshack25",
+      "repository": "justkamal07/fosshack25",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kamerk22/hacktoberfest2018",
+      "repository": "kamerk22/hacktoberfest2018",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/knewnothing-git/gpusion-driver",
+      "repository": "knewnothing-git/gpusion-driver",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/koushik369mondal/WanderLust",
+      "repository": "koushik369mondal/WanderLust",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/krishna-build/claude-coach-kit",
+      "repository": "krishna-build/claude-coach-kit",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/krishnakuruvadi/portfoliomanager",
+      "repository": "krishnakuruvadi/portfoliomanager",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kyra-labs/pingogram-android",
+      "repository": "kyra-labs/pingogram-android",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/LarytheLord/open-permit",
+      "repository": "LarytheLord/open-permit",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/lexifina/india-law",
+      "repository": "lexifina/india-law",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/LiamGuedes/iOS-Interview-Challenges",
+      "repository": "LiamGuedes/iOS-Interview-Challenges",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Loopin-city/loopin-city",
+      "repository": "Loopin-city/loopin-city",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/luckybajaj22031996/pm-ba-claude-skills",
+      "repository": "luckybajaj22031996/pm-ba-claude-skills",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/lukeocodes/dev-hearts",
+      "repository": "lukeocodes/dev-hearts",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/M-SRIKAR-VARDHAN/MAX-Desktop-Companion",
+      "repository": "M-SRIKAR-VARDHAN/MAX-Desktop-Companion",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/manasdutta04/vayura",
+      "repository": "manasdutta04/vayura",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ManavMehta-Official/SkyClub",
+      "repository": "ManavMehta-Official/SkyClub",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mastermunj/format-utils",
+      "repository": "mastermunj/format-utils",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/meaviral17/MentalMend",
+      "repository": "meaviral17/MentalMend",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MFOSSociety/Hacktoberfest",
+      "repository": "MFOSSociety/Hacktoberfest",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ML-AI-Community/ml-ai",
+      "repository": "ML-AI-Community/ml-ai",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MohdTalib0/OpenFishh",
+      "repository": "MohdTalib0/OpenFishh",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mohitraj8503/Nyaya-Setu",
+      "repository": "mohitraj8503/Nyaya-Setu",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MryashAditya007/Hacktoberfest2023",
+      "repository": "MryashAditya007/Hacktoberfest2023",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MTalhaofc/HacktoberFest-2024",
+      "repository": "MTalhaofc/HacktoberFest-2024",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mukilankarthik/claude-architect-guide-india",
+      "repository": "mukilankarthik/claude-architect-guide-india",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NayakwadiS/NSE-Neuron",
+      "repository": "NayakwadiS/NSE-Neuron",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NidheeshJain/itr-prep-skill",
+      "repository": "NidheeshJain/itr-prep-skill",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
+      "repository": "nikhilb2/simple-invoicing-free-gst-billing-software",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nyaayaIN/laws-of-india",
+      "repository": "nyaayaIN/laws-of-india",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/OmdenaAI/omdena-bhopal-water-quality-monitoring",
+      "repository": "OmdenaAI/omdena-bhopal-water-quality-monitoring",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/OPCODE-Open-Spring-Fest/nyayseva",
+      "repository": "OPCODE-Open-Spring-Fest/nyayseva",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/openwickhq/OpenWick",
+      "repository": "openwickhq/OpenWick",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/optionxi/optionxi-flutter-community",
+      "repository": "optionxi/optionxi-flutter-community",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false",
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/optionxi/optionxi-webapp-community",
+      "repository": "optionxi/optionxi-webapp-community",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Orenda-Project/rumi-platform",
+      "repository": "Orenda-Project/rumi-platform",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PARINetwork/pari",
+      "repository": "PARINetwork/pari",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PayrollFlow/get-paid-internationally",
+      "repository": "PayrollFlow/get-paid-internationally",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/phravins/QuantumBilling",
+      "repository": "phravins/QuantumBilling",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false",
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Posnic/POS",
+      "repository": "Posnic/POS",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "develop",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pranavkay/speedrun-india-grants",
+      "repository": "pranavkay/speedrun-india-grants",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false",
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pranaykotas/parliamentwatch",
+      "repository": "pranaykotas/parliamentwatch",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PrasadG193/covaccine-notifier",
+      "repository": "PrasadG193/covaccine-notifier",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pratapvardhan/NFHS-5",
+      "repository": "pratapvardhan/NFHS-5",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pratapvardhan/rural-facilities-pmgsy",
+      "repository": "pratapvardhan/rural-facilities-pmgsy",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prathimacode-hub/prathimacode-hub",
+      "repository": "prathimacode-hub/prathimacode-hub",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pravj/ospi",
+      "repository": "pravj/ospi",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false",
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PrinceSumberia/covid-19-tracker",
+      "repository": "PrinceSumberia/covid-19-tracker",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pritam-ravani/pckt",
+      "repository": "pritam-ravani/pckt",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Pujo-Atlas-Kolkata/PujoAtlasKol-Web",
+      "repository": "Pujo-Atlas-Kolkata/PujoAtlasKol-Web",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "dev",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/qtecsolution/AI-Content-Image-Generator-SaaS",
+      "repository": "qtecsolution/AI-Content-Image-Generator-SaaS",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rack0911/digital-swaraj",
+      "repository": "rack0911/digital-swaraj",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/raghavpatnecha/smartmirror",
+      "repository": "raghavpatnecha/smartmirror",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rajendra7169/blazify-desktop",
+      "repository": "rajendra7169/blazify-desktop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Rakesh9100/Eventica",
+      "repository": "Rakesh9100/Eventica",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Raktim94/nodedr-pos",
+      "repository": "Raktim94/nodedr-pos",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Raktim94/rechvix",
+      "repository": "Raktim94/rechvix",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ramSeraph/opendata",
+      "repository": "ramSeraph/opendata",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RatLoopz/sahidawa-india",
+      "repository": "RatLoopz/sahidawa-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/recurso-dev/recurso",
+      "repository": "recurso-dev/recurso",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/riju951/AI-Traffic-System",
+      "repository": "riju951/AI-Traffic-System",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rohitanil/cowin-slot-tracker",
+      "repository": "rohitanil/cowin-slot-tracker",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rohitinu6/StockCast",
+      "repository": "rohitinu6/StockCast",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rohitthink/freefile",
+      "repository": "rohitthink/freefile",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ronitgupta138/Bharat-Spatial-Engine",
+      "repository": "ronitgupta138/Bharat-Spatial-Engine",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rsquaredacademy/nse2r",
+      "repository": "rsquaredacademy/nse2r",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rtdtwo/india-weather-rest",
+      "repository": "rtdtwo/india-weather-rest",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false",
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rubyconfindia/2019",
+      "repository": "rubyconfindia/2019",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RupeeFund/RupeeFund",
+      "repository": "RupeeFund/RupeeFund",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false",
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sab99r/Indian-States-And-Districts",
+      "repository": "sab99r/Indian-States-And-Districts",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Santhosh-zeta/ColdGuard",
+      "repository": "Santhosh-zeta/ColdGuard",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sarthakpranesh/Covid19",
+      "repository": "sarthakpranesh/Covid19",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/saurabh1e/pos",
+      "repository": "saurabh1e/pos",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SDNNetSim/FUSION",
+      "repository": "SDNNetSim/FUSION",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sevendyne/sevendyne_hrms",
+      "repository": "sevendyne/sevendyne_hrms",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shaktihq/shakti",
+      "repository": "shaktihq/shakti",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shashwat-CODING/Muzo",
+      "repository": "Shashwat-CODING/Muzo",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shruti49/Hacktoberfest2021_beginners",
+      "repository": "shruti49/Hacktoberfest2021_beginners",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shubhransh-gupta/courier-city",
+      "repository": "shubhransh-gupta/courier-city",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Skopaq-AI/skopaqtrader",
+      "repository": "Skopaq-AI/skopaqtrader",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/souravdutt/donation",
+      "repository": "souravdutt/donation",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Star-Trowa/StarBookOrbit",
+      "repository": "Star-Trowa/StarBookOrbit",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/state-of-foss/state-of-foss.github.io",
+      "repository": "state-of-foss/state-of-foss.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false",
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/StudentSuite/awesome-student-resources",
+      "repository": "StudentSuite/awesome-student-resources",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false",
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/StudentSuite/StudyMap",
+      "repository": "StudentSuite/StudyMap",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sumn2u/baghchal",
+      "repository": "sumn2u/baghchal",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SumoLogic/sumologic-documentation",
+      "repository": "SumoLogic/sumologic-documentation",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/svenkatreddy/Ramayana_Book",
+      "repository": "svenkatreddy/Ramayana_Book",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SYMMKA/sih2020",
+      "repository": "SYMMKA/sih2020",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/tahur/slate",
+      "repository": "tahur/slate",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/TanayHingane/india-faker",
+      "repository": "TanayHingane/india-faker",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/tattle-made/Uli",
+      "repository": "tattle-made/Uli",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Technocrats-nitw/HacktoberFest",
+      "repository": "Technocrats-nitw/HacktoberFest",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/TechPrimers/spent",
+      "repository": "TechPrimers/spent",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thenfks/FKvim",
+      "repository": "thenfks/FKvim",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/udit-001/india-maps-data",
+      "repository": "udit-001/india-maps-data",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/urbanmorph/geodata",
+      "repository": "urbanmorph/geodata",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/utkarshohm/mf-nav-data",
+      "repository": "utkarshohm/mf-nav-data",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/utkarshohm/mf-platform-bse",
+      "repository": "utkarshohm/mf-platform-bse",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/VAIBHAVBABELE/vaibhavbabele.github.io",
+      "repository": "VAIBHAVBABELE/vaibhavbabele.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/varghesejose2020/debconf",
+      "repository": "varghesejose2020/debconf",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vedantchalke36/sih-2026-problem-statements",
+      "repository": "vedantchalke36/sih-2026-problem-statements",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vinitshahdeo/Map-of-India",
+      "repository": "vinitshahdeo/Map-of-India",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vinitshahdeo/vinitshahdeo",
+      "repository": "vinitshahdeo/vinitshahdeo",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vipulgupta2048/talkswith2048",
+      "repository": "vipulgupta2048/talkswith2048",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Vishaal1409/safewalk",
+      "repository": "Vishaal1409/safewalk",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vjg28/diy-reachy-mini",
+      "repository": "vjg28/diy-reachy-mini",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Vonter/city-officials",
+      "repository": "Vonter/city-officials",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Vonter/india-aviation-traffic",
+      "repository": "Vonter/india-aviation-traffic",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/wbfoss/fossradar",
+      "repository": "wbfoss/fossradar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yashveeeeeeer/india-geodata",
+      "repository": "yashveeeeeeer/india-geodata",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Yogeshwaran73/bharat-utils",
+      "repository": "Yogeshwaran73/bharat-utils",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Yupcha/hr-tools",
+      "repository": "Yupcha/hr-tools",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zero8dotdev/avkash",
+      "repository": "zero8dotdev/avkash",
+      "status": "discovered",
+      "sources": [
+        "topic:india stars:0..99 archived:false fork:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zhravan/fosstrak-india",
+      "repository": "zhravan/fosstrak-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:foss stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zrqx/Router",
+      "repository": "zrqx/Router",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:open-source stars:0..99 archived:false"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    }
+  ]
+}

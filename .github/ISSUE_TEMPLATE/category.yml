@@ -1,0 +1,16 @@
+name: Suggest a category
+description: Suggest a category for this directory
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL or category
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Details and public evidence
+      description: Include the proposed category, source, affiliation and license where relevant. Disclose any relationship. Do not share personal information.
+    validations:
+      required: true
