@@ -98,9 +98,11 @@ def validate(entries, config):
             raise ValueError('Expected entry object')
         if not required <= e.keys():
             raise ValueError('Missing fields: ' + str(required - e.keys()))
+        if e.keys() - required - {'sources'}:
+            raise ValueError('Unexpected entry fields: ' + str(sorted(e.keys() - required - {'sources'})))
         if any(not valid_text(e[k]) for k in required - {'metadata'}):
             raise ValueError('Empty or invalid field')
-        if any(c in e['name'] for c in '[]<>') or '<' in e['description']:
+        if any(c in e['name'] or c in e['description'] for c in '[]<>\\`'):
             raise ValueError('Unsafe Markdown entry text')
         key, name = canonical(e['url']), identity(e['name'])
         if key in seen or name in names:
@@ -111,7 +113,7 @@ def validate(entries, config):
         for k in ('primary_source', 'affiliation_source'):
             safe_url(e[k])
         if 'sources' in e:
-            if not isinstance(e['sources'], list):
+            if not isinstance(e['sources'], list) or not e['sources']:
                 raise ValueError('Expected evidence source list')
             for url in e['sources']:
                 safe_url(url)
