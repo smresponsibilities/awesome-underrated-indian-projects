@@ -80,6 +80,16 @@ def canonical(url):
             path = path[:-4]
     return host + path
 
+def repository_root(url):
+    """Recognize exact GitHub repository roots only; never infer from subpages."""
+    p, host = safe_url(url)
+    if host != 'github.com':
+        return None
+    key = canonical('https://github.com' + p.path)
+    if re.fullmatch(r'github\.com/[a-z0-9-]+/[a-z0-9_.-]+', key):
+        return key
+    return None
+
 def identity(name):
     return ' '.join(unicodedata.normalize('NFKC', name).casefold().split())
 
@@ -91,7 +101,7 @@ def valid_text(value):
 def validate(entries, config):
     if not isinstance(entries, list):
         raise ValueError('Expected array of entries')
-    seen, names = set(), set()
+    seen, names, repositories = set(), set(), set()
     required = set(config['required_fields'])
     for e in entries:
         if not isinstance(e, dict):
@@ -113,6 +123,13 @@ def validate(entries, config):
             raise ValueError('Unknown category')
         for k in ('primary_source', 'affiliation_source'):
             safe_url(e[k])
+        if config['kind'] == 'underrated':
+            # A homepage and a repository URL may describe the same project.
+            # Distinct products in one monorepo need explicit policy review.
+            roots = {repository_root(e[k]) for k in ('url', 'primary_source')} - {None}
+            if roots & repositories:
+                raise ValueError('Duplicate primary repository requires review')
+            repositories.update(roots)
         if 'sources' in e:
             if not isinstance(e['sources'], list) or not e['sources']:
                 raise ValueError('Expected evidence source list')

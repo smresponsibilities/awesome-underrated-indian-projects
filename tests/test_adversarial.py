@@ -58,6 +58,40 @@ class AdversarialTests(unittest.TestCase):
         other=copy.deepcopy(self.entry)
         other.update(name='Other',url='https://GITHUB.com:443/Example/Fixture.git/')
         with self.assertRaises(ValueError): validate([self.entry,other],CONFIG)
+    def test_duplicate_primary_repository(self):
+        first = copy.deepcopy(self.entry)
+        first['url'] = 'https://one.example.org'
+        second = copy.deepcopy(first)
+        second.update(name='Other', url='https://two.example.org',
+                      primary_source='https://GITHUB.com:443/Example/Fixture.git/?ref=main')
+        with self.assertRaisesRegex(ValueError, 'Duplicate primary repository'):
+            validate([first, second], CONFIG)
+
+    def test_repository_cross_field_duplicate(self):
+        other = copy.deepcopy(self.entry)
+        other.update(name='Other', url='https://example.org/other')
+        self.entry['primary_source'] = 'https://example.org/source'
+        with self.assertRaisesRegex(ValueError, 'Duplicate primary repository'):
+            validate([self.entry, other], CONFIG)
+
+    def test_distinct_repository_roots(self):
+        other = copy.deepcopy(self.entry)
+        other.update(name='Other', url='https://example.org/other',
+                     primary_source='https://github.com/example/other')
+        self.assertEqual(validate([self.entry, other], CONFIG), 2)
+
+    def test_subpage_not_inferred_as_repository_identity(self):
+        other = copy.deepcopy(self.entry)
+        other.update(name='Other', url='https://example.org/other',
+                     primary_source='https://github.com/example/fixture/tree/main/other')
+        self.assertEqual(validate([self.entry, other], CONFIG), 2)
+
+    def test_nonproject_kind_keeps_existing_identity_policy(self):
+        other = copy.deepcopy(self.entry)
+        other.update(name='Other', url='https://example.org/other')
+        config = dict(CONFIG, kind='portfolio')
+        self.assertEqual(validate([self.entry, other], config), 2)
+
     def test_unicode_identity(self):
         other=copy.deepcopy(self.entry)
         other.update(name=' Ｆixture ',url='https://example.org/other')
