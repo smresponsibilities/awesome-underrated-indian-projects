@@ -1,6 +1,14 @@
 import argparse
 from validate import ROOT, load, validate
 
+def literal_text(value):
+    """Escape inline syntax; validation separately rejects notification/link patterns."""
+    return ''.join('\\' + ch if ch in "\\`*_{}[]<>~|!&$#" else ch for ch in value)
+
+def link_destination(url):
+    # Preserve literal ampersands through Markdown entity decoding.
+    return url.replace('&', '&amp;')
+
 def render(entries, config):
     validate(entries, config)
     lines = ['# ' + config['title'], '', config['purpose'], '',
@@ -11,7 +19,7 @@ def render(entries, config):
             continue
         lines += ['## ' + cat, '']
         for e in group:
-            lines.append('- [' + e['name'] + '](' + e['url'] + ') — ' + e['description'] + ' [Evidence](' + e['affiliation_source'] + ').')
+            lines.append('- [' + literal_text(e['name']) + '](' + link_destination(e['url']) + ') — ' + literal_text(e['description']) + ' [Evidence](' + link_destination(e['affiliation_source']) + ').')
         lines.append('')
     if not entries:
         lines += ['No entries have cleared all admission gates yet. This is a review branch, not a launch-ready directory.', '']

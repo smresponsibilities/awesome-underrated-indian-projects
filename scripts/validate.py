@@ -102,8 +102,9 @@ def validate(entries, config):
             raise ValueError('Unexpected entry fields: ' + str(sorted(e.keys() - required - {'sources'})))
         if any(not valid_text(e[k]) for k in required - {'metadata'}):
             raise ValueError('Empty or invalid field')
-        if any(c in e['name'] or c in e['description'] for c in '[]<>\\`'):
-            raise ValueError('Unsafe Markdown entry text')
+        if any(re.search(r'@|#\d|https?://|www\.', e[k], re.IGNORECASE)
+               for k in ('name', 'description')):
+            raise ValueError('Unreviewed link or notification-like entry text')
         key, name = canonical(e['url']), identity(e['name'])
         if key in seen or name in names:
             raise ValueError('Duplicate URL or identity: ' + e['name'])
