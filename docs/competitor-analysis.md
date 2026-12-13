@@ -45,3 +45,23 @@ Nine additional resources inspected; five via authenticated GitHub metadata and 
 | [Good First Issue](https://www.goodfirstissue.org/for-maintainers) | n/a | Indexes public repositories and issues; prioritizes active maintenance and actionable issue context | Useful contributor-readiness dimension, not low-star or India eligibility proof |
 
 GitHub observations: checked 2026-12-13; stars above are stars on comparator repositories, not listed projects or traffic counts. Original register had four resource rows; these nine bring the register to 13 resource rows (including adjacent discovery resources), short of the 20-inspection pre-launch target. No complete live listing counts, runtime tests, or exhaustive competitor coverage claimed. India's FOSS event showcases are another discovery source: [IndiaFOSS 2024 booths](https://www.fossunited.org/indiafoss/2024/booths), [2025 booths](https://fossunited.org/indiafoss/2025/booths). Do not import entire event or grant lists. No paid services, mandatory badges, submissions, tags or contacts authorized by this analysis.
+
+## 2026-12-13 — Product identity and review policies (batch 39)
+
+Seven further published policy/methodology pages examined. These are comparison resources, including adjacent discovery services, not seven direct India-specific competitors. No listing content copied.
+
+| Resource | Published policy observation | Directory implication |
+|---|---|---|
+| [FindOpenSource.dev](https://findopensource.dev/submit) | At least 100 stars; recent commits within six months; manual review | Direct threshold contrast: our under-100 admission covers an earlier lifecycle |
+| [FOSS Index](https://fossindex.org/submit/) | At least 90 days old, updated within six months, FOSS-only; asks for edition and telemetry disclosure | Track edition-specific licensing and dependencies; do not imply a hosted service is independent software |
+| [Valters IT Projects](https://www.valtersit.com/it-projects/it-submission-terms-v4/) | Maintainer-only opt-in, mandatory badge, explicit cross-host ownership confirmation; 92-day activity window | Repository migration needs evidence; no mandatory badge, automated submissions or maintainer contact |
+| [Linux Association of Canada OSS Library](https://linuxassociation.ca/library-guidelines.php) | Public repository and OSI license; separate Canadian category; distinct verification/archived statuses | Geographic affiliation, source review and maintenance are separate evidence; no runtime certification inferred |
+| [OpenSourceStack](https://opensourcestack.ink/methodology) | Quarterly review, documented removal criteria, separates editorial review from production use | Record verification depth and re-review dates rather than unsupported security scores |
+| [AlternativeTo](https://alternativeto.net/faq/) | Normally combines editions of a product, allows materially different use cases as exceptions; paid review does not buy rank | Product-family review should be distinct from repository-root matching; never automatically merge monorepo products |
+| [Up For Grabs](https://up-for-grabs.net/) | Curated newcomer tasks; encourages reading project guidelines and running locally | Contributor readiness is separate from project eligibility; no external task claims or contacts |
+
+Register arithmetic: 13 prior resource rows + 7 new distinct resources = 20 resource rows. This meets the numerical comparison target only, not an exhaustive market, live listing-count or launch-readiness audit. Source pages were read on 2026-12-13; operator claims are not independently certified. LibHunt about page was inaccessible and is not counted. No star or traffic figures inferred.
+
+### Identity review rule (proposal, not implemented)
+
+Keep exact repository-root duplicate validation as a hard gate. Treat repository moves, multiple hosting platforms, editions, ports and monorepo products as manual review cases. Evidence may include stable forge repository IDs for same-host moves, official migration statements, linked release/package identifiers and maintainer-authored documentation. A redirect, name match or shared owner alone is not enough. Preserve source provenance and require explicit approval before changing catalog entries. No external modifications or submissions.
