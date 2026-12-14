@@ -54,7 +54,7 @@ jobs:
               print(json.dumps(record, sort_keys=True), flush=True)
           for binary, sidecar in [("pingogram-2.7.0-arm64-v8a.apk", "SHA256SUMS.txt"), ("BansifyBrowser-v1.0.365-Release.apk", "BansifyBrowser-v1.0.365-Release.apk.sha256")]:
               target = next(r for r in results if r["asset"] == binary)
-              matches = [m.group(1).lower() for line in sidecars.get(sidecar, "").splitlines() if (m := re.fullmatch(r"([a-fA-F0-9]{64})\\s+\\*?(.+)", line.strip())) and m.group(2) == binary]
+              matches = [m.group(1).lower() for line in sidecars.get(sidecar, "").splitlines() if (m := re.fullmatch(r"([a-fA-F0-9]{64})\s+\*?(.+)", line.strip())) and m.group(2).removeprefix("./") == binary]
               ok = matches == [target.get("actual_sha256")] and target["match"]
               print(json.dumps({"sidecar": sidecar, "binary": binary, "match": ok}), flush=True)
               if not ok:
