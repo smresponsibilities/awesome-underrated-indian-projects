@@ -5,102 +5,87 @@ on:
       - '.github/workflows/candidate-artifact-evidence.yml'
 permissions: {}
 jobs:
-  read-only-release-evidence:
+  historical-release-evidence:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 12
     steps:
-      - name: Verify pinned release bytes and inspect signatures without installation
+      - name: Inspect pinned historical signatures and license notices
         shell: bash
         run: |
           python3 - <<'PY'
-          import hashlib, json, os, pathlib, re, shutil, stat, subprocess, tempfile, urllib.request, zipfile
+          import hashlib, json, os, pathlib, re, shutil, subprocess, tempfile, urllib.request, zipfile
           assets = [
-            ("allswebtech/inregistry-registrars-whmcs-module", "v2.1.0", "inregistry-whmcs-module-2.1.0.zip", 178691, "efc0898e236093b99a1a0faf27c99df03a06531b47020b1841a08bc2bdd34f2a"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-arm64-v8a-gms.apk", 52777521, "d89f5564d6837714939a59ca5bbef0b2d201f9e09046b09dc1e3527d6867ae5e"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-arm64-v8a.apk", 52611353, "8db9ded669fc73cebf7d1cab6a5c2ac981d713c5730f1ce235a564dacbaaeaf3"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-armeabi-v7a-gms.apk", 43988229, "4264dc4a5e758f17453a3b8b85c3d8b227c461a19fe49b6b89051eedfbe64f32"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-armeabi-v7a.apk", 43822057, "6ea9bc148d6fd73d755eaa0aceebfbc534727291a97d0605db1ff3de74c9980d"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-universal-gms.apk", 127507055, "8c403bc59bd0b36af8d5fc95359939c3d326eeedfdb841c99c4f4c1fa1d8244e"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-universal.apk", 127340891, "a8c310deb1f30144876902cd4efa5dc59af27a5b00c9b57b041c9b26908204ac"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-x86_64-gms.apk", 60331651, "852aa074287bd037446c5e8306a6f74f8e5045614607822649fec24b963faa7d"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-x86_64.apk", 60165487, "7e9368d36b6db4427f0b1a7e6d342a6b04daf2e12693b0d41d7c973da5c3cf22"),
-            ("kyra-labs/pingogram-android", "v2.7.0", "SHA256SUMS.txt", 782, "455a87dc2593968e5256115ee7051994243074dc487eebb770a319585f63ed6e"),
-            ("Bansify/browser", "v1.0.365", "BansifyBrowser-v1.0.365-Debug.apk", 198724784, "b7d10efe4e421bd2d4ea23573341778c28d6aaa4c95ce33bae815b7138893525"),
-            ("Bansify/browser", "v1.0.365", "BansifyBrowser-v1.0.365-Debug.apk.sha256", 100, "5144a5ccd477eb6e56f2987f60c04099b256c1a4117da447cd6af29a51d01f61"),
-            ("Bansify/browser", "v1.0.365", "BansifyBrowser-v1.0.365-Release.apk", 91606372, "a3e19aed283ecb1ee367c65ec995910656345adfe47b1bf0c45897aa0c234386"),
-            ("Bansify/browser", "v1.0.365", "BansifyBrowser-v1.0.365-Release.apk.sha256", 102, "c1281c743e29a69d74a9797c1d164aa972bce2d9f048cc0f025e8e15d0411cc7"),
+              ("kyra-labs/pingogram-android", "v2.5.1", "pingogram-2.5.1-arm64-v8a.apk", 53654142, "02cac2a3d1a05bdacb7bfa34a9e8daf09065ba1f730b8d0f9f538ba675c5cbd0", "c8a1ee3f743c606f6279f6db93d60c59a6864b4a700678fd703e0ed49fdf6b49"),
+              ("kyra-labs/pingogram-android", "v2.5.0", "pingogram-2.5.0-arm64-v8a.apk", 53654142, "690221bd3179c0701f32b57ab9ee255c20c6de3a4637a69770758806d89e9cfe", "c8a1ee3f743c606f6279f6db93d60c59a6864b4a700678fd703e0ed49fdf6b49"),
+              ("kyra-labs/pingogram-android", "v2.4.0", "pingogram-2.4.0-arm64-v8a.apk", 53697210, "ab3159b3bc1adf9ba777d0ec3cf597ec6101762aac80d94bf1090c2256acb03c", "c8a1ee3f743c606f6279f6db93d60c59a6864b4a700678fd703e0ed49fdf6b49"),
+              ("Bansify/browser", "v1.0.364", "BansifyBrowser-v1.0.364-Release.apk", 91602276, "02d7998f95c6161feb83fdd6f266dffd3157d98062b1249603835b687db203c5", "0db370e96738743108628c4b75c47e29124c06907aa983f0d8f559fc0e943baf"),
+              ("Bansify/browser", "v1.0.363", "BansifyBrowser-v1.0.363-Release.apk", 91598180, "11afc04a43909dfe976e7ec673f3565ec9b30f3dff5d92f1c89871505dca673c", "0db370e96738743108628c4b75c47e29124c06907aa983f0d8f559fc0e943baf"),
+              ("allswebtech/inregistry-registrars-whmcs-module", "v2.1.0", "inregistry-whmcs-module-2.1.0.zip", 178691, "efc0898e236093b99a1a0faf27c99df03a06531b47020b1841a08bc2bdd34f2a", None),
+              ("allswebtech/inregistry-registrars-whmcs-module", "v2.0.0", "inregistry-whmcs-module-2.0.0.zip", 162040, "7261343f4c480fd1d5d9e6c9cb9418bdcb3370bb1e268d3bfee94dbf8cf14fc9", None),
           ]
-          results = []
-          sidecars = {}
-          signatures = []
-          archive_checks = []
-          sidecar_checks = []
           sdk = pathlib.Path(os.environ.get("ANDROID_HOME", "/nonexistent"))
           tools = sorted(sdk.glob("build-tools/*/apksigner"), reverse=True)
-          apksigner = shutil.which("apksigner") or (str(tools[0]) if tools else None)
-          print("APK_SIGNER_AVAILABLE", bool(apksigner), flush=True)
-          with tempfile.TemporaryDirectory() as directory:
-              for repo, tag, name, size, expected in assets:
-                  record = dict(repo=repo, tag=tag, asset=name, expected_size=size, expected_sha256=expected)
-                  target = pathlib.Path(directory) / name
+          signer = shutil.which("apksigner") or (str(tools[0]) if tools else None)
+          records = []
+          with tempfile.TemporaryDirectory() as tmp:
+              for repo, tag, name, size, digest, cert in assets:
+                  result = dict(repo=repo, tag=tag, asset=name, hash_match=False)
+                  target = pathlib.Path(tmp) / name
                   try:
-                      req = urllib.request.Request(f"https://github.com/{repo}/releases/download/{tag}/{name}", headers={"User-Agent": "read-only-directory-evidence"})
                       h = hashlib.sha256()
                       count = 0
-                      with urllib.request.urlopen(req, timeout=45) as resp, target.open("wb") as out:
-                          if not resp.geturl().startswith("https://"):
-                              raise ValueError("non-HTTPS final URL")
-                          while True:
-                              chunk = resp.read(1024 * 1024)
-                              if not chunk:
-                                  break
+                      req = urllib.request.Request(f"https://github.com/{repo}/releases/download/{tag}/{name}", headers={"User-Agent": "directory-evidence"})
+                      with urllib.request.urlopen(req, timeout=45) as response, target.open("wb") as out:
+                          if not response.geturl().startswith("https://"):
+                              raise ValueError("non-HTTPS response")
+                          while chunk := response.read(1024*1024):
                               count += len(chunk)
                               if count > size:
-                                  raise ValueError("asset exceeded pinned size")
+                                  raise ValueError("size exceeded")
                               h.update(chunk)
                               out.write(chunk)
-                      actual = h.hexdigest()
-                      record.update(actual_size=count, actual_sha256=actual, match=count == size and actual == expected)
-                      if record["match"]:
-                          if name.endswith((".sha256", ".txt")) and size <= 4096:
-                              sidecars[name] = target.read_text(encoding="ascii")
-                          elif name.endswith(".apk"):
-                              signature = {"apk": name, "verified": False, "cert_sha256": []}
-                              if apksigner:
-                                  proc = subprocess.run([apksigner, "verify", "--verbose", "--print-certs", str(target)], capture_output=True, text=True, timeout=90)
-                                  signature.update(verified=proc.returncode == 0, cert_sha256=re.findall(r"certificate SHA-256 digest: ([a-fA-F0-9]+)", proc.stdout), schemes=[line.strip() for line in proc.stdout.splitlines() if line.startswith("Verified using")], returncode=proc.returncode)
-                              signatures.append(signature)
-                              print(json.dumps(signature, sort_keys=True), flush=True)
-                          elif name.endswith(".zip"):
-                              check = {"archive": name, "safe_structure": False}
-                              with zipfile.ZipFile(target) as z:
-                                  items = z.infolist()
-                                  paths = [x.filename for x in items]
-                                  total = sum(x.file_size for x in items)
-                                  safe = len(items) <= 1000 and total <= 32 * 1024 * 1024 and len(set(paths)) == len(paths)
-                                  safe = safe and all(not p.startswith(("/", "\\")) and "\\" not in p and not re.match(r"^[A-Za-z]:", p) and ".." not in pathlib.PurePosixPath(p).parts and not stat.S_ISLNK(x.external_attr >> 16) and not (x.flag_bits & 1) for p,x in zip(paths,items))
-                                  check.update(entries=len(items), uncompressed_bytes=total, php_files=sum(p.endswith(".php") for p in paths), license_paths=[p for p in paths if pathlib.PurePosixPath(p).name.lower().startswith("license")], safe_structure=safe, crc_pass=safe and z.testzip() is None)
-                              archive_checks.append(check)
-                              print(json.dumps(check, sort_keys=True), flush=True)
-                  except Exception as exc:
-                      record.update(match=False, error=type(exc).__name__ + ": " + str(exc)[:180])
+                      result.update(actual_size=count, actual_sha256=h.hexdigest(), hash_match=count==size and h.hexdigest()==digest)
+                      if not result["hash_match"]:
+                          raise ValueError("digest mismatch")
+                      if cert:
+                          if not signer:
+                              raise ValueError("apksigner unavailable")
+                          p = subprocess.run([signer,"verify","--print-certs",str(target)],capture_output=True,text=True,timeout=90)
+                          certs = re.findall(r"certificate SHA-256 digest: ([a-fA-F0-9]+)",p.stdout)
+                          result.update(signature_valid=p.returncode==0, cert_sha256=certs, matches_current=p.returncode==0 and certs==[cert])
+                      else:
+                          with zipfile.ZipFile(target) as z:
+                              members = z.infolist()
+                              if len(members)>1000 or sum(x.file_size for x in members)>32*1024*1024:
+                                  raise ValueError("archive bounds")
+                              names = [x.filename for x in members]
+                              if len(names)!=len(set(names)) or any(x.flag_bits & 1 for x in members):
+                                  raise ValueError("duplicate or encrypted archive member")
+                              copyright_files, permission_files, warranty_files, complete_files = [], [], [], []
+                              for m in members:
+                                  if m.is_dir() or m.file_size>2*1024*1024:
+                                      continue
+                                  content = z.read(m).decode("utf-8",errors="replace")
+                                  normalized = " ".join(content.lower().split())
+                                  # Strip common source comment prefixes for phrase matching.
+                                  normalized = " ".join(re.sub(r"(?m)^\s*(?:\*|//|#)\s?", "", content).lower().split())
+                                  copyright_present = bool(re.search(r"copyright\s*(?:\(c\)|©)?",normalized))
+                                  permission = "permission is hereby granted" in normalized and "free of charge" in normalized and "the above copyright notice" in normalized
+                                  warranty = "the software is provided" in normalized and "without warranty" in normalized
+                                  if copyright_present: copyright_files.append(m.filename)
+                                  if permission: permission_files.append(m.filename)
+                                  if warranty: warranty_files.append(m.filename)
+                                  if copyright_present and permission and warranty: complete_files.append(m.filename)
+                              result.update(entries=len(members), crc_pass=z.testzip() is None, filenames=names, copyright_files=copyright_files, permission_files=permission_files, warranty_files=warranty_files, mit_notice_phrase_matches=complete_files)
+                  except Exception as e:
+                      result["error"]=type(e).__name__+": "+str(e)[:180]
                   finally:
                       target.unlink(missing_ok=True)
-                  results.append(record)
-                  print(json.dumps(record, sort_keys=True), flush=True)
-              for target in results:
-                  binary = target["asset"]
-                  if not binary.endswith(".apk"):
-                      continue
-                  sidecar = "SHA256SUMS.txt" if target["repo"].startswith("kyra-labs/") else binary + ".sha256"
-                  matches = [m.group(1).lower() for line in sidecars.get(sidecar, "").splitlines() if (m := re.fullmatch(r"([a-fA-F0-9]{64})\s+\*?(.+)", line.strip())) and m.group(2).removeprefix("./") == binary]
-                  ok = matches == [target.get("actual_sha256")] and target["match"]
-                  sidecar_checks.append(ok)
-                  print(json.dumps({"sidecar": sidecar, "binary": binary, "match": ok}), flush=True)
-          print("PINNED_ASSETS_VERIFIED", sum(r["match"] for r in results), "/", len(assets))
-          print("SIDECAR_MATCHES", sum(sidecar_checks), "/ 10")
-          print("APK_SIGNATURES_VERIFIED", sum(s["verified"] and bool(s["cert_sha256"]) for s in signatures), "/ 10")
-          print("ZIP_STRUCTURE_CRC", sum(x["safe_structure"] and x.get("crc_pass",False) for x in archive_checks), "/ 1")
-          if not (len(results)==14 and all(r["match"] for r in results) and len(sidecar_checks)==10 and all(sidecar_checks) and len(signatures)==10 and all(s["verified"] and s["cert_sha256"] for s in signatures) and len(archive_checks)==1 and all(x["safe_structure"] and x.get("crc_pass",False) for x in archive_checks)):
+                  records.append(result)
+                  print(json.dumps(result,sort_keys=True),flush=True)
+          print("HISTORICAL_ASSET_HASHES",sum(r["hash_match"] for r in records),"/ 7")
+          print("HISTORICAL_CERT_CONTINUITY",sum(r.get("matches_current",False) for r in records),"/ 5")
+          print("ARCHIVE_NOTICE_SCAN",sum("mit_notice_phrase_matches" in r for r in records),"/ 2")
+          if not (all(r["hash_match"] and not r.get("error") for r in records) and sum(r.get("matches_current",False) for r in records)==5 and sum(r.get("crc_pass",False) for r in records)==2):
               raise SystemExit(1)
           PY
