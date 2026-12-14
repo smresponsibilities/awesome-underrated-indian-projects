@@ -5,87 +5,57 @@ on:
       - '.github/workflows/candidate-artifact-evidence.yml'
 permissions: {}
 jobs:
-  historical-release-evidence:
+  synthetic-source-evidence:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 5
     steps:
-      - name: Inspect pinned historical signatures and license notices
+      - name: Retrieve pinned reviewed source only
         shell: bash
         run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/faker-review"
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-time 30 --max-filesize 100000 -o "$RUNNER_TEMP/faker-review/index.js" https://raw.githubusercontent.com/TanayHingane/india-faker/41c8b9aa8cb43ef6df9efb41594028eff1f722ad/index.js
           python3 - <<'PY'
-          import hashlib, json, os, pathlib, re, shutil, subprocess, tempfile, urllib.request, zipfile
-          assets = [
-              ("kyra-labs/pingogram-android", "v2.5.1", "pingogram-2.5.1-arm64-v8a.apk", 53654142, "02cac2a3d1a05bdacb7bfa34a9e8daf09065ba1f730b8d0f9f538ba675c5cbd0", "c8a1ee3f743c606f6279f6db93d60c59a6864b4a700678fd703e0ed49fdf6b49"),
-              ("kyra-labs/pingogram-android", "v2.5.0", "pingogram-2.5.0-arm64-v8a.apk", 53654142, "690221bd3179c0701f32b57ab9ee255c20c6de3a4637a69770758806d89e9cfe", "c8a1ee3f743c606f6279f6db93d60c59a6864b4a700678fd703e0ed49fdf6b49"),
-              ("kyra-labs/pingogram-android", "v2.4.0", "pingogram-2.4.0-arm64-v8a.apk", 53697210, "ab3159b3bc1adf9ba777d0ec3cf597ec6101762aac80d94bf1090c2256acb03c", "c8a1ee3f743c606f6279f6db93d60c59a6864b4a700678fd703e0ed49fdf6b49"),
-              ("Bansify/browser", "v1.0.364", "BansifyBrowser-v1.0.364-Release.apk", 91602276, "02d7998f95c6161feb83fdd6f266dffd3157d98062b1249603835b687db203c5", "0db370e96738743108628c4b75c47e29124c06907aa983f0d8f559fc0e943baf"),
-              ("Bansify/browser", "v1.0.363", "BansifyBrowser-v1.0.363-Release.apk", 91598180, "11afc04a43909dfe976e7ec673f3565ec9b30f3dff5d92f1c89871505dca673c", "0db370e96738743108628c4b75c47e29124c06907aa983f0d8f559fc0e943baf"),
-              ("allswebtech/inregistry-registrars-whmcs-module", "v2.1.0", "inregistry-whmcs-module-2.1.0.zip", 178691, "efc0898e236093b99a1a0faf27c99df03a06531b47020b1841a08bc2bdd34f2a", None),
-              ("allswebtech/inregistry-registrars-whmcs-module", "v2.0.0", "inregistry-whmcs-module-2.0.0.zip", 162040, "7261343f4c480fd1d5d9e6c9cb9418bdcb3370bb1e268d3bfee94dbf8cf14fc9", None),
-          ]
-          sdk = pathlib.Path(os.environ.get("ANDROID_HOME", "/nonexistent"))
-          tools = sorted(sdk.glob("build-tools/*/apksigner"), reverse=True)
-          signer = shutil.which("apksigner") or (str(tools[0]) if tools else None)
-          records = []
-          with tempfile.TemporaryDirectory() as tmp:
-              for repo, tag, name, size, digest, cert in assets:
-                  result = dict(repo=repo, tag=tag, asset=name, hash_match=False)
-                  target = pathlib.Path(tmp) / name
-                  try:
-                      h = hashlib.sha256()
-                      count = 0
-                      req = urllib.request.Request(f"https://github.com/{repo}/releases/download/{tag}/{name}", headers={"User-Agent": "directory-evidence"})
-                      with urllib.request.urlopen(req, timeout=45) as response, target.open("wb") as out:
-                          if not response.geturl().startswith("https://"):
-                              raise ValueError("non-HTTPS response")
-                          while chunk := response.read(1024*1024):
-                              count += len(chunk)
-                              if count > size:
-                                  raise ValueError("size exceeded")
-                              h.update(chunk)
-                              out.write(chunk)
-                      result.update(actual_size=count, actual_sha256=h.hexdigest(), hash_match=count==size and h.hexdigest()==digest)
-                      if not result["hash_match"]:
-                          raise ValueError("digest mismatch")
-                      if cert:
-                          if not signer:
-                              raise ValueError("apksigner unavailable")
-                          p = subprocess.run([signer,"verify","--print-certs",str(target)],capture_output=True,text=True,timeout=90)
-                          certs = re.findall(r"certificate SHA-256 digest: ([a-fA-F0-9]+)",p.stdout)
-                          result.update(signature_valid=p.returncode==0, cert_sha256=certs, matches_current=p.returncode==0 and certs==[cert])
-                      else:
-                          with zipfile.ZipFile(target) as z:
-                              members = z.infolist()
-                              if len(members)>1000 or sum(x.file_size for x in members)>32*1024*1024:
-                                  raise ValueError("archive bounds")
-                              names = [x.filename for x in members]
-                              if len(names)!=len(set(names)) or any(x.flag_bits & 1 for x in members):
-                                  raise ValueError("duplicate or encrypted archive member")
-                              copyright_files, permission_files, warranty_files, complete_files = [], [], [], []
-                              for m in members:
-                                  if m.is_dir() or m.file_size>2*1024*1024:
-                                      continue
-                                  content = z.read(m).decode("utf-8",errors="replace")
-                                  normalized = " ".join(content.lower().split())
-                                  # Strip common source comment prefixes for phrase matching.
-                                  normalized = " ".join(re.sub(r"(?m)^\s*(?:\*|//|#)\s?", "", content).lower().split())
-                                  copyright_present = bool(re.search(r"copyright\s*(?:\(c\)|©)?",normalized))
-                                  permission = "permission is hereby granted" in normalized and "free of charge" in normalized and "the above copyright notice" in normalized
-                                  warranty = "the software is provided" in normalized and "without warranty" in normalized
-                                  if copyright_present: copyright_files.append(m.filename)
-                                  if permission: permission_files.append(m.filename)
-                                  if warranty: warranty_files.append(m.filename)
-                                  if copyright_present and permission and warranty: complete_files.append(m.filename)
-                              result.update(entries=len(members), crc_pass=z.testzip() is None, filenames=names, copyright_files=copyright_files, permission_files=permission_files, warranty_files=warranty_files, mit_notice_phrase_matches=complete_files)
-                  except Exception as e:
-                      result["error"]=type(e).__name__+": "+str(e)[:180]
-                  finally:
-                      target.unlink(missing_ok=True)
-                  records.append(result)
-                  print(json.dumps(result,sort_keys=True),flush=True)
-          print("HISTORICAL_ASSET_HASHES",sum(r["hash_match"] for r in records),"/ 7")
-          print("HISTORICAL_CERT_CONTINUITY",sum(r.get("matches_current",False) for r in records),"/ 5")
-          print("ARCHIVE_NOTICE_SCAN",sum("mit_notice_phrase_matches" in r for r in records),"/ 2")
-          if not (all(r["hash_match"] and not r.get("error") for r in records) and sum(r.get("matches_current",False) for r in records)==5 and sum(r.get("crc_pass",False) for r in records)==2):
-              raise SystemExit(1)
+          import hashlib, os, pathlib
+          data = (pathlib.Path(os.environ["RUNNER_TEMP"])/"faker-review/index.js").read_bytes()
+          assert hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()=="f61e924486df54b31aec3ff846226d7851901f4b"
+          print("PINNED_SOURCE_BLOB_MATCH true")
           PY
+      - name: Bounded synthetic non-identity tests in restricted VM
+        shell: bash
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP/faker-review"
+          node --max-old-space-size=64 <<'JS'
+          const vm = require('node:vm');
+          const fs = require('node:fs');
+          const source = fs.readFileSync('index.js','utf8');
+          const ctx = vm.createContext(Object.create(null), {codeGeneration:{strings:false,wasm:false}});
+          vm.runInContext('var module = {exports:{}};',ctx,{timeout:500});
+          vm.runInContext(source,ctx,{timeout:500});
+          const tests = [
+            ['exports', "['setSeed','clearSeed','generate','order','product','city','stateName','cityState'].every(k=>typeof module.exports[k]==='function')"],
+            ['seed reproducibility', "(()=>{const f=module.exports;f.setSeed(42);const a=JSON.stringify(f.generate('product',20));f.setSeed(42);return a===JSON.stringify(f.generate('product',20))})()"],
+            ['seed sequence advances', "(()=>{const f=module.exports;f.setSeed(42);return JSON.stringify(f.generate('product',20))!==JSON.stringify(f.generate('product',20))})()"],
+            ['seed difference', "(()=>{const f=module.exports;f.setSeed(1);const a=JSON.stringify(f.generate('product',20));f.setSeed(2);return a!==JSON.stringify(f.generate('product',20))})()"],
+            ['order arithmetic 100', "module.exports.generate('order',100).every(x=>x.totalAmount===x.price*x.quantity&&x.quantity>=1&&x.quantity<=3&&x.price>0)"],
+            ['product bounds 100', "module.exports.generate('product',100).every(x=>x.mrp>=x.price&&x.rating>=3&&x.rating<=5&&typeof x.inStock==='boolean'&&x.reviews>=5&&x.reviews<=9999)"],
+            ['state selection', "module.exports.generate('state',40).every(x=>typeof x==='string'&&x.length>0)"],
+            ['city selection', "module.exports.generate('city',40).every(x=>typeof x==='string'&&x.length>0)"],
+            ['case-insensitive type', "module.exports.generate('PRODUCT',3).length===3"],
+            ['unknown type refusal', "(()=>{try{module.exports.generate('nonexistent',1);return false}catch(e){return /Unknown type/.test(e.message)}})()"],
+            ['zero count returns empty', "module.exports.generate('product',0).length===0"],
+            ['negative count returns empty', "module.exports.generate('product',-1).length===0"],
+            ['prototype name refused', "(()=>{try{module.exports.generate('constructor',1);return false}catch(e){return true}})()"],
+            ['runtime globals absent', "typeof process==='undefined'&&typeof require==='undefined'&&typeof fetch==='undefined'"],
+          ];
+          let passed=0;
+          for(const [name,expr] of tests) {
+            let ok=false;
+            try {ok=vm.runInContext(expr,ctx,{timeout:500})===true;} catch(e) {}
+            console.log(JSON.stringify({test:name,pass:ok}));
+            if(ok) passed++;
+          }
+          console.log('SYNTHETIC_TESTS',passed,'/',tests.length);
+          if(passed!==tests.length) process.exitCode=1;
+          JS
