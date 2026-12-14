@@ -1,0 +1,65 @@
+name: Candidate artifact evidence (temporary pilot)
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/candidate-artifact-evidence.yml'
+permissions: {}
+jobs:
+  read-only-release-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify pinned release bytes without installation
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re, tempfile, urllib.request
+          assets = [
+            ("allswebtech/inregistry-registrars-whmcs-module", "v2.1.0", "inregistry-whmcs-module-2.1.0.zip", 178691, "efc0898e236093b99a1a0faf27c99df03a06531b47020b1841a08bc2bdd34f2a"),
+            ("kyra-labs/pingogram-android", "v2.7.0", "pingogram-2.7.0-arm64-v8a.apk", 52611353, "8db9ded669fc73cebf7d1cab6a5c2ac981d713c5730f1ce235a564dacbaaeaf3"),
+            ("kyra-labs/pingogram-android", "v2.7.0", "SHA256SUMS.txt", 782, "455a87dc2593968e5256115ee7051994243074dc487eebb770a319585f63ed6e"),
+            ("Bansify/browser", "v1.0.365", "BansifyBrowser-v1.0.365-Release.apk", 91606372, "a3e19aed283ecb1ee367c65ec995910656345adfe47b1bf0c45897aa0c234386"),
+            ("Bansify/browser", "v1.0.365", "BansifyBrowser-v1.0.365-Release.apk.sha256", 102, "c1281c743e29a69d74a9797c1d164aa972bce2d9f048cc0f025e8e15d0411cc7"),
+          ]
+          results = []
+          sidecars = {}
+          for repo, tag, name, size, expected in assets:
+              record = dict(repo=repo, tag=tag, asset=name, expected_size=size, expected_sha256=expected)
+              try:
+                  url = f"https://github.com/{repo}/releases/download/{tag}/{name}"
+                  req = urllib.request.Request(url, headers={"User-Agent": "read-only-directory-evidence"})
+                  h = hashlib.sha256()
+                  count = 0
+                  small = bytearray()
+                  with urllib.request.urlopen(req, timeout=45) as resp:
+                      if not resp.geturl().startswith("https://"):
+                          raise ValueError("non-HTTPS final URL")
+                      while True:
+                          chunk = resp.read(1024 * 1024)
+                          if not chunk:
+                              break
+                          count += len(chunk)
+                          if count > size:
+                              raise ValueError("asset exceeded pinned size")
+                          h.update(chunk)
+                          if size <= 4096:
+                              small.extend(chunk)
+                  actual = h.hexdigest()
+                  record.update(actual_size=count, actual_sha256=actual, match=count == size and actual == expected)
+                  if record["match"] and size <= 4096:
+                      sidecars[name] = small.decode("ascii")
+              except Exception as exc:
+                  record.update(match=False, error=type(exc).__name__ + ": " + str(exc)[:180])
+              results.append(record)
+              print(json.dumps(record, sort_keys=True), flush=True)
+          for binary, sidecar in [("pingogram-2.7.0-arm64-v8a.apk", "SHA256SUMS.txt"), ("BansifyBrowser-v1.0.365-Release.apk", "BansifyBrowser-v1.0.365-Release.apk.sha256")]:
+              target = next(r for r in results if r["asset"] == binary)
+              matches = [m.group(1).lower() for line in sidecars.get(sidecar, "").splitlines() if (m := re.fullmatch(r"([a-fA-F0-9]{64})\\s+\\*?(.+)", line.strip())) and m.group(2) == binary]
+              ok = matches == [target.get("actual_sha256")] and target["match"]
+              print(json.dumps({"sidecar": sidecar, "binary": binary, "match": ok}), flush=True)
+              if not ok:
+                  results.append({"match": False})
+          print("PINNED_ASSETS_VERIFIED", sum(r["match"] for r in results[:len(assets)]), "/", len(assets))
+          if not all(r["match"] for r in results):
+              raise SystemExit(1)
+          PY
