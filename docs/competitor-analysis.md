@@ -65,3 +65,14 @@ Register arithmetic: 13 prior resource rows + 7 new distinct resources = 20 reso
 ### Identity review rule (proposal, not implemented)
 
 Keep exact repository-root duplicate validation as a hard gate. Treat repository moves, multiple hosting platforms, editions, ports and monorepo products as manual review cases. Evidence may include stable forge repository IDs for same-host moves, official migration statements, linked release/package identifiers and maintainer-authored documentation. A redirect, name match or shared owner alone is not enough. Preserve source provenance and require explicit approval before changing catalog entries. No external modifications or submissions.
+
+## 2026-12-14 — Count and ranking evidence (batches 42–43)
+
+| Resource | Observed count | Meaning / source |
+|---|---:|---|
+| FOSSRadar | 72 | Publicly displayed projects; consistent with earlier raw source inventory, not independent unique enumeration ([directory](https://www.fossradar.dev/)) |
+| FindOpenSource.dev | 544 | Site-reported indexed projects; 159 projects welcoming newcomers, a subset ([index](https://findopensource.dev/explore)) |
+| FOSS United | 35 | Reported total project grantees, not a software catalog size ([project grants](https://fossunited.org/grants/projects)) |
+| OpenAlternative | unknown | Inspected home/about pages; no verified total located; conflicting third-party figures deliberately omitted ([about](https://openalternative.co/about)) |
+
+These are snapshots of differing measures, not traffic, unique product counts or market shares. OpenAlternative describes a 5% ranking bonus for maintainer-verified listings and age/activity adjustment. Retain neutral ordering, explicit evidence and no preferential owner treatment. A grant listing is discovery evidence, not proof that a project satisfies our admission threshold, license or affiliation checks. No competitor entries copied.
