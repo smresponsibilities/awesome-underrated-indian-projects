@@ -11,3 +11,17 @@ Potential channels (no submissions made): https://fossunited.org/ (community and
 Draft introduction: Find working, licensed open-source software from India's developer community before it becomes widely known. Contributions are welcome with canonical sources and evidence. No follower or star ranking. Publish only after gates pass.
 
 Measure qualified submissions, accepted entries, unique contributors, referral data where available, verification freshness, broken-link review and backlog; never buy or exchange stars.
+
+## Readiness reconciliation — checkpoint 46 (2026-12-14)
+
+| Gate | Evidence | State |
+|---|---|---|
+| Initial inventory | 3 existing draft catalog entries / 50 target; five initial local candidate records, broader research in Agent | Open; do not count raw leads as qualified |
+| Competitor research | 20 comparison resources documented, including adjacent resources | Numerical research target met; community eligibility and live inventory evidence incomplete |
+| Validation | Latest previous PR CI passed; catalog blob 6cbc3d364abb18630aac6ca3cd2df1f5547a2d2f | Partial; merged-base certification remains blocked by approval |
+| Independent review | No full release sign-off established | Open |
+| Metadata, preview, publication | No change authorized in this checkpoint | Open |
+
+Repository-ID review is available but optional; cross-forge eligibility remains a proposal. Candidate file still labels ClaudeClip under-review although entries.json lists it, so reconcile status after owner approval rather than silently changing records.
+
+Keep January experiment limited to the two flagship directories. Do not lower the entry target to claim launch readiness. No external submission, metadata change, merge, tag or publication without explicit approval. Candidate totals across research ledgers require reconciliation before progress claims. Next proposed steps: produce deduplicated candidate queue and review evidence; obtain explicit approval for individual admissions; rerun generated output and CI; complete independent review and final launch approval.
