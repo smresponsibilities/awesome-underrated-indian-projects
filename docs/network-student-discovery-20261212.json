@@ -1,0 +1,1826 @@
+{
+  "date": "2026-12-12",
+  "target": "awesome-indian-student-projects",
+  "blocker": "Repository lookup HTTP 404; no repository creation operation exposed. Temporary checkpoint only; do not publish in underrated list.",
+  "query_counts": [
+    {
+      "query": "India in:readme topic:student-project",
+      "returned": 58
+    },
+    {
+      "query": "India in:readme topic:college-project",
+      "returned": 39
+    },
+    {
+      "query": "India in:readme topic:final-year-project",
+      "returned": 36
+    },
+    {
+      "query": "India in:readme topic:hackathon",
+      "returned": 100
+    }
+  ],
+  "records": [
+    {
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/StudentSuite/StudyMap",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/himmatmundhe07/Taaza-Khabar",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ggauravky/Dev-Portfolio",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/naveeeenn/ShadeSeat",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Prashant-4527/Edutrack-oop-numpy",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/abhi478jeetur-rgb/gaplens",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Pratham19106/TripPeIndia",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/raghavanand-prog/eci-website",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ganeshkrishnareddy/SBIHackathonGFF2026",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Gowthamkumar09/opportunity-lab",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ishekaa12/college-resource-hubb",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/AtulSharmx/HackRadar",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Muhammad-Husnain-Asif/world-landmarks-explorer",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Tejaswini2116/Career-Guidance-Portal",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/sankhadip12/Jan-Samadhan",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/vjnandan/travel-compass",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/rejothomas1/automatic-timetable-generator",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/raghavendrashivam474/aarohan-sos-alert",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/holy-angel-university/population-figures-analysis",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/yemre345561/Website",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/abhinavdevaradesi/COVID19-PowerBI-Dashboard",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/sumitkumar01104/Student_Management_System_Django",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/hariprasad0701/Resume-studio",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/SunritHazra/PATRA-Parallel-Axis-TriTeron-Robotic-Arm",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ayushverma-in/internship-bot",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/vimalrajmandal586/rock-paper-scissors-python",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/DirishamKamesh/HackMate",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/chopra-yuvraj/task-manager-cli-java-csv",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/raghavanand-prog/eci-voter-awareness-portal",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/noelbase/Bus-Management",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/asphaltsovereign/automotive-engineering-portfolio",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/omkarmisar60-rgb/CampusMitra",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/supritbanerjee/scamshield-ai",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Muneeb-PT/Diwali-Festival-of-Lights",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/RITct/cowin-discord-bot",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/hanimalnad/Ksheera-Sagara",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/mayank5-cmd/renewals",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/jayaram-07/ecoprompt",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Nikhi00718/ResetPath",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Dibyaranjan27/Bio-Diversity-Website",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Darshil-Patel23/online-examination-system",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/JEROME-PRAKASH-L/skillbridge-local",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/eleshkapri/AI-Travel-Planner",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Darshil-Patel23/coaching-institute-management-system",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/adityabhalerao2112-rgb/aditya",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Bhavithagolthila/MindTrack-AI",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Swarit786/neutralizer-sanitization-station",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/n10l/awesome-future-engineer-uk",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/hixyt/scholars-desk",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/nielitropar/nielitropar.github.io",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/n10l/awesome-future-engineer-australia",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/n10l/awesome-future-engineer-canada",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/n10l/awesome-future-engineer-europe",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Akash0747/edusphere-website",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/palashkuchroo/Weblyy-1.0",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/pranavverma04/Weblyy-1.0",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/anant-arya-03/CivicPulse-AI",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:student-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/gaganmanku96/Finding-missing-person-using-AI",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/zyllus17/Aliah-University-App",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vatshayan/Final-Year-Project-Cryptographic-Technique-for-Communication-System",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vatshayan/Co2-Emission-Prediction-Using-Machine-Learning",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vatshayan/Final-Year-Machine-Learning-Stock-Price-Prediction-Project",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vatshayan/Face-Detection-Project",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vatshayan/Machine-Learning-and-Data-science-Projects",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Ananya-0306/Dino_Game",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/akashdip2001/EDM",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/dhhruv/Stock-Price-Prediction",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vatshayan/Crptography-Final-Year-Project",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ayush-codesmith/Ola-Cab",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Prajna-Ramamurthy/Kodikon-Hackathon-Project",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/rakshithahc196-cyber/Placement-management-system",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Kanhiya-Gulati/NGO-Alliance",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/SaiAshirwadInformatia/SendSMS",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/sushanta12384/APEX-BANK-OF-INDIA",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Akshithakommmineni/income-zkp-halo2",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/IshaanLabs/Car_Price_Prediction",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/dev-ritik/news",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ayushk16208/smart-attendance-system",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/owsam22/iks-project",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/hadileey/KIT-eCampus",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/vuyyala581/Automatic-Number-Plate-Recognition",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Devendrapandey7642/All-India-Air-Pollution-Health-Risk-Dashboard",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project",
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vaibhavsh0120/Unlabel",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/anuswarrrao/cisc-2024",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/kajalbaraiya/CognitiveTwinAIAssistant",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/kajalbaraiya/problem-solver-ai",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/brutal-45/Campus-Cred",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/aniketsinha-dev/InAmigos-Foundation",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/PoswalAkshay/Co-Cart",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/anjalirawat8181-spec/leaktrace",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/monu-2008/hush",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/tuhinspatra/classification-north-south-indian",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/HavenLeno22/nextup-campus-queue",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/princemndl76/raksha-ai",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/aditi24beit-ux/CampusOne",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/0xBokare/tasktime",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:college-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vatshayan/B.tech-Project-Rainfall-Predication-in-India",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Vatshayan/MALWARE-DETECTION-FINAL-YEAR-PROJECT",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/JoykishanSharma/Covid-19-Mobile-Updater-App",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/EngineerAmit/Town_Tour_Android_App",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/cibi-p/Ambulance-Alerting-System",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/VisheshKamble/Vani",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/tauseeffayyaz/sefism-library",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ganpat-patel-012/TapShip-Final-year-Project",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/dalalvivang/influence-of-retail-attention-on-financial-markets",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ProtechScAcademy/P25-air-quality-forecasting-spatio-temporal-graph",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/anjalikumari167/Skillbridge",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/mahalakshmi-005/SmileDesk-DonationPlatform",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ProtechScAcademy/P17-water-quality-analytics-system",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/raunak-choudhary/Tapship_Undergrad_Final_Project",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ProtechScAcademy/B12-explainable-biomarker-discovery-rna-seq-data",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ProtechScAcademy/P26-satellite-land-use-urban-growth-mapping",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ProtechScAcademy/P27-crop-yield-prediction-agri-data-lake",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ProtechScAcademy/C03-bridge-health-monitoring-matlab-signal-processing",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Mithun-gowda-M/icc-t20-world-cup-analysis",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Nihal108-bi/T2I-BiasBench-A-Multi-Metric-Framework-for-Auditing-Demographic-and-Cultural-Bias-in-Text-to-Image-",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Darkwebnew/Projectwork1",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/SManohara1/hireshield",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/sagar874-btech/urban-flood-prediction",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/YASHU-B/skin_lesion_classifier-efficientnetBo",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/CYSECPRP/SecureAgent-SOC",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/projmitra/final-year-project-ideas",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:final-year-project"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/HackInTheNorth/hackinthenorth.github.io",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Surajv311/one4All",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/hackinout/InOut4-landing",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/akshatvg/AAGS--Lets-Green-It",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/athul/hackathon-sponsor-searches",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Jflick58/DepressionAI",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/MozLNMIIT/LNMHacks-2.0",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/imanishbarnwal/Events-And-Hackathons",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/adityajn105/NemisisAadharAuth",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/waseem18/Hacks",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/hackinout/InOut5-landing",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/vipulchaturvedi/treesense-imaging-legacy",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/HackVerse/2023",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/dscnitrourkela/project-yogurt",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/uzibytes/Voco_App",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/OverPoweredDev/Authentication-Reimagined",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/NP-compete/Alternate-Authentication",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/chiragsamal/Predict-Food-Delivery-Time",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/vinitshahdeo/Event-Loop-In-JavaScript",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Logan1x/Python-Scripts",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/sakshi-choudhary/Voice4Rural",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/AbhijithGanesh/Nutraide",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/amahjoor/Hackathons",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ScienceHackDayIndia/2023",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/dscnitrourkela/project-oregano",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/AshayK003/hackathon-problem-statements",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ankithans/help-me",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/sai-123-code/Manas-MentalHealth_Chatbot",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Ronak-59/Whistle-dApp",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/The-Clever-World/Aadhar-Hackathon-2021",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/dribdat/awesome-hackathon",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/anu0012/Edelweiss-Hackathon-Machine-Learning",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/meet244/Sign-Language-Translator",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/aakashjhawar/AnalyticsVidhya-India-ML-Hiring-Hackathon-2019",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/oyelurker/LegalKlarity",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Aditya-dxt/Hack-For-Green-Bharat",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/GaneshDoosa/swavalambi-ai",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/sakshi-choudhary/DoubtHut-HTM_20",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Imperial-lord/hms",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/neelamnagarajgithub/swe-index",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/DharmikGohil013/Odoo_x_CHARUSAT-Neural_Nexus",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/AnshumanMahato/AtmanirbharKrishi-GFG-Hackathon",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/0xarchit/hackathon-api",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/GyaneshSamanta/Hacking-Birthday-Bash",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/AKSINGH-0704/Team_Agents",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/aasu14/Predicting-Food-Delivery-Time---Hackathon-by-IMS-Proschool",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/udaykumar-dhokia/H2Grid",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/sambhavesh/India-Learns",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/niloysikdar/Plaso-Connect",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/rushii-b/Development-Of-Social-Entrepreneurship-Platform",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/FaithEX1331/Hack4IMPACTTrack2-RoofWatt",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/aitoss/INNERVE-5.0",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/RohanVilloth/LightningAlert",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Rizzy1857/Z-Cred",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/DharmikGohil013/CropSense-GCET",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Akshitaag/Chall-Vihaan",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/dripston/hackathon-winners",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/somyaranjansahoo6422/GOD-VIEW",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/akshatvg/AAGS-SmartSole",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/RONAK-PANDEY/SIH-SMART-INDIAN-HACTHON-2026",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/theashwin/epidemic-monitor",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/nayyhah/Krishyojana",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Divya-Darshan/adobe-mcq-practice",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/DevanshSrajput/SignalHire",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/parikshit223933/machine-hack",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/rangeshsha-Rookie/PhishGuard-India-v2-UPI-Fraud-Detection_Javris-2.0",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/priyanks25coder/Xpressathon-AddressNormalization",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/yogeshiitm/EY-Techathon-2021",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/karlmehta/code-for-a-billion",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/priyanks25coder/Address-Reform",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Abhinandan-Khurana/Daijobu",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/PragatiVerma18/Sashakt",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Tirth-chokshi/vocalcare",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/rudrakshi99/Farmer-Call-Center",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/AyushBinjola1/Swar-Setu",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/edusatyaki/SIH-Winners-PPT",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Karanjot-singh/ApnaVendor",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/nathanyaqueby/roadio",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/yashovardhan/Certificates",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/jp9573/BioTechHRM",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ashish-doing/lexscout",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/dhruvpatel16120/UdaanSetu.AI",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/KMJ-007/wtfuckathon",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/aadyatalreja/Walmart-Supply-Chain",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/hitendras510/EcoNav-AI",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Rahmeen14/Chall-Vihaan",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Positron11/nn-hackathon",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/thameemk/Govt-Website-Report-Notification-SIH-2019",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/ansin218/accident-hotspot-prediction",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/rushii-b/SIH-2017-Standardization-of-Marks",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/manvith12/SIH",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/SAYOUNCDR/DevCalendar",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/kiingkunal/HEIMDALL",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Kumar-laxmi/INGENIUM-Hackathon",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/VarunAthreya/Firefighter",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Soumojitshome2023/nextjs-h4b-hackathon-2025-last-brain-cell-finance-ai-project",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/Piyush83/hackerthons",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/s-mahali/TimelineAI",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/himanshu-jadhav108/RepoMind-AI",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    },
+    {
+      "url": "https://github.com/tomkaXX/events",
+      "status": "discovered",
+      "queries": [
+        "India in:readme topic:hackathon"
+      ],
+      "qualification": "Student and institutional affiliation not verified; not a listing."
+    }
+  ]
+}

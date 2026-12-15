@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "name",
+      "category",
+      "url",
+      "primary_source",
+      "affiliation_source",
+      "affiliation_evidence",
+      "description",
+      "verified_on",
+      "status",
+      "metadata"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "category": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "minLength": 1
+      },
+      "primary_source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "affiliation_source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "affiliation_evidence": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1
+      },
+      "verified_on": {
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "type": "string",
+        "minLength": 1
+      },
+      "metadata": {
+        "type": "object",
+        "required": [
+          "license",
+          "stars_at_admission",
+          "stars_observed",
+          "implementation"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Underrated Indian Projects",
+  "purpose": "Find working, licensed open-source software from India's developer community before it becomes widely known.",
+  "categories": [
+    "Developer tools",
+    "Productivity",
+    "Infrastructure",
+    "Security",
+    "Desktop software",
+    "Browser extensions",
+    "Mobile applications",
+    "Data science",
+    "Education",
+    "Scientific computing",
+    "Accessibility",
+    "Civic technology",
+    "Libraries",
+    "Independent games"
+  ],
+  "kind": "underrated",
+  "required_fields": [
+    "name",
+    "category",
+    "url",
+    "primary_source",
+    "affiliation_source",
+    "affiliation_evidence",
+    "description",
+    "verified_on",
+    "status",
+    "metadata"
+  ],
+  "metadata_fields": [
+    "license",
+    "stars_at_admission",
+    "stars_observed",
+    "implementation"
+  ]
+}

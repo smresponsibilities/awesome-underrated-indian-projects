@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-12",
+  "status": "documented",
+  "records": [
+    {
+      "url": "https://github.com/Abbhiishek/claudeclip",
+      "status": "qualified",
+      "evidence": [
+        "https://github.com/Abbhiishek/claudeclip",
+        "https://github.com/Abbhiishek"
+      ],
+      "limitations": {
+        "license": "MIT",
+        "stars_at_admission": 1,
+        "stars_observed": 1,
+        "release": "v0.2.0",
+        "release_date": "2026-06-18",
+        "implementation": "README describes Win32 clipboard listener and Rust build; release exists; binary not run"
+      }
+    },
+    {
+      "url": "https://github.com/varnamproject/varnam-macOS",
+      "status": "qualified",
+      "evidence": [
+        "https://github.com/varnamproject/varnam-macOS",
+        "https://indicproject.org/"
+      ],
+      "limitations": {
+        "license": "GPL-3.0",
+        "stars_at_admission": 16,
+        "stars_observed": 16,
+        "release": "v0.3",
+        "release_date": "2022-02-28",
+        "implementation": "Documented source build and release; last push 2023-11-14; current compatibility untested"
+      }
+    }
+  ]
+}

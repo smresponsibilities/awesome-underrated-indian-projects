@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://github.com/Abbhiishek/claudeclip",
+    "status": "under-review",
+    "reason": "1 star, MIT; verify functionality and originality from source.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/Abbhiishek/vaaniflow",
+    "status": "under-review",
+    "reason": "2 stars; no detected license, investigate explicit license.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/SVIGHNESH/jedis",
+    "status": "under-review",
+    "reason": "0 stars; no detected license.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/SVIGHNESH/kit",
+    "status": "under-review",
+    "reason": "0 stars; no detected license.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/varnamproject/govarnam",
+    "status": "rejected",
+    "reason": "177 stars at first observation; exceeds admission threshold.",
+    "checked_on": "2026-12-12"
+  }
+]
