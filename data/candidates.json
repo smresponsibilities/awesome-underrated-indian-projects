@@ -1,9 +1,9 @@
 [
   {
     "url": "https://github.com/Abbhiishek/claudeclip",
-    "status": "under-review",
-    "reason": "1 star, MIT; verify functionality and originality from source.",
-    "checked_on": "2026-12-12"
+    "status": "requires-manual-verification",
+    "reason": "Prior listing request closed; hold until privacy, eligibility and owner approval are established.",
+    "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/Abbhiishek/vaaniflow",
@@ -28,5 +28,131 @@
     "status": "rejected",
     "reason": "177 stars at first observation; exceeds admission threshold.",
     "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/azaek/cntrl",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Desktop API and remote device control; security and affiliation checks outstanding. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vishal2376/mindmap",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Kotlin call graph plugin; final runtime review outstanding. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/6. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/oore-ci/oore",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Self-hosted mobile CI; verify maintainer and build isolation. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/karyalabs/gpuicn",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Native Rust UI components; verify maintainer and sample builds. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/priyanshujain/sanderling",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Property-based app testing; alpha, runtime review outstanding. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/bebhuvan/akshara-library",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Indian literary archive; reconcile licensing scope before outreach. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Abineshabee/watcher",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Pandas pipeline diagnostics; reproduce tests and benchmarks. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/bhashitva/bhash",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Devanagari programming language; verify compiler targets and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/gnulinuxindia/internet-chowkidar",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Indian ISP censorship measurement; verify current operation and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/safedep/xbom",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. AI dependency inventory generation; validate coverage and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/fossee/esim-cloud",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. IIT Bombay circuit simulation; verify repository license scope and demo. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/eagledot/malhar",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Fuzzy search engine; README license declaration needs scope reconciliation. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/WRI-Cities/payanam",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Transit mapping; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/tattle-made/feluda",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Multimedia analysis; near star threshold in earlier review, recheck at admission. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/hotosm/field-tm",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Humanitarian field mapping; project-level Indian affiliation unresolved. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/osdag-admin/Osdag",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Structural design; verify safe installation and runtime. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/10. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/OMChemSim",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Chemical process models; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/pypr/automan",
+    "status": "under-review",
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Computational research workflow automation; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/chitra-2d/chitra-d",
+    "status": "under-review",
+    "reason": "Editorial decision pending; no outreach or admission authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/udion/Neurapse",
+    "status": "under-review",
+    "reason": "Editorial decision pending; no outreach or admission authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/BIRDSgroup/NLCD",
+    "status": "under-review",
+    "reason": "Editorial decision pending; no outreach or admission authorized.",
+    "checked_on": "2026-12-16"
   }
 ]
