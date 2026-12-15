@@ -18,3 +18,9 @@ This is a reviewer workflow proposal, not a new mandatory CI gate or authorizati
 6. Present the proposed entry and evidence in the existing draft PR or research ledger for explicit owner approval. Only after approval and a fresh evidence recheck may the catalog be changed and generated files regenerated. Run validation, generation check, tests and identity review; record exact commit and results. Do not merge, publish, contact maintainers or add external tags without specific approval.
 
 The existing catalog remains unchanged. This proposed sequence does not change admission thresholds or force GitHub-only eligibility.
+
+## Editorial shortlist checkpoint — 2026-12-16
+
+56 projects reviewed in owner-facing batches: 18 shortlisted, 35 rejected, 3 pending. The shortlisted projects and unresolved checks are saved in `data/candidates.json`; editorial approval is not publication permission. Chitra, Neurapse and NLCD remain pending. Prior rejected leads must not be promoted without a new owner decision. Keep the public catalog empty until admission gates are met.
+
+The 18 shortlisted repositories passed a fresh authenticated GitHub search restricted to non-archived repositories with 0–99 stars. This confirms the threshold at review time, not runtime quality or final eligibility. Recheck stars, license scope, affiliation, maintenance, implementation and applicable privacy/security evidence before admission. For organization-owned repositories identify an authorized maintainer rather than guessing a personal handle. Request consent in this directory's issues only after owner authorization; record consent and review the proposed description before merging. No unsolicited issues in upstream projects. Existing consent requests are not authorization to publish.
