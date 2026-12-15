@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "name": "Red",
+    "category": "Desktop software",
+    "url": "https://github.com/keshavbhatt/red",
+    "primary_source": "https://github.com/keshavbhatt/red",
+    "affiliation_source": "https://ktechpit.com/USS/public/index.php",
+    "affiliation_evidence": "Developer studio identifies Kotdwara, Uttarakhand, India.",
+    "description": "Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue.",
+    "verified_on": "2026-12-15",
+    "status": "documented",
+    "metadata": {
+      "license": "GPL-3.0",
+      "stars_at_admission": 89,
+      "stars_observed": 89,
+      "implementation": "README and source tree inspected; binary not executed.",
+      "release": "v10.4.2",
+      "release_date": "2026-12-12",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466"
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466",
+      "https://github.com/keshavbhatt/red/releases/tag/v10.4.2"
+    ]
+  }
+]
