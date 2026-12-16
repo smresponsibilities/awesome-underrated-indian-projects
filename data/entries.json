@@ -60,7 +60,8 @@
       "stars_at_admission": 14,
       "stars_observed": 14,
       "implementation": "README examples and published package instructions inspected; tests not executed.",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102"
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102",
+      "creator_review_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7764371979"
     },
     "sources": [
       "https://github.com/Abineshabee/watcher/blob/main/README.md",
