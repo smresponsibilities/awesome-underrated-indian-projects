@@ -196,5 +196,17 @@
     "status": "under-review",
     "reason": "1 star and Apache-2.0 observed 2026-12-16; desktop speech/text/video productivity utilities, installer and checksum links. Self-stated India affiliation https://platform.fossunited.org/grants/directory?tags=desktop. Audit cloud/model requirements, dependencies, release artifacts, originality and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/mywebshortcuts/mywebshortcuts",
+    "status": "under-review",
+    "reason": "63 stars, MIT, 272 commits observed 2026-12-16; configurable keyboard actions targeting web page elements. Creator announcement https://forum.fossunited.org/t/chrome-extension-to-create-custom-keyboard-shortcuts-in-any-website/2590 and self-stated India https://dev.to/prakhartiwari0. Verify current source/store parity, permissions, maintenance, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Karthikshabari/PersonalPlanner",
+    "status": "under-review",
+    "reason": "35 stars, MIT, 207 commits observed 2026-12-16; Flutter/Riverpod/Drift offline planner compares planned versus actual time; optional BYO Supabase sync. Creator's https://forum.fossunited.org/t/personal-planner-i-kept-underestimating-tasks-so-i-built-a-planner-with-timers-and-reviews/9626 establishes authorship but not explicit India affiliation. Hold pending affiliation, runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
