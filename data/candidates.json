@@ -773,5 +773,11 @@
     "status": "requires-manual-verification",
     "reason": "1 GitHub star verified 2026-12-16; GPL-3.0, archived non-fork Kannada phonetic keyboard project with source layout, generated Windows output and manual. README states the keyboard was developed by visually impaired individuals and targets accessibility limitations around Kannada typing and screen readers such as NVDA. Strong technical/accessibility relevance and well below the 100-star threshold, but creator India affiliation is not independently established and archived installer/current compatibility have not been tested. Research lead only; do not admit without affiliation evidence, maintainer permission and directory-owner approval.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/mehulirimi15/HybridISL",
+    "status": "under-review",
+    "reason": "MIT-licensed Python research package for webcam-based Indian Sign Language recognition. Package metadata names Mehuli Mukherjee and gives a PES University email address; issue #18 asks the creator to confirm Indian-developer scope rather than inferring location. Released code implements MediaPipe landmark-LSTM, ResNet-18/BiLSTM, DTW phrase enrolment/recognition and ordered word workflows; README explicitly states T5 is not implemented. No model checkpoints or raw training videos are bundled. Sample phrase templates contain one signer's landmarks and may perform poorly for others; signer-specific enrolment is recommended. Windows SAPI is used for speech in audio-enabled DTW apps. Research software only; no certification or independent accuracy claim. Creator permission and India-scope confirmation pending: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/18. No admission or independent testing claimed.",
+    "checked_on": "2026-12-16"
   }
 ]
