@@ -220,5 +220,17 @@
     "status": "under-review",
     "reason": "6 stars, MIT, 28 commits observed 2026-12-16; explicit Made in India statement. Desktop annotation overlay with documented multi-display, undo/redo and screen capture architecture. Optional local/cloud AI; audit privacy, implementation, releases and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/KrishOjha1810/promptguard-mcp",
+    "status": "under-review",
+    "reason": "1 star, MIT on primary GitHub page crawled 3 days before review 2026-12-16. Local MCP/VS Code/browser prompt scanner for credentials, PII and token costs, including Indian identifier formats. Explicit India affiliation https://github.com/KrishOjha1810. Verify implementation, package provenance, detector accuracy and privacy; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/dugleelabs/copair",
+    "status": "under-review",
+    "reason": "3 stars and MIT on primary GitHub page reviewed 2026-12-16. CLI agent designed for local models with configurable tool-call formats and execution approval. Creator announcement https://forum.fossunited.org/t/copair-an-mit-licensed-cli-coding-agent-for-people-who-run-their-own-models/8216 establishes authorship but not explicit India affiliation; hold pending affiliation, safety/runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
