@@ -164,7 +164,7 @@
   {
     "url": "https://github.com/Anooppandikashala/invoiso",
     "status": "under-review",
-    "reason": "Invoiso: 66 stars, MIT license observed, offline invoicing desktop app with public releases; https://invoiso.co.in/about.html . Verify affiliation, release and runtime. New research lead only; no outreach authorized.",
+    "reason": "Invoiso is MIT-licensed Flutter/Dart + SQLite offline desktop billing for Windows, Linux and macOS. Official About page describes 10,000+ downloads, 4.8/5 from 28 reviews, GST-ready invoices, UPI QR, inventory, and v4.5.4 (November 2026): https://invoiso.co.in/about.html. Creator's public GitHub profile identifies ANOOP P in Palakkad, Kerala, India: https://github.com/Anooppandikashala; portfolio corroborates Flutter desktop work: https://anooppandikashala.github.io/. The GitHub releases view returned v4.5.1 (Nov 4) as Latest while official About page says v4.5.4; release/tag freshness discrepancy must be reconciled before version claims are published: https://github.com/Anooppandikashala/invoiso/releases. Source LICENSE is MIT. Product includes offline local SQLite storage, GST fields, UPI QR, PDFs, multiple companies, purchases and stock; no cloud required for free desktop, while a separate hosted cloud variant exists. QA risk: release notes show historical tax-inclusive calculation, tax-display and thermal receipt fixes; review regression coverage and GST math carefully. No installer execution, signed-binary verification or independent download-count verification. Candidate only; consent and owner approval required.",
     "checked_on": "2026-12-16"
   },
   {
