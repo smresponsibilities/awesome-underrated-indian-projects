@@ -110,7 +110,7 @@ class RefreshTests(unittest.TestCase):
         self.assertIn("github.event_name == 'schedule'", review)
         self.assertNotIn("github.event_name == 'schedule'", feedback)
         refresh = (ROOT / ".github/workflows/refresh-contributors.yml").read_text()
-        self.assertIn("  schedule:\\n", refresh)
+        self.assertIn("  schedule:", refresh)
         self.assertNotIn("pull_request_target:", refresh)
 
 
