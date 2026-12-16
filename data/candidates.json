@@ -670,5 +670,29 @@
     "status": "under-review",
     "reason": "Research candidate only; no maintainer permission or directory-owner approval. India provenance corroborated by the official About page and team, and an independent professional listing identifying ImpactMojo in New Delhi. Official site reports 107 courses, 194 reading companions, 135 games, 84 handouts and 37 free studios, with English, Hindi, Tamil, Bengali, Telugu and Marathi availability (checked 2026-12-16); README figures differ and should be treated as an older snapshot. Official source: https://www.impactmojo.in/about.html; team and India focus also documented at https://www.impactmojo.in/impactmojo_presskit and LinkedIn listing https://in.linkedin.com/company/learn-impactmojo. Repo README identifies MIT for source code but CC BY-NC-ND 4.0 for educational materials; do not republish or mirror course content. Platform includes accessible education features, interactive learning, browser-based studios and games. WCAG 2.1 AA is maintainer-claimed; independently test keyboard navigation, contrast, screen-reader operation and axe coverage. Counts/claims not independently replicated. Consent remains mandatory before listing.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Raktim94/Submify",
+    "status": "under-review",
+    "reason": "AGPL-3.0; GitHub page showed 3 stars and 183 commits when checked 2026-12-16. Built and maintained by NODEDR INFOTECH PRIVATE LIMITED; maintainer Raktim Ranjit is publicly identified by the publisher and official product site. Self-hosted form backend for static sites and agencies: Go/Gin API, Next.js dashboard, PostgreSQL and Nginx; project-level inbox, client read-only portals, XLSX/PDF exports, optional SMTP/Telegram and S3-compatible file upload. README describes per-user/project isolation, API keys, JWT sessions and rate limits. Review account-level API-key blast radius, tenant isolation, session security, upload URL expiry/content checks, CORS, backup/retention and log privacy. AGPL network-copyleft applies. No independent security audit or runtime test; owner/maintainer consent and directory approval required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Raktim94/nodedr-pos",
+    "status": "under-review",
+    "reason": "AGPL-3.0; GitHub page showed 45 stars and 178 commits when checked 2026-12-16. Built by NODEDR INFOTECH PRIVATE LIMITED; official publisher page and maintainer's site identify Raktim Ranjit and the Indian retail focus. Offline-first retail POS for one shop: barcode checkout, GST-inclusive MRP, CGST/SGST receipt breakup, inventory, returns, customer udhaar ledger and loyalty. Stack includes Next.js, Express, SQLite/Prisma and Docker; distribution includes Microsoft Store and Docker-backed Linux/Windows setup. Not a multi-tenant chain POS. Review tax arithmetic/rounding, backup/restore, user roles, updater integrity, local network exposure and receipt/device compatibility. GST calculations are product claims, not statutory compliance certification. No physical store workflow test or independent security audit; consent and directory-owner approval required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Raktim94/schoolkick",
+    "status": "under-review",
+    "reason": "AGPL-3.0-only; GitHub page showed 0 stars and 154 commits when checked 2026-12-16. Built and maintained by NODEDR INFOTECH PRIVATE LIMITED; maintainer Raktim Ranjit is identified in the official repository and publisher website. Self-hosted school administration platform with attendance correction history, guardian portal, admissions, fees, UPI QR confirmation, marks/report cards, timetable, transport and library modules; PostgreSQL-backed, phone-friendly teacher workflows and browser guardian access. Early release. README explicitly says it has had no independent security, accessibility or legal audit and that operators are responsible for HTTPS, backups, access control and children's-data requirements. High sensitivity: do not use real learner data in testing; review child privacy, guardian-to-student authorization, attendance audit immutability, file/document exposure, retention and deployment security. No compliance or security certification claim; consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Raktim94/zulivio",
+    "status": "under-review",
+    "reason": "AGPL-3.0; GitHub page showed 5 stars and 144 commits when checked 2026-12-16. Built by NODEDR INFOTECH PRIVATE LIMITED; official publisher page and maintainer site identify Raktim Ranjit. Self-hosted CRM and workforce operations platform: employee lifecycle records, attendance state machine, assignments, sales leads/call logs/follow-ups, CSV/Google Sheets import/export and bundled MCP integration. Stack includes NestJS, Next.js, TypeScript and PostgreSQL/Docker; README states a Windows MSIX app is built and CI-tested but Microsoft Partner Center submission is pending, while Docker/CasaOS are install options. Review employee/lead PII access controls, role matrix, Google Sheets scopes, MCP tool authorization, logs, secrets, signed packaging and database backup. No independent security or privacy audit; consent and owner approval required.",
+    "checked_on": "2026-12-16"
   }
 ]
