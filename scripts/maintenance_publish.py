@@ -91,7 +91,7 @@ def review_records(entries, report):
         # Without a reviewed stable ID, all star proposals require human review.
         e = next((e for e in entries if e["url"] == p["url"]), None)
         info = report.get("repositories", {}).get(p["repository"], {}).get("metadata")
-        if e and isinstance(info, dict) and e["metadata"].get("repository_id") != stable_id(info):
+        if e and isinstance(info, dict) and (stable_id(info) is None or e["metadata"].get("repository_id") != stable_id(info)):
             add("star-refresh-review", p["repository"], p)
     return records
 

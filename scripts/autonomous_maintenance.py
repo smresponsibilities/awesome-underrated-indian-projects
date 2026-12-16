@@ -215,7 +215,7 @@ def build_report(entries, candidates, config, monitor, today, mode, own_repo):
         for url in rotate(urls, MAX_SOURCES, today, cadence=7):
             sources[url], _ = monitor.get(url)
         endpoints = {item for url in urls if (item := adapter(url))}
-        for kind, endpoint in sorted(endpoints)[:30]:
+        for kind, endpoint in rotate(endpoints, 30, today, cadence=7):
             r, data = monitor.get(endpoint, adapter_kind=kind)
             registries[endpoint] = dict(r, kind=kind, metadata=data)
         if config.get("kind") == "underrated":
@@ -244,6 +244,7 @@ def main():
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--offline", action="store_true")
+    parser.add_argument("--probe", action="store_true")
     args = parser.parse_args()
     entries, candidates, config = (load(n) for n in ("entries.json", "candidates.json", "config.json"))
     validate(entries, config)
@@ -258,6 +259,22 @@ def main():
     report = build_report(entries, candidates, config, monitor,
                           datetime.now(ZoneInfo("Asia/Kolkata")).date(), args.mode,
                           os.getenv("GITHUB_REPOSITORY", ""))
+    if args.probe:
+        report["live_probes"] = {}
+        result, data = monitor.api("/repos/octocat/Hello-World")
+        report["live_probes"]["github"] = dict(result, metadata=data)
+        for kind, url in (
+            ("npm", "https://registry.npmjs.org/is-number/latest"),
+            ("pypi", "https://pypi.org/pypi/idna/json"),
+            ("crates", "https://crates.io/api/v1/crates/itoa"),
+            ("formula", "https://formulae.brew.sh/api/formula/hello.json"),
+            ("amo", "https://addons.mozilla.org/api/v5/addons/addon/ublock-origin/"),
+            ("ha-manifest", "https://raw.githubusercontent.com/home-assistant/core/dev/homeassistant/components/demo/manifest.json"),
+        ):
+            result, data = monitor.get(url, adapter_kind=kind)
+            report["live_probes"][kind] = dict(result, metadata=data)
+        for kind, result in report["live_probes"].items():
+            print("Live probe", kind, result["state"], result.get("http"))
     report["catalog_sha256"] = hashlib.sha256((ROOT / "data/entries.json").read_bytes()).hexdigest()
     report["base_sha"] = os.getenv("GITHUB_SHA", "")
     args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -266,6 +283,8 @@ def main():
         args.cache.parent.mkdir(parents=True, exist_ok=True)
         args.cache.write_text(json.dumps(cache, sort_keys=True), encoding="utf-8")
     print("Maintenance report generated; catalog and editorial decisions unchanged.")
+    if args.probe and any(not x.get("metadata") for x in report["live_probes"].values()):
+        raise SystemExit("One or more public endpoint probes unavailable; inspect artifact")
 
 
 if __name__ == "__main__":
