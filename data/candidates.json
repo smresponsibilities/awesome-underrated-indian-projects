@@ -816,5 +816,11 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later Windows input software for 13 Indian languages with source builds, configurable native keyboard layouts, editor/font conversion, NVDA support, signed-release policy and offline privacy documentation. Computer-access India affiliation still needs independent confirmation and maintainer permission is required before final directory publication.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/Chemical-PFD",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0 Process Flow Diagram desktop software under IIT Bombay's FOSSEE organization. The PyQt application supports drag-and-drop process symbols, stream tables, multiple diagrams, save/load, Windows installation and standalone executable builds. Institutional India provenance and implementation are clear; current maintenance, dependency age, release integrity and maintainer permission still need verification.",
+    "checked_on": "2026-12-16"
   }
 ]
