@@ -382,5 +382,23 @@
     "status": "under-review",
     "reason": "14 stars, GPL-3.0, official IIT Bombay FOSSEE attribution on GitHub reviewed 2026-12-16. LTspice schematic and library conversion to KiCad/eSim. Distinct from PSpice converter. Historical instructions include overly permissive chmod 777; do not recommend. Verify modern KiCad compatibility, maintenance, output correctness and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vxlabs/KathaCut",
+    "status": "under-review",
+    "reason": "11 stars, GPL-3.0-or-later, 67 commits observed 2026-12-16. Caption editor for Malayalam/English mixed speech, timing, animation and video export. Explicit Made in India at https://kathacut.app/; Windows/macOS downloads https://kathacut.app/download/. Optional cloud transcription with user-provided keys distinct from local engines; verify engine licensing, runtime, release artifacts, privacy and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/shubhattin/lipilekhika",
+    "status": "under-review",
+    "reason": "7 stars, MIT observed 2026-12-16; multilingual transliteration engine with Rust/JS/Python/Go bindings, Windows/macOS/Linux input tools. Explicit India location https://github.com/shubhattin; package https://pypi.org/project/lipilekhika/. Verify conversion accuracy, original implementation, release provenance and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Codegres-com/Bhasini",
+    "status": "under-review",
+    "reason": "0 stars, MIT observed 2026-12-16. Blazor WASM rich-text editor with C# transliteration engine supporting 22 scheduled languages, derived from Kannada Nudi web editor. Bangalore company affiliation https://codegres.com/about/. Verify upstream attribution, actual language accuracy, Windows packaging, privacy (browser dictation may be remote), runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
