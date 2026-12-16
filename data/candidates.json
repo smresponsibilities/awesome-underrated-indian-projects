@@ -917,5 +917,19 @@
     "reason": "MIT-licensed code with a separately licensed ODC-By dataset (Accountable India). Repository describes 10 linked CSV tables for jurisdictions, bodies, positions, persons, appointments, official/public contacts, topics, responsibility mapping, source provenance and collection logs; schema/relationship validation runs before generating browser and AI-context JSON. Static-first React/Vite app with Fuse.js search and a Netlify function that retrieves relevant records before sending selected context to DeepSeek. README reports July 2026 coverage figures but also marks some records pending/lower-confidence. GitHub API metadata checked 2026-12-16: public non-fork repository, 0 stars, last pushed 2026-08-13. India-specific scope is clear; maintainer India affiliation and consent are not. Permission/affiliation confirmation requested in issue #60. Do not call it an official government service; do not claim figures or contact data are independently verified; disclose DeepSeek data flow. Manual refresh recency, source citation integrity and dataset rights review required before public admission.",
     "checked_on": "2026-12-16",
     "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/60"
+  },
+  {
+    "url": "https://github.com/NiranjanJutur/EASYBILLING-",
+    "status": "under-review",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/65",
+    "reason": "MIT-licensed React Native retail POS aimed at Indian shops. README describes offline local mode, optional Supabase sync, GST-aware invoices, UPI/card/cash/udhaar and split payments, inventory, purchases, suppliers, customer credit ledger, barcode flows and English/Kannada/Hindi/Telugu/Marathi UI. package.json is version 1.0.0 but names the package `shopledger`, while repository/product README uses EasyBilling; maintainer asked to clarify the product identity in issue #65. README lists default Owner/Cashier/Stock Manager/Accountant PINs and instructs users to replace them before real use; flag this prominently and do not claim security validation. App build and Supabase sync not executed. India affiliation of the developer is not yet evidenced; confirmation and listing permission requested in issue #65. Candidate only."
+  },
+  {
+    "url": "https://github.com/king1484/examshortcut",
+    "status": "under-review",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/66",
+    "reason": "MIT-licensed Next.js/React study platform for Indian competitive exams including SSC, Railways, Banking and CAT. README describes concept notes, worked examples, topic quizzes, timed mock tests, bookmarks, mistake tracking, revision tools, exam hubs and locally stored progress with optional Firebase sync. package.json source version 0.1.0; project is under active development and build runs custom content, exam-update, ad-document and search-index validation before Next.js export. The maintainer's GitHub profile identifies professional software-engineering experience but does not explicitly establish India affiliation; confirmation and creator consent requested in issue #66. Treat exam notices, recalled questions and shift analysis as independently unverified; not an official exam authority. Production build, question accuracy and content-source audit not performed. Candidate only."
   }
 ]
