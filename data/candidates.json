@@ -564,8 +564,9 @@
   {
     "url": "https://github.com/denispaul2406/india-business-mcp-server",
     "status": "under-review",
-    "reason": "MIT-licensed TypeScript MCP server for Indian contractor compliance: GSTIN/PAN structural validation, IFSC/PIN lookups, TDS/tax helpers and logistics tools. GitHub repository API verified 1 star (<100 gate), MIT license, non-fork, TypeScript, and India topic on 2026-12-16. README explicitly scopes GSTIN/PAN checks as structural validation rather than official registry verification. Commit metadata uses an @rvu.edu.in author address, providing institutional India-affiliation evidence; preserve for review without publishing personal contact data. Security/tax correctness, upstream API behavior and consent remain unverified. Candidate only; no admission.",
-    "checked_on": "2026-12-16"
+    "reason": "MIT-licensed TypeScript MCP server for Indian contractor compliance: GSTIN/PAN structural validation, IFSC/PIN lookups, TDS/tax helpers and logistics tools. GitHub repository API verified 1 star (<100 gate), MIT license, non-fork, TypeScript, and India topic on 2026-12-16. README explicitly scopes GSTIN/PAN checks as structural validation rather than official registry verification. Commit metadata uses an @rvu.edu.in author address, providing institutional India-affiliation evidence; preserve for review without publishing personal contact data. Security/tax correctness, upstream API behavior and consent remain unverified. Candidate only; no admission. Maintainer permission requested in issue #61: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61. Structural checks must not be described as official GSTIN/PAN verification; tax rules and TDS rates remain subject to current legal review.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61"
   },
   {
     "url": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
@@ -923,5 +924,12 @@
     "reason": "Malayalam input method associated with Swathanthra Malayalam Computing; the candidate's stated MIT-like licence and web deployment are recorded in existing issue #55, but the GitHub mirror README is empty and primary development is reportedly on GitLab. Current source, installation, browser compatibility, maintenance state and canonical licence were not established in this review. Keep as a research lead only; SMC permission and canonical-source confirmation requested in grouped issue #48.",
     "checked_on": "2026-12-16",
     "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/48"
+  },
+  {
+    "url": "https://github.com/curiousoddesy/indian-govt-org-chart",
+    "status": "requires-manual-verification",
+    "reason": "MIT-licensed code with a separately licensed ODC-By dataset (Accountable India). Repository describes 10 linked CSV tables for jurisdictions, bodies, positions, persons, appointments, official/public contacts, topics, responsibility mapping, source provenance and collection logs; schema/relationship validation runs before generating browser and AI-context JSON. Static-first React/Vite app with Fuse.js search and a Netlify function that retrieves relevant records before sending selected context to DeepSeek. README reports July 2026 coverage figures but also marks some records pending/lower-confidence. GitHub API metadata checked 2026-12-16: public non-fork repository, 0 stars, last pushed 2026-08-13. India-specific scope is clear; maintainer India affiliation and consent are not. Permission/affiliation confirmation requested in issue #60. Do not call it an official government service; do not claim figures or contact data are independently verified; disclose DeepSeek data flow. Manual refresh recency, source citation integrity and dataset rights review required before public admission.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/60"
   }
 ]
