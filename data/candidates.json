@@ -652,5 +652,17 @@
     "status": "under-review",
     "reason": "MIT-licensed early-stage accessibility prototype exploring Indian Sign Language and spoken-language communication. Maintainer's public GitHub profile identifies Piyush Kataria as a postgraduate student at India's National Forensic Sciences University: https://github.com/piyushkataria0403-ctrl/piyushkataria0403-ctrl. README documents webcam hand-landmark visualization with MediaPipe/OpenCV, opt-in online Google speech transcription, basic CLI tests, and planned but not yet delivered ISL dataset/recognition work. Critical boundary: maintainer explicitly says this is NOT an ISL translator and 31 manual recognition checks are functional checks, not recognition accuracy. Model checksums not independently verified; speech mode sends audio externally after consent. No interpreter replacement or high-stakes communication claim. User/community validation, accessible UX review, data consent, security and real signer evaluation remain open.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/joyboseroy/india-electoral-data-commons",
+    "status": "under-review",
+    "reason": "MIT-licensed open-source toolkit for analysis of Indian booth- and constituency-level electoral data. Maintainer's public profile states Director at Hexaware and prior Bangalore-based roles; India affiliation is supported, but project-owner consent still required. README describes extraction of ECI Form 20 booth-level result PDFs into CSV plus booth swing, turnout-anomaly, NOTA and vote-share analysis using publicly available records; synthetic examples are clearly distinguished from real election records. It explicitly excludes individual voter data and demographic inference. Audit source citations, PDF OCR/extraction errors, constituency/booth boundary changes, reproducibility, methodology and risk of ecological fallacy; do not infer individual voting behavior. No electoral commission endorsement or causal claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/devsat88/india-to-the-world",
+    "status": "under-review",
+    "reason": "MIT-licensed application code with separately licensed CC BY-SA 4.0 historical dataset, an important distinction. Open, sourced atlas of Indian innovations with a 3D timeline, discipline transit maps, era-based rangoli view, daily rewind puzzle and source-linked entry pages. Stack Next.js static export, React Three Fiber, three.js, GSAP and SQLite. Dataset entries are stored as SQL files and schema-validated at build time. India relevance is inherent in the scope, but maintainer location/India affiliation not independently verified; hold owner approval pending. Verify primary sources for entries, claims and chronology, image/museum-item individual rights, attribution and ShareAlike obligations. No blanket license applies to third-party images or museum scans.",
+    "checked_on": "2026-12-16"
   }
 ]
