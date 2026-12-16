@@ -568,5 +568,11 @@
     "status": "under-review",
     "reason": "MIT-licensed GST invoicing/accounting platform for Indian MSMEs; repository snapshot 2026-12-16 shows 62 stars, 1,070 commits and 189 forks. Primary source README documents FastAPI, React, PostgreSQL, Docker self-hosting, invoice/credit notes, stock, ledgers, GSTR-1 JSON export (user uploads to portal; app does not file), UPI QR and public share links. Maintainer publicly introduced the project in r/indiehackersindia on 2026-11-28 https://www.reddit.com/r/indiehackersindia/comments/1y7ht5a/i_built_a_free_opensource_gst_invoicing_and/; this establishes community context but not the developer's residence. India affiliation still requires explicit confirmation under directory policy. Audit multi-tenant isolation, auth, share-link exposure/revocation, backup security, MCP scopes, optional analytics/remote transfers and GST calculations. No runtime test, security certification, or consent; do not imply tax compliance.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/aerele/ewb_api_integration",
+    "status": "requires-manual-verification",
+    "reason": "MIT-licensed Python/Frappe implementation of India's E-Way Bill API integration. Direct README and pyproject.toml inspection 2026-12-16: Python >=3.10, Flit packaging and minimal declared dependency footprint; author is Aerele. Official Aerele privacy policy identifies Aerele Technologies Pvt Ltd as India-registered and based in Tiruppur, Tamil Nadu (https://aerele.in/privacy-policy/). This entry is a manual-review lead, NOT eligibility-approved: fetch current GitHub star count and ensure <100 at admission, verify repository maintenance and release artifacts, official NIC/GSTN API version, credentials/signing, production sandbox coverage, request/response logging and tax correctness. No government API calls, credentials or production e-way bills used.",
+    "checked_on": "2026-12-16"
   }
 ]
