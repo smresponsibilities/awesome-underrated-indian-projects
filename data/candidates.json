@@ -214,5 +214,11 @@
     "status": "under-review",
     "reason": "49 stars, AGPL-3.0 observed 2026-12-16 on primary GitHub page; native GTK4/Go unofficial WhatsApp client using whatsmeow, not web wrapper. India affiliation via https://github.com/lugvitc and https://lugvitc.tech/. Verify linked-device credential storage, protocol risks, release authenticity, native runtime and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/opensourcebharat/lekhini",
+    "status": "under-review",
+    "reason": "6 stars, MIT, 28 commits observed 2026-12-16; explicit Made in India statement. Desktop annotation overlay with documented multi-display, undo/redo and screen capture architecture. Optional local/cloud AI; audit privacy, implementation, releases and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
