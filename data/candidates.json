@@ -646,5 +646,11 @@
     "status": "under-review",
     "reason": "Apache-2.0 licensed India-focused environmental/geospatial research platform; search listing confirms fewer than 100 stars on 2026-12-16. README documents Sentinel-5P/TROPOMI HCHO observations, ground AQI data, XGBoost regression, DBSCAN/Haversine clustering and Streamlit mapping/dashboard. Project originated as a concept for the ISRO-organized Bharatiya Antariksh Hackathon 2026; team explicitly says it was not shortlisted and that AtmosGrid is independent, not ISRO-endorsed. Crucial limitations disclosed by authors: current ground data cover only Delhi, Uttar Pradesh, Maharashtra and Telangana (6 stations, 4 territories); reported 66 tests and evaluation metrics are maintainer-reported; no validated nationwide surface-AQI model exists. Treat it as a research prototype, not an operational AQI forecast or pollution attribution product. Verify data provenance, satellite processing, split methodology, leakage, spatial generalization, reproducibility and environment/API setup; no scientific replication or runtime test performed.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/piyushkataria0403-ctrl/isl-connect",
+    "status": "under-review",
+    "reason": "MIT-licensed early-stage accessibility prototype exploring Indian Sign Language and spoken-language communication. Maintainer's public GitHub profile identifies Piyush Kataria as a postgraduate student at India's National Forensic Sciences University: https://github.com/piyushkataria0403-ctrl/piyushkataria0403-ctrl. README documents webcam hand-landmark visualization with MediaPipe/OpenCV, opt-in online Google speech transcription, basic CLI tests, and planned but not yet delivered ISL dataset/recognition work. Critical boundary: maintainer explicitly says this is NOT an ISL translator and 31 manual recognition checks are functional checks, not recognition accuracy. Model checksums not independently verified; speech mode sends audio externally after consent. No interpreter replacement or high-stakes communication claim. User/community validation, accessible UX review, data consent, security and real signer evaluation remain open.",
+    "checked_on": "2026-12-16"
   }
 ]
