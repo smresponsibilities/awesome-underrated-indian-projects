@@ -340,5 +340,11 @@
     "status": "under-review",
     "reason": "3 stars, MIT in primary GitHub snapshot crawled two weeks before 2026-12-16; Rust/Axum local development process manager with dashboard, log streaming and build/run configuration. Explicit India affiliation https://bipul.in/ and https://gist.github.com/BipulRaman. Documented Windows/macOS/Linux release filenames but actual artifacts not verified. Audit localhost binding, command execution, logs, installation and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/phravins/QuantumBilling",
+    "status": "under-review",
+    "reason": "12 stars, MIT, 266 commits observed 2026-12-16. Elixir/Phoenix LiveView self-hosted Indian GST invoicing, e-invoicing and e-way bill tooling. Community project under https://osworks.in/; author announcement https://forum.fossunited.org/t/try-quantumbilling-open-source-gst-billing-for-indian-businesses/9745. Explicit maintainer India affiliation still requires confirmation. Verify tax calculations, credential storage, runtime, regulatory accuracy and consent; no compliance certification.",
+    "checked_on": "2026-12-16"
   }
 ]
