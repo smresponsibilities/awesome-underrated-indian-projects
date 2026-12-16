@@ -292,5 +292,11 @@
     "status": "under-review",
     "reason": "10 stars, Apache-2.0, 90 commits observed 2026-12-16; C99 entity-component UI engine with modular rendering, layout and source SDK. Author post https://forum.fossunited.org/t/tether-a-low-level-engine-for-building-ui-frameworks-in-c/9639. Default build uses Chitra, previously rejected as a separate candidate; do not reopen that decision. Verify independent project quality, dependency relationship, India affiliation, build and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smirk-dev/sotto",
+    "status": "under-review",
+    "reason": "21 stars, MIT, 15 commits observed 2026-12-16; Windows local dictation using Whisper/OpenVINO with English, Hindi and Hinglish support. Author's GitHub gist profile https://gist.github.com/smirk-dev states Noida, India. Downloadable Windows x64 ZIP documented; unsigned executable and initial model download; verify artifact provenance, originality, privacy, runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
