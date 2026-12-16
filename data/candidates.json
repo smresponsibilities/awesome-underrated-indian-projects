@@ -592,5 +592,11 @@
     "status": "requires-manual-verification",
     "reason": "Apache-2.0, source README/package.json inspected 2026-12-16. MCP connectors for TallyPrime, Zoho Books and GST, with typed tools, dry-run-first writes, idempotency, human approval for destructive actions and tamper-evident audit trail. README labels connectors beta and explicitly states no IRP/GSP integration for GST; a claimed 30/30 Tally live checks is project-published and not independently repeated. Verify maintainer India affiliation, current <100 stars, connector security, secret handling, audit immutability, financial write authorization and reproducibility. Requires manual verification; no live accounting systems connected.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/tungaantu/BillSathi",
+    "status": "under-review",
+    "reason": "MIT-licensed offline-first Windows GST billing, POS, inventory and accounting desktop application; current public GitHub snapshot 2 stars, so qualifies for under-100-star research. Developer profile README explicitly says Antu Tunga is a developer from India https://github.com/tungaantu/tungaantu. Stack: Electron, React, TypeScript, SQLite/sql.js, Drizzle, English/Hindi; integer-paise calculations and transactional writes documented. Release 0.1.0 is an early public release. README explicitly discloses unsigned Windows installer, local SQLite database not encrypted, single-computer operation, manual UPI confirmation, possible slower saves for very large datasets, and financial-year opening-balance edit restriction. Release SHA256SUMS supports download integrity but not publisher identity. No physical testing, security certification, tax filing/IRN, multi-device or printer compatibility claim. Explicit owner consent still required before admission.",
+    "checked_on": "2026-12-16"
   }
 ]
