@@ -398,8 +398,9 @@
   {
     "url": "https://github.com/Codegres-com/Bhasini",
     "status": "under-review",
-    "reason": "0 stars, MIT observed 2026-12-16. Blazor WASM rich-text editor with C# transliteration engine supporting 22 scheduled languages, derived from Kannada Nudi web editor. Bangalore company affiliation https://codegres.com/about/. Verify upstream attribution, actual language accuracy, Windows packaging, privacy (browser dictation may be remote), runtime and consent.",
-    "checked_on": "2026-12-16"
+    "reason": "0 stars, MIT observed 2026-12-16. Blazor WASM rich-text editor with C# transliteration engine supporting 22 scheduled languages, derived from Kannada Nudi web editor. Bangalore company affiliation https://codegres.com/about/. Verify upstream attribution, actual language accuracy, Windows packaging, privacy (browser dictation may be remote), runtime and consent. Maintainer permission and India-scope confirmation requested in issue #46; pending.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46"
   },
   {
     "url": "https://github.com/Naveen2070/min-mozhi",
@@ -873,5 +874,54 @@
     "reason": "MIT-licensed meta-directory for Indian FOSS projects, built with Next.js 16, TypeScript and Tailwind. README describes eligibility through Indian founders/core maintainers, Indian organizations/institutions or projects serving Indian communities; project owners submit TOML records that are schema-validated before a generated search index and site build. Repository contains a reference TOML schema, project submission workflow and CI for index generation/site build. Copyright notice names West Bengal Free and Open Source Society, but maintainer has been asked to confirm the relationship and correct India-affiliation record in issue #43. This is a directory/curation tool, not a standalone product; no claim that its catalogue is exhaustive or independently audited. License and source reviewed, code not run. Creator permission and affiliation confirmation pending: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/43.",
     "checked_on": "2026-12-16",
     "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/43"
+  },
+  {
+    "url": "https://github.com/knadh/dictpress",
+    "status": "requires-manual-verification",
+    "reason": "AGPL-3.0 single-binary dictionary publishing server, currently a Rust rewrite with SQLite storage. README documents multilingual dictionaries, paginated glossaries, HTTP/JSON search APIs, Lua-pluggable tokenizers, CSV import, admin curation and moderation. Linked examples include Olam (English/Malayalam and Malayalam/Malayalam), Alar (Kannada/English) and Sourashtra dictionary. Repository owner is knadh; India-developer affiliation is not established from the repository evidence reviewed. Permission and India-scope confirmation requested in issue #47. No claim that example dictionaries are owned by Dictpress or independently audited; runtime/security and dataset rights not tested.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/47"
+  },
+  {
+    "url": "https://github.com/jjkavalam/malayalam-typing-tutor",
+    "status": "requires-manual-verification",
+    "reason": "MIT-licensed, browser-based Malayalam Inscript typing tutor. README says users open index.html locally, enable the operating-system Malayalam keyboard and practise; its specific teaching point is joining vowel signs (matras) to the preceding character. Very small educational utility, not a keyboard/input method or a certification tool. Current browser compatibility and the maintainer's India affiliation have not been independently verified. Permission and scope confirmation requested in issue #45.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/45"
+  },
+  {
+    "url": "https://github.com/smc/payyans-go",
+    "status": "under-review",
+    "reason": "LGPL-3.0 Go port of the Payyans Malayalam legacy-ASCII conversion logic, with a CLI and shared-library goal. GitHub README explicitly says canonical source is https://gitlab.com/smc/payyans-go and that this GitHub repository is a mirror. ASCII-to-Unicode conversion is marked complete; Unicode-to-ASCII, broader font maps and more unit tests remain unfinished in the README. Conversion accuracy has not been independently tested. SMC maintainer permission and canonical-source confirmation requested in the grouped issue #48.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/48"
+  },
+  {
+    "url": "https://github.com/smc/tesseract-ocr-web",
+    "status": "under-review",
+    "reason": "MIT-licensed browser UI for Tesseract.js OCR of English and Malayalam images, with an editor and spellchecker workflow for proofreading recognized text. The README documents npm install and production build commands but does not establish current browser compatibility or measured recognition accuracy. GitHub repository is an SMC project source; maintainer permission and canonical-source confirmation requested in grouped issue #48. No OCR benchmark or browser matrix reproduced.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/48"
+  },
+  {
+    "url": "https://github.com/smc/malayalam-tokenizer",
+    "status": "under-review",
+    "reason": "MIT-licensed Rust project for training and evaluating Malayalam BPE and Unigram subword tokenizers on Hugging Face tokenizers. README links published Malayalam BPE/Unigram models and reports nine intrinsic evaluation measures, including Rényi entropy, fertility, morphological consistency and OOV rate; it documents cargo build/test and publish workflows. Reported comparisons and model quality have not been independently reproduced; model artifacts and corpus rights need separate review from source-code licensing. SMC permission and canonical-source confirmation requested in grouped issue #48.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/48"
+  },
+  {
+    "url": "https://github.com/smc/mlmorph",
+    "status": "requires-manual-verification",
+    "reason": "Malayalam finite-state-transducer morphology analyser and generator using SFST formalism. README reports recognition of 80%+ of words in a 50,000-word test corpus and links a web interface and related spellchecker/LibreOffice work. These figures are project-reported, not independently reproduced. The GitHub mirror's root LICENSE file was not found during this review; verify the canonical GitLab licence, model/lexicon terms, current test-corpus coverage and package provenance before admission. SMC permission and canonical-source confirmation requested in grouped issue #48.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/48"
+  },
+  {
+    "url": "https://github.com/smc/swanalekha",
+    "status": "requires-manual-verification",
+    "reason": "Malayalam input method associated with Swathanthra Malayalam Computing; the candidate's stated MIT-like licence and web deployment are recorded in existing issue #55, but the GitHub mirror README is empty and primary development is reportedly on GitLab. Current source, installation, browser compatibility, maintenance state and canonical licence were not established in this review. Keep as a research lead only; SMC permission and canonical-source confirmation requested in grouped issue #48.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/48"
   }
 ]
