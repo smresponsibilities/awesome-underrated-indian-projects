@@ -376,5 +376,11 @@
     "status": "under-review",
     "reason": "33 stars, MIT per README, 98 commits in GitHub snapshot reviewed 2026-12-16. Frappe conference-management application from FOSS United India. Historical implementation; verify whether superseded by current platform, fix/verify stale install instructions, inspect actual workflows and consent before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/LTSpiceToKiCadConverter",
+    "status": "under-review",
+    "reason": "14 stars, GPL-3.0, official IIT Bombay FOSSEE attribution on GitHub reviewed 2026-12-16. LTspice schematic and library conversion to KiCad/eSim. Distinct from PSpice converter. Historical instructions include overly permissive chmod 777; do not recommend. Verify modern KiCad compatibility, maintenance, output correctness and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
