@@ -328,5 +328,11 @@
     "status": "under-review",
     "reason": "1 star, MIT, 5 commits in primary GitHub snapshot crawled 2026-12-14 and reviewed 2026-12-16. Electron developer browser with header rules, JSON inspection, cookie editing and request mocking. Explicit Bengaluru affiliation https://gist.github.com/rajeshkumaravel. README documents unsigned builds; verify release assets, isolated browser sessions, Chromium patch cadence, original code and runtime; consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/satyamyadav/zanto-rust",
+    "status": "under-review",
+    "reason": "3 stars, MIT in primary repository snapshot reviewed 2026-12-16; Rust/Tauri local-first AI desktop/CLI workspace, permission-gated file and shell tools, SQLite, optional remote providers. India affiliation not established by public GitHub profile. Unsigned Windows and unnotarized macOS builds; verify source, release, actual data flows, permission enforcement and consent. Hold pending affiliation.",
+    "checked_on": "2026-12-16"
   }
 ]
