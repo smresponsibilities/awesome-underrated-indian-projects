@@ -560,7 +560,7 @@
   {
     "url": "https://github.com/denispaul2406/india-business-mcp-server",
     "status": "under-review",
-    "reason": "MIT, author self-identifies as RV University Bengaluru CS student in public profile README; source README, package.json and src/index.ts inspected 2026-12-16. Node/TypeScript MCP server exposes IFSC/pincode lookups, PAN/GSTIN format/checksum validation and static tax-rule calculations for contractor onboarding. Crucial limitation: structural validation is NOT live verification with government/bank registries, and README examples recommend TDS/GST treatment that needs current chartered-accountant/legal review; never use outputs alone for payment or statutory filing. Audit hardcoded thresholds/rates, API provenance, PII handling, logs, sample identifiers, cache staleness and tests. Verify current <100 stars, CI, live endpoint behavior, and maintainer consent; no real PAN/GSTIN submitted.",
+    "reason": "MIT-licensed TypeScript MCP server for Indian contractor compliance: GSTIN/PAN structural validation, IFSC/PIN lookups, TDS/tax helpers and logistics tools. GitHub repository API verified 1 star (<100 gate), MIT license, non-fork, TypeScript, and India topic on 2026-12-16. README explicitly scopes GSTIN/PAN checks as structural validation rather than official registry verification. Commit metadata uses an @rvu.edu.in author address, providing institutional India-affiliation evidence; preserve for review without publishing personal contact data. Security/tax correctness, upstream API behavior and consent remain unverified. Candidate only; no admission.",
     "checked_on": "2026-12-16"
   },
   {
