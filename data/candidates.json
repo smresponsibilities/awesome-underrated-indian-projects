@@ -154,5 +154,17 @@
     "status": "rejected",
     "reason": "Editorial decision pending; no outreach or admission authorized. Directory-owner editorial decision: rejected 2026-12-16. Do not promote without new approval.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/areycruzer/substrate-friction",
+    "status": "under-review",
+    "reason": "Substrate Friction: 2 stars, MIT license observed; regression test-selection benchmark and fail-closed verification gate; maintainer listed in https://www.fossunited.org/grants/directory . Verify India affiliation and reproduce benchmark. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Anooppandikashala/invoiso",
+    "status": "under-review",
+    "reason": "Invoiso: 66 stars, MIT license observed, offline invoicing desktop app with public releases; https://invoiso.co.in/about.html . Verify affiliation, release and runtime. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
   }
 ]
