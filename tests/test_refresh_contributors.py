@@ -105,10 +105,13 @@ class RefreshTests(unittest.TestCase):
             self.assertIn("github.event_name == 'push'", job)
             self.assertIn("github.event_name == 'workflow_dispatch'", job)
             self.assertNotIn("github.event.pull_request", job)
-            self.assertNotIn("!inputs.base_sha", job)
+            self.assertNotIn("pull_request_target", job)
             self.assertIn('test "$(git rev-parse HEAD)" = "$BASE_SHA"', job)
         self.assertIn("github.event_name == 'schedule'", review)
         self.assertNotIn("github.event_name == 'schedule'", feedback)
+        refresh = (ROOT / ".github/workflows/refresh-contributors.yml").read_text()
+        self.assertIn("  schedule:", refresh)
+        self.assertNotIn("pull_request_target:", refresh)
 
 
 
