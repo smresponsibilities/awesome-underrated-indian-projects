@@ -274,5 +274,23 @@
     "status": "under-review",
     "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 12 stars, AGPL-3.0, identity-aware reverse proxy, last updated 2026-09-22; primary repository accessible. Verify threat model, identity provider support, configuration safety and runtime before admission; consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/iamd3vil/hedwig",
+    "status": "under-review",
+    "reason": "80 stars, AGPL-3.0, 222 commits on primary GitHub page observed 2026-12-16; Rust SMTP relay with persistent queue, DKIM, MTA-STS, TLS, metrics and v0.14.0 binary/checksum links. Organizational association via https://zerodha.tech/projects/ (catalog count 79 differs from current GitHub 80). Verify actual release, secure relay configuration, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Nishthajain7/Vaani",
+    "status": "under-review",
+    "reason": "14 stars, MIT, 10 commits observed 2026-12-16; C++20/ONNX Hinglish intent and slot extraction with Android JNI wrapper, model and test files. Author announcement https://forum.fossunited.org/t/vaani-offline-first-indic-nlu-phonetic-normalization-engine-in-c-17-quantized-onnx/9707; independent explicit India affiliation not established. Benchmark claims unreplicated, Android packaging limitations, dataset/model licensing and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Yuvi-GD/Tether",
+    "status": "under-review",
+    "reason": "10 stars, Apache-2.0, 90 commits observed 2026-12-16; C99 entity-component UI engine with modular rendering, layout and source SDK. Author post https://forum.fossunited.org/t/tether-a-low-level-engine-for-building-ui-frameworks-in-c/9639. Default build uses Chitra, previously rejected as a separate candidate; do not reopen that decision. Verify independent project quality, dependency relationship, India affiliation, build and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
