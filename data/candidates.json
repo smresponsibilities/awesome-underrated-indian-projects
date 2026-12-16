@@ -334,5 +334,11 @@
     "status": "under-review",
     "reason": "3 stars, MIT in primary repository snapshot reviewed 2026-12-16; Rust/Tauri local-first AI desktop/CLI workspace, permission-gated file and shell tools, SQLite, optional remote providers. India affiliation not established by public GitHub profile. Unsigned Windows and unnotarized macOS builds; verify source, release, actual data flows, permission enforcement and consent. Hold pending affiliation.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/BipulRaman/AppNest",
+    "status": "under-review",
+    "reason": "3 stars, MIT in primary GitHub snapshot crawled two weeks before 2026-12-16; Rust/Axum local development process manager with dashboard, log streaming and build/run configuration. Explicit India affiliation https://bipul.in/ and https://gist.github.com/BipulRaman. Documented Windows/macOS/Linux release filenames but actual artifacts not verified. Audit localhost binding, command execution, logs, installation and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
