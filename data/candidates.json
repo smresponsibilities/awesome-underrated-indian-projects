@@ -316,5 +316,11 @@
     "status": "under-review",
     "reason": "72 stars, MIT, 533 commits on primary GitHub page observed 2026-12-16; Frappe examination platform with grading, question management and video proctoring; listed in https://zerodha.tech/projects/ as built/dogfooded at Zerodha. Hold for privacy and security review, recording consent/retention, accessibility and runtime verification; no efficacy/fairness claim. Maintainer consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/joeirimpan/listmonk-messenger",
+    "status": "under-review",
+    "reason": "78 stars and MIT in official Zerodha engineering catalog https://zerodha.tech/projects/ reviewed 2026-12-16; catalog last updated June 23 2026. Primary GitHub repository accessible; lightweight HTTP webhook forwarding from listmonk to messaging platforms. Confirm current GitHub star count, webhook authentication, secret handling, runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
