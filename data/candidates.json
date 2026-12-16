@@ -397,8 +397,8 @@
   },
   {
     "url": "https://github.com/Codegres-com/Bhasini",
-    "status": "under-review",
-    "reason": "0 stars, MIT observed 2026-12-16. Blazor WASM rich-text editor with C# transliteration engine supporting 22 scheduled languages, derived from Kannada Nudi web editor. Bangalore company affiliation https://codegres.com/about/. Verify upstream attribution, actual language accuracy, Windows packaging, privacy (browser dictation may be remote), runtime and consent. Maintainer permission and India-scope confirmation requested in issue #46; pending.",
+    "status": "requires-manual-verification",
+    "reason": "Creator @Codegres-com explicitly approved listing with “Sure. Go ahead and List it” in issue #46: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46#issuecomment-7773105659. Consent is satisfied; do not ask again. Repository README describes an MIT-licensed Blazor WebAssembly editor for phonetic and InScript input across India's 22 scheduled languages, with text/DOCX export and a Windows app. Candidate record cites Codegres Bangalore company affiliation at https://codegres.com/about. Admission is held for source-provenance review: README says it grew out of KannadaNudiEditor/KannadaNudiWeb, but that upstream repository currently returns 404. Maintainer was asked in existing issue #46 for canonical source/attribution or confirmation of independent MIT-licensed implementation. Not yet admitted; no language accuracy or Windows compatibility testing claimed.",
     "checked_on": "2026-12-16",
     "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46"
   },
