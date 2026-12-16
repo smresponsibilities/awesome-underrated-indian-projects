@@ -89,5 +89,56 @@
       "https://github.com/priyanshujain/sanderling/blob/master/README.md",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7#issuecomment-7760271449"
     ]
+  },
+  {
+    "name": "PDF Linguist",
+    "category": "Productivity",
+    "url": "https://github.com/NitinReddy-A/PDF_Linguist",
+    "primary_source": "https://github.com/NitinReddy-A/PDF_Linguist",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162",
+    "affiliation_evidence": "Maintainer confirms being the maintainer and based in Bengaluru, India.",
+    "description": "Python toolkit for translating digital, scanned and legacy-font PDFs into Indian languages, with Tesseract OCR, paragraph-level layout handling and HarfBuzz-shaped Indic text rendering.",
+    "verified_on": "2026-12-16",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT (repository LICENSE file; GitHub API metadata reports NOASSERTION)",
+      "stars_at_admission": 8,
+      "stars_observed": 8,
+      "implementation": "README, pyproject.toml and tests/CI documentation inspected; runtime not executed. Source manifest version 2.0.0; no GitHub release.",
+      "release": "2.0.0 (pyproject.toml)",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162",
+      "limitations": "Google Translate mode sends document text to an external service. Offline IndicTrans2 needs separate model downloads and its own model/data licence review. OCR and layout fidelity have not been independently benchmarked on representative documents."
+    },
+    "sources": [
+      "https://github.com/NitinReddy-A/PDF_Linguist",
+      "https://github.com/NitinReddy-A/PDF_Linguist/blob/main/pyproject.toml",
+      "https://github.com/NitinReddy-A/PDF_Linguist/blob/main/tests",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162"
+    ]
+  },
+  {
+    "name": "India Business MCP Server",
+    "category": "Developer tools",
+    "url": "https://github.com/denispaul2406/india-business-mcp-server",
+    "primary_source": "https://github.com/denispaul2406/india-business-mcp-server",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290",
+    "affiliation_evidence": "Maintainer @denispaul2406 explicitly approved the listing and requested attribution to the GitHub handle.",
+    "description": "TypeScript MCP server for Indian contractor and business onboarding, with IFSC and PIN-code lookups, GSTIN/PAN structural checks, and local GST/TDS helper tools.",
+    "verified_on": "2026-12-16",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 1,
+      "stars_observed": 1,
+      "implementation": "README, package.json and MIT LICENSE inspected; package metadata version 1.0.4. Runtime and financial calculations not independently tested.",
+      "release": "1.0.4 (package.json)",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290",
+      "limitations": "GSTIN/PAN checks validate structure and checksums; they do not query official registries. IFSC/PIN lookups use external APIs. GST/TDS rules are not legal or tax advice and require current official-source review."
+    },
+    "sources": [
+      "https://github.com/denispaul2406/india-business-mcp-server",
+      "https://github.com/denispaul2406/india-business-mcp-server/blob/main/package.json",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290"
+    ]
   }
 ]
