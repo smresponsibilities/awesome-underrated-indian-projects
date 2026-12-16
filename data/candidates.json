@@ -616,5 +616,23 @@
     "status": "under-review",
     "reason": "0 GitHub stars observed 2026-12-16; Apache-2.0. Manifest V3/WXT/TypeScript Chrome extension for downloading filed GSTR-1 and GSTR-3B documents from an already-authenticated GST Portal session. Publisher's official terms identify SPMS Comply Eaze Solutions LLP, registered in Rajasthan, India. Source and official policy state no GST password/OTP/CAPTCHA/session-token capture, no analytics, and local downloads only; permissions are limited to four GST hosts. Beta/pre-1.0; independent permission/source audit and extension-store release verification remain outstanding. It must not bypass portal controls or upload documents. No GSTN affiliation; candidate only pending consent and owner approval.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/wbfoss/fossradar",
+    "status": "under-review",
+    "reason": "MIT-licensed Git-backed directory platform by West Bengal Free and Open Source Society; 11 GitHub stars observed 2026-12-16. README links the live India open-source directory fossradar.dev as the reference implementation. Stack: Next.js 16, TypeScript, TOML/Git content store, fuzzy search, category filters, geographic visualization, submission forms, GitHub OAuth/PR creation, duplicate detection, validation CI and scheduled metadata enrichment. India provenance comes from the publisher society and its explicit live India reference. Audit OAuth scopes, webhook validation, file upload handling, directory submissions, anti-spam controls, deployment secrets and data integrity before production adoption. MIT license confirmed; no runtime install test or security audit.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/peopleofproduct/Panini",
+    "status": "under-review",
+    "reason": "Apache-2.0; 4 GitHub stars observed 2026-12-16. Indian open-finance and financial-data engine published by People of Product, whose public profile identifies India. TypeScript + Python, zero runtime dependencies per project docs. Features include extraction of CSV/XLSX/password-protected PDF/SMS bank statements; rule-based parsing for Indian bank narrations; explainable cash-flow/FOIR insights; forensic integrity checks; ReBIT Account Aggregator, ONDC and OCEN validators; and optional FIU protocol client. README explicitly says the scorecard is not a calibrated credit score and deployment requires ongoing grammar maintenance. High-stakes financial data: independently audit statement parsing, false positives, bank format coverage, AA crypto/protocol implementation, authorization, and performance before reliance. No financial decision, lending suitability, compliance or security certification claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/peopleofproduct/payrekha",
+    "status": "under-review",
+    "reason": "Apache-2.0 open-source payout-intent firewall for Indian NBFCs, digital lenders, payment aggregators and crypto exchanges; publisher People of Product publicly identifies India/Mumbai. Project README marks it ALPHA; intended to require a separately signed business intent before a payout can proceed, and maps 18 rules to CERT-In Advisory CIAD-2026-0058. The advisory exists on the official CERT-In 2026 list, issued 4 Nov 2026: https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2026. Treat all performance and efficacy metrics as maintainer claims, not independent validation. Must be evaluated in replay/shadow mode first with synthetic or authorized data; review key separation, intent signing, policy bypass, idempotency, fail-open/closed behavior, beneficiary binding, rollback, observability and operational safety before any enforcement. Not a certified payment-security product; no production deployment recommendation.",
+    "checked_on": "2026-12-16"
   }
 ]
