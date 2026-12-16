@@ -810,5 +810,11 @@
     "reason": "MIT-licensed India-focused civic data platform. README describes ingestion of official civic/election/finance datasets, normalization and reconciliation into PostgreSQL, source records/object storage, and a FastAPI/Next.js interface with grounded civic Q&A that returns DATA_NOT_AVAILABLE when no database fact is available. India relevance is the project's explicit national civic-data purpose; maintainer location is not inferred. GitHub docs and Docker Compose inspected, not run. Compose defaults include weak development credentials (PostgreSQL and MinIO); replace with secrets and harden access before non-local deployment. Claims that sources are official/verified are maintainer-described and not independently audited here. Permission pending in issue #21. No admission or data accuracy certification claimed.",
     "checked_on": "2026-12-16",
     "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/21"
+  },
+  {
+    "url": "https://github.com/Computer-access/Sulekhanee-Native-Keyboard",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0-or-later Windows input software for 13 Indian languages with source builds, configurable native keyboard layouts, editor/font conversion, NVDA support, signed-release policy and offline privacy documentation. Computer-access India affiliation still needs independent confirmation and maintainer permission is required before final directory publication.",
+    "checked_on": "2026-12-16"
   }
 ]
