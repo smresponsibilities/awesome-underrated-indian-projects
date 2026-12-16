@@ -472,5 +472,23 @@
     "status": "under-review",
     "reason": "62 stars, MIT, 330 commits observed 2026-12-16. Self-hosted Next.js/Prisma/MySQL dental practice management including appointments, charting, billing and portal. Chennai affiliation https://github.com/abinauv. Health-data security, access controls, backups, optional AI/teleconsultation data flows and deployment require rigorous independent review; no clinical or regulatory compliance claim. Consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/amfoss/Verdelta",
+    "status": "under-review",
+    "reason": "0 stars, MIT, 13 commits observed 2026-12-16. Compares PyPI package versions in disposable Linux VM via strace file/network/process observations and dependency attribution; early 0.1.0.dev0 with fixture tests, no real-malware evaluation or detection-rate claims. India affiliation verified via https://github.com/amfoss (Amrita Vishwa Vidyapeetham, Amritapuri). Verify isolation, build, reproducibility and consent before admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/amfoss/root",
+    "status": "under-review",
+    "reason": "4 stars, GPL-3.0, 315 commits observed 2026-12-16. Rust backend for amFOSS club applications; source, database migrations, Dockerfile and docs present. India affiliation https://github.com/amfoss (Amrita Vishwa Vidyapeetham, Amritapuri). Verify general reuse value, maintenance, auth, privacy of member data and consent; no deployed-system testing.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/amfoss/amd",
+    "status": "under-review",
+    "reason": "2 stars, GPL-3.0, 221 commits in retrieved repository snapshot 2026-12-16 (older crawl). Rust/Serenity Discord bot supporting amFOSS operations. India affiliation https://github.com/amfoss. Verify live star count, current maintainership, reusable functionality, permissions and consent; no runtime test.",
+    "checked_on": "2026-12-16"
   }
 ]
