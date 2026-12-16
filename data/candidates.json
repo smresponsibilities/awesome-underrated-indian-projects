@@ -310,5 +310,11 @@
     "status": "under-review",
     "reason": "7 stars, AGPL-3.0 observed 2026-12-16. Tauri local-first nested project management with flow view; README links signed/notarized universal macOS DMG; Windows/Linux source-build only. Faridabad affiliation via https://www.vocso.com/software-development-services-company and README. Verify actual signature, runtime and no-network claim; consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/lebmatter/exampro",
+    "status": "under-review",
+    "reason": "72 stars, MIT, 533 commits on primary GitHub page observed 2026-12-16; Frappe examination platform with grading, question management and video proctoring; listed in https://zerodha.tech/projects/ as built/dogfooded at Zerodha. Hold for privacy and security review, recording consent/retention, accessibility and runtime verification; no efficacy/fairness claim. Maintainer consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
