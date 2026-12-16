@@ -640,5 +640,11 @@
     "status": "under-review",
     "reason": "MIT-licensed Python client for the Government of India's Open Government Data (data.gov.in) API. Primary README documents API-key authentication, metadata synchronization, search, and resource download workflows, including a large metadata catalogue; the API key must be kept secret and users must observe the OGD platform's terms/licensing for each dataset. India relevance is directly grounded in the official Government of India data platform. The maintainers' India affiliation is not yet independently confirmed; obtain authorized maintainer permission before publication. Verify API version/rate limits, current PyPI release, pagination, metadata freshness and dataset-specific reuse conditions. No runtime/API request tested; no blanket data-reuse or government endorsement claim.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/ayushcmd/atmos-grid",
+    "status": "under-review",
+    "reason": "Apache-2.0 licensed India-focused environmental/geospatial research platform; search listing confirms fewer than 100 stars on 2026-12-16. README documents Sentinel-5P/TROPOMI HCHO observations, ground AQI data, XGBoost regression, DBSCAN/Haversine clustering and Streamlit mapping/dashboard. Project originated as a concept for the ISRO-organized Bharatiya Antariksh Hackathon 2026; team explicitly says it was not shortlisted and that AtmosGrid is independent, not ISRO-endorsed. Crucial limitations disclosed by authors: current ground data cover only Delhi, Uttar Pradesh, Maharashtra and Telangana (6 stations, 4 territories); reported 66 tests and evaluation metrics are maintainer-reported; no validated nationwide surface-AQI model exists. Treat it as a research prototype, not an operational AQI forecast or pollution attribution product. Verify data provenance, satellite processing, split methodology, leakage, spatial generalization, reproducibility and environment/API setup; no scientific replication or runtime test performed.",
+    "checked_on": "2026-12-16"
   }
 ]
