@@ -550,5 +550,17 @@
     "status": "under-review",
     "reason": "MIT 2026 text-to-clay-stop-motion filmmaking software, locally generated video and audio without remote video-generation model per README; author Ibrahim Sultan, with India-focused docs/INDIA.md. Source README/LICENSE inspected 2026-12-16. India affiliation not established by India-specific documentation; verify developer location, current stars <100, output reproducibility, runtime dependencies, accessibility, provenance and consent. No rendering or installer execution.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/amanxthink11/quickqr",
+    "status": "under-review",
+    "reason": "MIT, maintainer self-identifies as Patna, Bihar, India in profile README. Source README and package.json directly inspected 2026-12-16: Next.js 16/React 19/TypeScript QR infrastructure, static client-side UPI/Wi-Fi/vCard QR, dynamic redirects, analytics, embeddable widgets and REST API; test and lint scripts declared. UPI intent generation is not payment processing or proof of settlement. Verify current <100 stars at admission, workflow results, tenant isolation, redirect abuse/open redirects, QR payload privacy, analytics consent, auth, backup and self-host install. Maintainer/editor consent not obtained; no service deployed or payment tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/denispaul2406/india-business-mcp-server",
+    "status": "under-review",
+    "reason": "MIT, author self-identifies as RV University Bengaluru CS student in public profile README; source README, package.json and src/index.ts inspected 2026-12-16. Node/TypeScript MCP server exposes IFSC/pincode lookups, PAN/GSTIN format/checksum validation and static tax-rule calculations for contractor onboarding. Crucial limitation: structural validation is NOT live verification with government/bank registries, and README examples recommend TDS/GST treatment that needs current chartered-accountant/legal review; never use outputs alone for payment or statutory filing. Audit hardcoded thresholds/rates, API provenance, PII handling, logs, sample identifiers, cache staleness and tests. Verify current <100 stars, CI, live endpoint behavior, and maintainer consent; no real PAN/GSTIN submitted.",
+    "checked_on": "2026-12-16"
   }
 ]
