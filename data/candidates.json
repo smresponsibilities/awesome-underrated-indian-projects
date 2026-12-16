@@ -490,5 +490,17 @@
     "status": "under-review",
     "reason": "2 stars, GPL-3.0, 221 commits in retrieved repository snapshot 2026-12-16 (older crawl). Rust/Serenity Discord bot supporting amFOSS operations. India affiliation https://github.com/amfoss. Verify live star count, current maintainership, reusable functionality, permissions and consent; no runtime test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Anuraj-dev/voisu",
+    "status": "under-review",
+    "reason": "3 stars, MIT, 762 commits in older snapshot retrieved 2026-12-16; MIT Rust voice dictation; Linux local or cloud, Windows and macOS cloud via Deepgram/Groq. Self-reported IIT Madras affiliation https://github.com/Anuraj-dev; README documents COPR/AUR/apt, Windows installer and macOS DMG. Windows installer explicitly unsigned; direct release listing failed on 2026-12-16. Verify actual artifacts, recording consent, API data flows, keys, local mode and maintainer consent; no installer executed. Recheck live star count before admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/acuments/dock-invoice",
+    "status": "under-review",
+    "reason": "0 stars, AGPL-3.0 in official organization listing retrieved 2026-12-16; older source snapshot 3 commits. AGPL-3.0 Go/Fyne desktop invoice generator from Chennai-based Acuments https://github.com/acuments. Windows/Linux/macOS build instructions; release page https://github.com/acuments/dock-invoice/releases lists v0.1.0 and nightly, assets not verified. Supports domestic and export invoice layouts; audit tax logic, place-of-supply assumptions, local sensitive data storage, backup, signatures and consent. No tax compliance claim or installer execution.",
+    "checked_on": "2026-12-16"
   }
 ]
