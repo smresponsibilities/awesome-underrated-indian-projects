@@ -101,10 +101,10 @@
     "verified_on": "2026-12-16",
     "status": "documented",
     "metadata": {
-      "license": "MIT (repository LICENSE file; GitHub API metadata reports NOASSERTION)",
+      "license": "MIT",
       "stars_at_admission": 8,
       "stars_observed": 8,
-      "implementation": "README, pyproject.toml and tests/CI documentation inspected; runtime not executed. Source manifest version 2.0.0; no GitHub release.",
+      "implementation": "README, pyproject.toml and tests/CI documentation inspected; runtime not executed. Source manifest version 2.0.0; no GitHub release. GitHub API license metadata is NOASSERTION; repository LICENSE file itself contains the MIT licence.",
       "release": "2.0.0 (pyproject.toml)",
       "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162",
       "limitations": "Google Translate mode sends document text to an external service. Offline IndicTrans2 needs separate model downloads and its own model/data licence review. OCR and layout fidelity have not been independently benchmarked on representative documents."
