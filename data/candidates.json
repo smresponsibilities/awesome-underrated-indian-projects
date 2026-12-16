@@ -518,13 +518,13 @@
   {
     "url": "https://github.com/david0154/Nexuzy-Ledger",
     "status": "under-review",
-    "reason": "MIT, 0 stars in month-old repository snapshot accessed 2026-12-16. Publisher self-states Kolkata affiliation https://github.com/david0154. Local-server GST invoicing/accounting, stock and reporting; v1.10.93 release dated 2026-11-04 https://github.com/david0154/Nexuzy-Ledger/releases describes dedicated staff desktop apps and roles. Core uses browser UI; verify native staff artifacts, canonical repository identity, installation script/dependency provenance, local TLS trust, tax calculation, access control, optional cloud backups, current stars and consent. No runtime test or GST compliance claim.",
+    "reason": "MIT licensed, self-described Indian GST accounting product. Direct source inspection 2026-12-16: root package.json version 1.10.93, React/Vite frontend with Express local server, not a conventional native desktop executable. README documents platform launchers, localhost:47371 and separately packaged Electron staff clients; release asset presence/hash and client source not independently verified. README recommends remote PowerShell install.ps1 | iex and curl install.sh | bash: do NOT execute; audit downloaded code, dependencies, signing, backup, LAN TLS certificate trust, auth and tax logic. README's GST compliance, offline and security statements are vendor claims, not independent verification. Publisher affiliation, consent and current star threshold still require editorial gate. No installer executed or tax certification.",
     "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/Akshat978/DexNest",
     "status": "under-review",
-    "reason": "MIT, 4 stars in repository snapshot accessed 2026-12-16. Windows Electron/React/TypeScript productivity command center. Official v0.6.1 release notes https://github.com/Akshat978/DexNest/releases describe unsigned installer with published SHA-256, Google Calendar write integration and optional external AI in v0.6.0; not entirely offline with these enabled. Self-authored project post linked to https://ca.linkedin.com/in/akshat-sharma18 surfaced in search, but India affiliation not independently established; hold admission. Release assets not independently downloaded or hash-checked; review remote transfers, command execution, credentials, vault and consent.",
+    "reason": "MIT Windows Electron/React/TypeScript command center. Direct source inspection 2026-12-16: root package.json declares version 0.1.7 while prior release evidence references v0.6.1; determine package/workspace versioning and release-to-source parity before using any version claim. README describes local command palette, phone-to-PC transfer, vault, clipboard and optional integrations; offline-only and privacy statements are publisher claims, with optional external AI/Google Calendar requiring data-flow audit. Inspect installer hash/signature, command execution, secrets, localhost networking and update mechanism. India affiliation not independently established; hold admission. No binaries executed or consent obtained.",
     "checked_on": "2026-12-16"
   }
 ]
