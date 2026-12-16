@@ -250,5 +250,29 @@
     "status": "under-review",
     "reason": "86 stars and MIT license observed 2026-12-16; Monaco-based Codeforces editor, templates, dark theme, submission workflow and timer. Coauthor Devendra explicitly self-states India at https://addons.mozilla.org/en-US/firefox/user/18973032/. Official Chrome and Firefox stores. Audit API-key storage, network requests and code submission behavior; runtime, maintenance and consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/cvhariharan/checkpost",
+    "status": "under-review",
+    "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 16 stars, Apache-2.0, osquery manager, last updated 2026-11-08; primary repository accessible. India organizational association documented by official catalog; audit setup, endpoint permissions and runtime; consent pending. Counts are dated source observations, not live admission certification.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/joeirimpan/nomadboard",
+    "status": "under-review",
+    "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 10 stars, MIT, read-only Nomad status dashboard with restart detection and multi-DC support, last updated 2026-08-24. Primary repository accessible. Verify actual read-only permissions, auth, deployment and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vividvilla/gotp",
+    "status": "under-review",
+    "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 44 stars, MIT, Go template renderer and live preview in browser/CLI, last updated 2026-08-24. Primary repository accessible; inspect template execution boundaries, release/build and runtime; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/toriigateorg/torii",
+    "status": "under-review",
+    "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 12 stars, AGPL-3.0, identity-aware reverse proxy, last updated 2026-09-22; primary repository accessible. Verify threat model, identity provider support, configuration safety and runtime before admission; consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
