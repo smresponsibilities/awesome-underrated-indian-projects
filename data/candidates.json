@@ -244,5 +244,11 @@
     "status": "under-review",
     "reason": "7 stars, 39 commits, MIT license with explicit IIT Bombay/FOSSEE attribution observed 2026-12-16. C++ schematic conversion utility with examples and Linux binary. Historical 2014 copyright; verify current maintenance and compatibility with modern KiCad, source build and consent. Not ready for admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/MaanasSehgal/Codeforces-Lite",
+    "status": "under-review",
+    "reason": "86 stars and MIT license observed 2026-12-16; Monaco-based Codeforces editor, templates, dark theme, submission workflow and timer. Coauthor Devendra explicitly self-states India at https://addons.mozilla.org/en-US/firefox/user/18973032/. Official Chrome and Firefox stores. Audit API-key storage, network requests and code submission behavior; runtime, maintenance and consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
