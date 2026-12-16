@@ -458,20 +458,23 @@
   {
     "url": "https://github.com/stultus/scriptty",
     "status": "under-review",
-    "reason": "10 stars, MIT, 388 commits in primary GitHub snapshot crawled 2026-12-14, reviewed 2026-12-16. Offline Tauri/SvelteKit screenwriting app for Malayalam and English; Typst PDF export, scene navigation and Fountain/FDX import. Author's https://stultus.in/projects/ documents authorship and Swathanthra Malayalam Computing involvement. Signed Windows/macOS/Linux installers claimed; verify actual signatures, format interoperability, network behavior, runtime and consent.",
-    "checked_on": "2026-12-16"
+    "reason": "10 stars, MIT, 388 commits in primary GitHub snapshot crawled 2026-12-14, reviewed 2026-12-16. Offline Tauri/SvelteKit screenwriting app for Malayalam and English; Typst PDF export, scene navigation and Fountain/FDX import. Author's https://stultus.in/projects/ documents authorship and Swathanthra Malayalam Computing involvement. Signed Windows/macOS/Linux installers claimed; verify actual signatures, format interoperability, network behavior, runtime and consent. Permission requested in issue #36. Creator response pending. The directory record must retain the distinction between offline operation and unverified installer signatures.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/36"
   },
   {
     "url": "https://github.com/abinauv/coffer",
     "status": "under-review",
-    "reason": "1 star, AGPL-3.0, 147 commits observed 2026-12-16; Electron local-first Indian accounting, double-entry ledger, inventory and GST invoice/return preparation. Author explicitly states Chennai, India https://github.com/abinauv. Alpha; README explicitly states no tagged release or download. Verify source build, accounting accuracy, encryption, privacy and consent; no tax compliance claim.",
-    "checked_on": "2026-12-16"
+    "reason": "1 star, AGPL-3.0, 147 commits observed 2026-12-16; Electron local-first Indian accounting, double-entry ledger, inventory and GST invoice/return preparation. Author explicitly states Chennai, India https://github.com/abinauv. Alpha; README explicitly states no tagged release or download. Verify source build, accounting accuracy, encryption, privacy and consent; no tax compliance claim. Permission requested in issue #37. Creator response pending. Keep alpha/no-tagged-release status visible; do not claim independently verified GST calculations, encryption or accounting correctness.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/37"
   },
   {
     "url": "https://github.com/abinauv/dental-erp",
     "status": "under-review",
-    "reason": "62 stars, MIT, 330 commits observed 2026-12-16. Self-hosted Next.js/Prisma/MySQL dental practice management including appointments, charting, billing and portal. Chennai affiliation https://github.com/abinauv. Health-data security, access controls, backups, optional AI/teleconsultation data flows and deployment require rigorous independent review; no clinical or regulatory compliance claim. Consent pending.",
-    "checked_on": "2026-12-16"
+    "reason": "62 stars, MIT, 330 commits observed 2026-12-16. Self-hosted Next.js/Prisma/MySQL dental practice management including appointments, charting, billing and portal. Chennai affiliation https://github.com/abinauv. Health-data security, access controls, backups, optional AI/teleconsultation data flows and deployment require rigorous independent review; no clinical or regulatory compliance claim. Consent pending. Permission requested in issue #38. Creator response pending. Keep patient-data handling and security review as explicit limitations; do not claim clinical or regulatory certification.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/38"
   },
   {
     "url": "https://github.com/amfoss/Verdelta",
