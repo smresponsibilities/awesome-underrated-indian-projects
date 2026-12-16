@@ -779,5 +779,17 @@
     "status": "under-review",
     "reason": "MIT-licensed Python research package for webcam-based Indian Sign Language recognition. Package metadata names Mehuli Mukherjee and gives a PES University email address; issue #18 asks the creator to confirm Indian-developer scope rather than inferring location. Released code implements MediaPipe landmark-LSTM, ResNet-18/BiLSTM, DTW phrase enrolment/recognition and ordered word workflows; README explicitly states T5 is not implemented. No model checkpoints or raw training videos are bundled. Sample phrase templates contain one signer's landmarks and may perform poorly for others; signer-specific enrolment is recommended. Windows SAPI is used for speech in audio-enabled DTW apps. Research software only; no certification or independent accuracy claim. Creator permission and India-scope confirmation pending: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/18. No admission or independent testing claimed.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/iitb-research-code/indic-ocr-recognition",
+    "status": "requires-manual-verification",
+    "reason": "IIT Bombay research repository for development and hosting of trained Indic OCR recognition models. Institutional ownership gives explicit India affiliation and the repository contains project implementation rather than a generic India-themed demo. License, model provenance, supported scripts, evaluation results and redistribution terms still need manual verification before admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/Accessible-REAPER-Plugins",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0-or-later collection of keyboard- and screen-reader-accessible REAPER JSFX tools by Dr. Narayan B Raikar. Includes 17 audio effects, three music tools including Swarmandal Arp and Raga AutoTune, source generators, manuals and release automation. The same Computer-access organization also publishes the previously reviewed Sulekhanee accessibility project, but explicit India affiliation of the author/organization still needs independent confirmation; REAPER/NVDA/JAWS compatibility and release testing remain manual gates.",
+    "checked_on": "2026-12-16"
   }
 ]
