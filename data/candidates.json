@@ -538,5 +538,17 @@
     "status": "under-review",
     "reason": "Frappe organization India eKYC/eSign app. README inspected 2026-12-16: Digio sandbox/production settings, DocType integration and two-way webhook handling for identity verification/e-sign. Explicit India-focused service but repository licensing, current stars (<100 requirement), maintainer affiliation and implementation/security unverified. High-risk personal identity data: audit signature verification, secrets, retention, permissions, consent and applicable law; no production credentials, API calls or identity data handled.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/1919-14/ASHA-Voice",
+    "status": "under-review",
+    "reason": "MIT licensed voice-first structured health visit demo for Indian ASHA workers, built for India Runs on Voice hackathon. README inspected 2026-12-16 provides self-reported evaluation and uncertainty-based voice confirmations, with optional GLiNER tier and explicit not-medical-advice warning. Verify repository current stars (<100 at admission), developer India affiliation, dependency licenses, personal-health-data security, reproducibility, clinical claims and consent. No patient data or runtime testing.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/xIBBAx/clayvoyant",
+    "status": "under-review",
+    "reason": "MIT 2026 text-to-clay-stop-motion filmmaking software, locally generated video and audio without remote video-generation model per README; author Ibrahim Sultan, with India-focused docs/INDIA.md. Source README/LICENSE inspected 2026-12-16. India affiliation not established by India-specific documentation; verify developer location, current stars <100, output reproducibility, runtime dependencies, accessibility, provenance and consent. No rendering or installer execution.",
+    "checked_on": "2026-12-16"
   }
 ]
