@@ -836,5 +836,23 @@
     "reason": "MIT-licensed Python library for evaluating retrieval relevance, groundedness and answer relevance in seven Indian languages (Hindi, Marathi, Tamil, Bengali, Telugu, Gujarati and Punjabi). PyPI metadata inspected: version 0.1.13, Python 3.9+, CLI entry point and optional Streamlit dashboard; depends on sentence-transformers and NumPy. Repository includes a 210-record benchmark JSON and tests that load Indic embeddings and check metric behavior. These are project-provided examples/tests, not independent validation that metric scores predict real-world RAG quality. Maintainer's Indian-developer affiliation remains unconfirmed; confirmation and permission are requested in issue #20. Record model downloads, language-specific limitations and benchmark provenance before recommending for production evaluation.",
     "checked_on": "2026-12-16",
     "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/20"
+  },
+  {
+    "url": "https://github.com/AI4Bharat/Shoonya",
+    "status": "requires-manual-verification",
+    "reason": "MIT open-source annotation platform from AI4Bharat for building datasets for under-represented Indian languages. It supports OCR, ASR, TTS and parallel-data annotation, with documented Django/Docker backend and frontend setup. Institutional provenance and implementation are explicit; deployment/security posture, current maintenance and maintainer permission remain manual admission gates.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/AI4Bharat/Indic-Glossary-Explorer",
+    "status": "requires-manual-verification",
+    "reason": "MIT AI4Bharat glossary search/creation platform for multilingual translation workflows, with domain-aware English-to-Indic glossary pairs, batch upload, API schema and local setup documentation. Institutional India provenance and source implementation are explicit; current service dependencies, deployment status and maintainer permission need verification.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/AI4Bharat/Pralekha",
+    "status": "requires-manual-verification",
+    "reason": "MIT-licensed software pipeline from AI4Bharat for cross-lingual document alignment across 11 Indic languages and English, paired with a CC BY 4.0 dataset and published evaluation methodology. Repository documents setup, sharding, embedding and DAC/baseline pipelines. Code/data license boundaries, reproducibility, current maintenance and maintainer permission remain manual gates.",
+    "checked_on": "2026-12-16"
   }
 ]
