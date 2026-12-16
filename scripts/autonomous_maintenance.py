@@ -16,7 +16,8 @@ from check_links import public_endpoint, PinnedHTTPS
 from validate import ROOT, load, validate
 from review_freshness import review
 from maintenance_adapters import adapter, parse_metadata
-from maintenance_candidates import inspect_candidates
+from maintenance_candidates import inspect_candidates, candidate_url
+from maintenance_edge_guards import cache_record, api_projection, valid_api_value
 
 REPO = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+")
 MAX_BODY = 1024 * 1024
@@ -30,10 +31,11 @@ def repo_key(url):
     except (ValueError, TypeError):
         return None
     parts = p.path.strip("/").split("/")
-    if p.scheme != "https" or p.netloc.lower() != "github.com" or len(parts) != 2:
+    if (p.scheme != "https" or p.netloc.lower() != "github.com" or len(parts) != 2
+            or p.query or p.fragment or not isinstance(url, str) or any(ord(c) < 33 for c in url)):
         return None
     name = "/".join(parts).removesuffix(".git").lower()
-    if not REPO.fullmatch(name) or parts[1] in (".", ".."):
+    if not REPO.fullmatch(name) or name.split("/")[1] in (".", ".."):
         return None
     return name
 
@@ -41,7 +43,7 @@ def repo_key(url):
 def entries_urls(entry):
     return {u for u in [entry.get("url"), entry.get("primary_source"),
                         entry.get("affiliation_source"), *entry.get("sources", [])]
-            if isinstance(u, str) and u.startswith("https://")}
+            if candidate_url(u)}
 
 
 def rotate(items, limit, today, cadence=1):
@@ -95,10 +97,10 @@ class Monitor:
         self.api_blocked = False
 
     def get(self, url, api=False, adapter_kind=None):
-        if api and (urlsplit(url).netloc != "api.github.com" or not self.token or self.api_blocked):
+        if api and (not url.startswith("https://api.github.com/") or not self.token or self.api_blocked):
             return {"state": "unavailable"}, None
         key = hashlib.sha256((("api|" if api else "public|") + url + ("|" + adapter_kind if adapter_kind else "")).encode()).hexdigest()
-        old = self.cache.get(key, {})
+        old = cache_record(self.cache.get(key), api=api, url=url, adapter_kind=adapter_kind)
         headers = {"User-Agent": "DirectoryMaintenance/1.0", "Accept-Encoding": "identity"}
         if api:
             headers.update({"Authorization": "Bearer " + self.token,
@@ -108,7 +110,7 @@ class Monitor:
                 32 <= ord(c) < 127 for c in old["etag"]):
             headers["If-None-Match"] = old["etag"]
         status, etag, body = self.fetch(url, headers)
-        if status == 304 and "digest" in old:
+        if status == 304 and "digest" in old and "If-None-Match" in headers:
             return {"state": "changed-review" if old.get("pending") else "unchanged",
                     "http": 304, "digest": old["digest"]}, old.get("value")
         if api and status in (403, 429):
@@ -124,19 +126,11 @@ class Monitor:
         value = None
         if api:
             try:
-                raw = json.loads(body)
-                # Persist only selected public objective values, never issue text.
-                if "/search/repositories?" in url:
-                    value = [{"full_name": x["full_name"], "stars": x["stargazers_count"], "id": x["id"]}
-                             for x in raw["items"][:30]]
-                elif url.endswith("/releases/latest"):
-                    value = {k: raw.get(k) for k in ("tag_name", "published_at")}
-                elif "/issues/" in url:
-                    value = {k: raw.get(k) for k in ("number", "state", "comments", "updated_at")}
-                else:
-                    value = {k: raw.get(k) for k in ("id", "full_name", "stargazers_count",
-                              "archived", "disabled", "pushed_at")}
-                    value["license"] = (raw.get("license") or {}).get("spdx_id")
+                value = api_projection(url, json.loads(body))
+                if url.endswith("/releases/latest"):
+                    digest = hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
+                    state = "baseline" if not old.get("digest") else (
+                        "unchanged" if old["digest"] == digest else "changed-review")
             except (ValueError, TypeError, KeyError, AttributeError):
                 return {"state": "unavailable", "http": status}, None
         if adapter_kind:
@@ -241,7 +235,7 @@ def main():
     entries, candidates, config = (load(n) for n in ("entries.json", "candidates.json", "config.json"))
     validate(entries, config)
     try:
-        cache = json.loads(args.cache.read_text()) if args.cache.exists() else {}
+        cache = json.loads(args.cache.read_text()) if args.cache.exists() and args.cache.stat().st_size <= 16 * 1024 * 1024 else {}
         if not isinstance(cache, dict) or len(cache) > 10000 or any(not isinstance(v, dict) for v in cache.values()):
             cache = {}
     except (OSError, ValueError):
