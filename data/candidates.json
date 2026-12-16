@@ -694,5 +694,11 @@
     "status": "under-review",
     "reason": "AGPL-3.0; GitHub page showed 5 stars and 144 commits when checked 2026-12-16. Built by NODEDR INFOTECH PRIVATE LIMITED; official publisher page and maintainer site identify Raktim Ranjit. Self-hosted CRM and workforce operations platform: employee lifecycle records, attendance state machine, assignments, sales leads/call logs/follow-ups, CSV/Google Sheets import/export and bundled MCP integration. Stack includes NestJS, Next.js, TypeScript and PostgreSQL/Docker; README states a Windows MSIX app is built and CI-tested but Microsoft Partner Center submission is pending, while Docker/CasaOS are install options. Review employee/lead PII access controls, role matrix, Google Sheets scopes, MCP tool authorization, logs, secrets, signed packaging and database backup. No independent security or privacy audit; consent and owner approval required.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Santhosh-zeta/ColdGuard",
+    "status": "under-review",
+    "reason": "MIT-licensed Indian public-health research prototype for vaccine cold-chain temperature excursions. GitHub query confirmed under-100-star eligibility on 2026-12-16; README and LICENSE inspected. Maintainer's LinkedIn post explicitly links the Santhosh-zeta/ColdGuard repository and describes the work as his, supporting maintainer identity: https://www.linkedin.com/posts/santhosh---v_github-santhosh-zetacoldguard-kinetic-bayesian-activity-7504919126646132736-8BS4. README documents Arrhenius kinetics, Monte Carlo uncertainty, vaccine-specific potency models, USE/INVESTIGATE/DISCARD decision support, CLI/web/API and offline Android localization in six Indian languages. Critical scientific limitations are explicitly disclosed by the author: this is NOT a certified medical device; part of the validation dataset is synthetic; real published vaccine stability data are still missing; some uncertainty intervals are known to be too wide; Hindi translation needs review by a qualified ANM/health worker; independently derived activation energies and proper Bayesian MCMC remain planned. It must never replace SOPs or cold-chain officer judgment. No efficacy, wastage reduction or clinical safety claim; independent scientific/medical validation and owner approval required.",
+    "checked_on": "2026-12-16"
   }
 ]
