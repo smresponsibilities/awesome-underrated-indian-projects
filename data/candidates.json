@@ -298,5 +298,11 @@
     "status": "under-review",
     "reason": "21 stars, MIT, 15 commits observed 2026-12-16; Windows local dictation using Whisper/OpenVINO with English, Hindi and Hinglish support. Author's GitHub gist profile https://gist.github.com/smirk-dev states Noida, India. Downloadable Windows x64 ZIP documented; unsigned executable and initial model download; verify artifact provenance, originality, privacy, runtime and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/cvhariharan/mvm",
+    "status": "under-review",
+    "reason": "24 stars, MIT, 60 commits observed 2026-12-16 on primary repository; QEMU/KVM microVM development sandbox from container images, SSH, snapshots, 9p workspace mounts. India organizational association through https://zerodha.tech/projects/. Verify isolation, host mounts, image trust, release and runtime; consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
