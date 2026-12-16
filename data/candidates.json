@@ -822,5 +822,19 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0 Process Flow Diagram desktop software under IIT Bombay's FOSSEE organization. The PyQt application supports drag-and-drop process symbols, stream tables, multiple diagrams, save/load, Windows installation and standalone executable builds. Institutional India provenance and implementation are clear; current maintenance, dependency age, release integrity and maintainer permission still need verification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Creative-Dhanush/swara",
+    "status": "under-review",
+    "reason": "MIT-licensed Python speech translation and voice-transfer prototype. README describes a four-stage local pipeline using faster-whisper, NLLB-200, MMS-TTS and OpenVoice, with 11 Indian-language outputs and English input; transcript is editable before re-synthesis. After an initial model download of about 8 GB, the project runs locally without an API key; phone UI proxies the desktop server rather than loading a second model stack. Maintainer-reported CPU measurements: first-language output about 16 seconds, later languages about 0.4–0.7 seconds using speculative generation; not independently reproduced. Not real-time. README documents synthetic-audio watermarking and explicitly retains it. India-developer affiliation is not independently established from the repository alone; permission and scope confirmation are requested in issue #26. Verify model licences, third-party weights, voice consent, deepfake misuse safeguards, model provenance and runtime before any adoption recommendation. Do not claim professional interpretation quality.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/26"
+  },
+  {
+    "url": "https://github.com/pradnyagundu/bharatrag",
+    "status": "under-review",
+    "reason": "MIT-licensed Python library for evaluating retrieval relevance, groundedness and answer relevance in seven Indian languages (Hindi, Marathi, Tamil, Bengali, Telugu, Gujarati and Punjabi). PyPI metadata inspected: version 0.1.13, Python 3.9+, CLI entry point and optional Streamlit dashboard; depends on sentence-transformers and NumPy. Repository includes a 210-record benchmark JSON and tests that load Indic embeddings and check metric behavior. These are project-provided examples/tests, not independent validation that metric scores predict real-world RAG quality. Maintainer's Indian-developer affiliation remains unconfirmed; confirmation and permission are requested in issue #20. Record model downloads, language-specific limitations and benchmark provenance before recommending for production evaluation.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/20"
   }
 ]
