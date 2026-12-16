@@ -178,5 +178,23 @@
     "status": "under-review",
     "reason": "1 star, MIT, two commits observed 2026-12-16. Generates theme-adaptive CRT SVG profile cards without external APIs; local Python generator. README example identifies author and Kashmir, India; profile https://github.com/farhatkoka corroborates Kashmir. Verify original implementation, generated assets, dependencies, runtime and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/aniruddhaadak80/OpenFile",
+    "status": "under-review",
+    "reason": "45 stars and MIT license observed 2026-12-16. Browser file utilities, self-hosting and container documentation; developer explicitly states India affiliation at https://forum.fossunited.org/t/openfile-360-free-file-tools-that-run-fully-in-your-browser-mit-licensed/9567. Audit originality, dependencies, advertised local processing and optional API paths; runtime and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Covai-Labs/decant-browser-extension",
+    "status": "under-review",
+    "reason": "5 stars and AGPL-3.0 observed 2026-12-16; local web-to-Markdown clipper with regression fixtures. India affiliation https://github.com/Covai-Labs; store https://chromewebstore.google.com/detail/decant-web-to-markdown-cl/gaedmbipeogpcddnoedpmjcemgcoboaa. Runtime, privacy and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/uzerkayat2004-gif/AI-Productivity-Flow",
+    "status": "under-review",
+    "reason": "1 star and Apache-2.0 observed 2026-12-16; desktop speech/text/video productivity utilities, installer and checksum links. Self-stated India affiliation https://platform.fossunited.org/grants/directory?tags=desktop. Audit cloud/model requirements, dependencies, release artifacts, originality and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
