@@ -106,8 +106,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/maintenance_review_pr.py --report "$RUNNER_TEMP/maintenance-report/directory-maintenance-report.json"
   refresh-stars:
-    needs: audit
-    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.repository == 'smresponsibilities/awesome-underrated-indian-projects'
+    needs: [audit, publish-review]
+    if: always() && needs.audit.result == 'success' && !cancelled() && github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.repository == 'smresponsibilities/awesome-underrated-indian-projects'
     permissions:
       contents: write
     runs-on: ubuntu-24.04
