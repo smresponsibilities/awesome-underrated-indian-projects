@@ -78,7 +78,8 @@ class CandidateMaintenanceTests(unittest.TestCase):
 
 
     def test_persistent_leads_and_stale_evidence(self):
-        c = [{"url": "https://example.com/public", "status": "pending", "checked_on": "2026-01-01"}]
+        c = [{"url": "https://example.com/public", "status": "pending", "checked_on": "2026-01-01"},
+             {"url": "https://github.com/owner/rejected", "status": "rejected"}]
         report = build_report([], c, {"kind": "underrated"}, FakeMonitor(), TODAY, "weekly", "o/r")
         rows = review_records([], report)
         self.assertEqual(sum(x["type"] == "candidate-discovery-review" for x in rows.values()), 1)
