@@ -50,7 +50,7 @@ class RefreshTests(unittest.TestCase):
 
     def test_malformed_closed_wrong_base_or_repo(self):
         for mutate in (lambda p: p.update(number=True), lambda p: p.update(state="closed"),
-                       lambda p: p["base"].update(ref="other"), lambda p: p["base"].update(sha="c"*40),
+                       lambda p: p["base"].update(ref="other"), lambda p: p["base"].update(sha="invalid"),
                        lambda p: p["base"]["repo"].update(full_name="other/catalog"),
                        lambda p: p["head"].update(sha="--help"), lambda p: p.update(head=None)):
             row = pr()
