@@ -502,5 +502,17 @@
     "status": "under-review",
     "reason": "0 stars, AGPL-3.0 in official organization listing retrieved 2026-12-16; older source snapshot 3 commits. AGPL-3.0 Go/Fyne desktop invoice generator from Chennai-based Acuments https://github.com/acuments. Windows/Linux/macOS build instructions; release page https://github.com/acuments/dock-invoice/releases lists v0.1.0 and nightly, assets not verified. Supports domestic and export invoice layouts; audit tax logic, place-of-supply assumptions, local sensitive data storage, backup, signatures and consent. No tax compliance claim or installer execution.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/stickyendsbio/StickyMetaFASTA",
+    "status": "under-review",
+    "reason": "GPL-3.0-or-later, 0 stars and 14 commits in repository snapshot retrieved 2026-12-16 (older crawl). Self-described publisher Sticky Ends Bio Private Limited, Kannur, Kerala, India. Windows GUI for NCBI Nucleotide metadata filtering and synchronized FASTA/CSV export; Ubuntu CLI only. README documents v1.0.0 Windows ZIP, source and PyInstaller build; releases page inaccessible, artifact existence/signature unverified. Verify source layout, dependencies, NCBI request handling, privacy, reproducibility and consent. No installer execution.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/anastomotic-ai/anastomotic",
+    "status": "under-review",
+    "reason": "MIT, 1 star and 62 commits in repository snapshot retrieved 2026-12-16 (six-day-old crawl). India affiliation explicitly stated at https://github.com/anastomotic-ai. Electron/React/Vite desktop AI agent, local task history and optional remote or local models, source build commands for Windows/Linux and documented macOS support. Organization README says installers forthcoming, while project README links releases; packaged artifacts not independently verified. Audit sandbox boundaries, approval enforcement, prompt injection, credentials, connectors, scheduled tasks and remote content transfers; no runtime test or consent.",
+    "checked_on": "2026-12-16"
   }
 ]
