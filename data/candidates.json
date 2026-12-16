@@ -791,5 +791,12 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later collection of keyboard- and screen-reader-accessible REAPER JSFX tools by Dr. Narayan B Raikar. Includes 17 audio effects, three music tools including Swarmandal Arp and Raga AutoTune, source generators, manuals and release automation. The same Computer-access organization also publishes the previously reviewed Sulekhanee accessibility project, but explicit India affiliation of the author/organization still needs independent confirmation; REAPER/NVDA/JAWS compatibility and release testing remain manual gates.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vishwajitvm/LokTathya",
+    "status": "under-review",
+    "reason": "MIT-licensed India-focused civic data platform. README describes ingestion of official civic/election/finance datasets, normalization and reconciliation into PostgreSQL, source records/object storage, and a FastAPI/Next.js interface with grounded civic Q&A that returns DATA_NOT_AVAILABLE when no database fact is available. India relevance is the project's explicit national civic-data purpose; maintainer location is not inferred. GitHub docs and Docker Compose inspected, not run. Important deployment caution: compose defaults include weak development credentials (PostgreSQL password and MinIO admin credentials); replace with secrets and harden access before any non-local deployment. Claims that all sources are official/verified are maintainer-described and not independently audited here. Confirm activity, data provenance, license and intended scope with maintainer; permission pending in issue #21. No admission or data accuracy certification claimed.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/21"
   }
 ]
