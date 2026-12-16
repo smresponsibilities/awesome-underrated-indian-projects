@@ -863,5 +863,12 @@
     "status": "requires-manual-verification",
     "reason": "MIT-licensed software pipeline from AI4Bharat for cross-lingual document alignment across 11 Indic languages and English, paired with a CC BY 4.0 dataset and published evaluation methodology. Repository documents setup, sharding, embedding and DAC/baseline pipelines. Code/data license boundaries, reproducibility, current maintenance and maintainer permission remain manual gates.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/hoichoidev/fossradar",
+    "status": "under-review",
+    "reason": "MIT-licensed meta-directory for Indian FOSS projects, built with Next.js 16, TypeScript and Tailwind. README describes eligibility through Indian founders/core maintainers, Indian organizations/institutions or projects serving Indian communities; project owners submit TOML records that are schema-validated before a generated search index and site build. Repository contains a reference TOML schema, project submission workflow and CI for index generation/site build. Copyright notice names West Bengal Free and Open Source Society, but maintainer has been asked to confirm the relationship and correct India-affiliation record in issue #43. This is a directory/curation tool, not a standalone product; no claim that its catalogue is exhaustive or independently audited. License and source reviewed, code not run. Creator permission and affiliation confirmation pending: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/43.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/43"
   }
 ]
