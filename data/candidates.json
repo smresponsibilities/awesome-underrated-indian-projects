@@ -574,5 +574,23 @@
     "status": "requires-manual-verification",
     "reason": "MIT-licensed Python/Frappe implementation of India's E-Way Bill API integration. Direct README and pyproject.toml inspection 2026-12-16: Python >=3.10, Flit packaging and minimal declared dependency footprint; author is Aerele. Official Aerele privacy policy identifies Aerele Technologies Pvt Ltd as India-registered and based in Tiruppur, Tamil Nadu (https://aerele.in/privacy-policy/). This entry is a manual-review lead, NOT eligibility-approved: fetch current GitHub star count and ensure <100 at admission, verify repository maintenance and release artifacts, official NIC/GSTN API version, credentials/signing, production sandbox coverage, request/response logging and tax correctness. No government API calls, credentials or production e-way bills used.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/StanPrajwal/indiakit-js",
+    "status": "requires-manual-verification",
+    "reason": "MIT, source README/package.json/LICENSE inspected 2026-12-16. TypeScript toolkit for Indian app developers: GSTIN/PAN/IFSC/UPI/PIN/mobile/Aadhaar validation helpers, INR formatting, GST tax engine, compliance-date utilities, PII redaction and headless React hooks. CI/test scripts and docs site linked. Maintainer profile promotes an India-specific open-source toolkit but does not state their India location; current GitHub stars also not available from connector metadata. Hold as requires-manual-verification until explicit affiliation and <100-star threshold are independently confirmed. Structural validators are not government/bank verification; audit rate-rule provenance, privacy and tests. No production use.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/bhavykhatri/gst-india-mcp",
+    "status": "requires-manual-verification",
+    "reason": "MIT, source README/package.json/LICENSE inspected 2026-12-16. Node MCP server and VS Code extension for GSTIN verification, PAN-to-business lookup, GST return history and OTP-based taxpayer sessions, backed by Sandbox/Quicko API. Potentially handles sensitive taxpayer ledgers and OTPs; verify token storage, access controls, tenant isolation, external processor terms, API scope/costs and log redaction. Author's public profile documents engineering work but not India location; current stars <100 not established. Requires manual India-affiliation and star-threshold verification before eligibility. Not independent GST authority or tax advice.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/rishiksaib/india-stack-mcp",
+    "status": "requires-manual-verification",
+    "reason": "Apache-2.0, source README/package.json inspected 2026-12-16. MCP connectors for TallyPrime, Zoho Books and GST, with typed tools, dry-run-first writes, idempotency, human approval for destructive actions and tamper-evident audit trail. README labels connectors beta and explicitly states no IRP/GSP integration for GST; a claimed 30/30 Tally live checks is project-published and not independently repeated. Verify maintainer India affiliation, current <100 stars, connector security, secret handling, audit immutability, financial write authorization and reproducibility. Requires manual verification; no live accounting systems connected.",
+    "checked_on": "2026-12-16"
   }
 ]
