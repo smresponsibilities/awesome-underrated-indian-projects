@@ -634,5 +634,11 @@
     "status": "under-review",
     "reason": "Apache-2.0 open-source payout-intent firewall for Indian NBFCs, digital lenders, payment aggregators and crypto exchanges; publisher People of Product publicly identifies India/Mumbai. Project README marks it ALPHA; intended to require a separately signed business intent before a payout can proceed, and maps 18 rules to CERT-In Advisory CIAD-2026-0058. The advisory exists on the official CERT-In 2026 list, issued 4 Nov 2026: https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2026. Treat all performance and efficacy metrics as maintainer claims, not independent validation. Must be evaluated in replay/shadow mode first with synthetic or authorized data; review key separation, intent signing, policy bypass, idempotency, fail-open/closed behavior, beneficiary binding, rollback, observability and operational safety before any enforcement. Not a certified payment-security product; no production deployment recommendation.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/addypy/datagovindia",
+    "status": "under-review",
+    "reason": "MIT-licensed Python client for the Government of India's Open Government Data (data.gov.in) API. Primary README documents API-key authentication, metadata synchronization, search, and resource download workflows, including a large metadata catalogue; the API key must be kept secret and users must observe the OGD platform's terms/licensing for each dataset. India relevance is directly grounded in the official Government of India data platform. The maintainers' India affiliation is not yet independently confirmed; obtain authorized maintainer permission before publication. Verify API version/rate limits, current PyPI release, pagination, metadata freshness and dataset-specific reuse conditions. No runtime/API request tested; no blanket data-reuse or government endorsement claim.",
+    "checked_on": "2026-12-16"
   }
 ]
