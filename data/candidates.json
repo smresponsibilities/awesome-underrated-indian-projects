@@ -598,5 +598,23 @@
     "status": "under-review",
     "reason": "MIT-licensed offline-first Windows GST billing, POS, inventory and accounting desktop application; current public GitHub snapshot 2 stars, so qualifies for under-100-star research. Developer profile README explicitly says Antu Tunga is a developer from India https://github.com/tungaantu/tungaantu. Stack: Electron, React, TypeScript, SQLite/sql.js, Drizzle, English/Hindi; integer-paise calculations and transactional writes documented. Release 0.1.0 is an early public release. README explicitly discloses unsigned Windows installer, local SQLite database not encrypted, single-computer operation, manual UPI confirmation, possible slower saves for very large datasets, and financial-year opening-balance edit restriction. Release SHA256SUMS supports download integrity but not publisher identity. No physical testing, security certification, tax filing/IRN, multi-device or printer compatibility claim. Explicit owner consent still required before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/khataos/khataos",
+    "status": "under-review",
+    "reason": "11 GitHub stars observed 2026-12-16; AGPL-3.0-or-later. Rust/Tauri accounting application for Windows, macOS, Linux and Android. Primary README documents India GST, GSTR-1/3B, Tally XML import, SQLite-per-company offline data, hash-chained audit trail, role-aware sharing and keyboard-first voucher workflows. Repository explicitly warns alpha; do not use as sole books. Installers are currently unsigned. India-market positioning is explicit; verify legal maintainer/affiliation provenance before public admission. Tax validation, sync cryptography, export correctness, installer signatures and runtime testing remain open. No certification or production-safety claim; consent and directory-owner approval required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/ComplyEaze/bridge",
+    "status": "under-review",
+    "reason": "38 GitHub stars observed 2026-12-16; Apache-2.0. ComplyEaze Bridge is a Tauri/Rust + TypeScript MCP client for Claude Desktop that connects locally to TallyPrime, reads ledgers/trial balance/vouchers and prepares voucher files; optional posting is off by default and requires explicit approval. Publisher's terms identify SPMS Comply Eaze Solutions LLP, registered in Rajasthan, India. Release is still in development and unsigned. Critical privacy boundary: information Claude reads is sent to the selected AI provider; Bridge stores persistent local request logs and unmasked voucher copies; cannot undo posted vouchers. Website documents a keyboard-approval hazard on Windows and one published-version post test only. Never use production client books in evaluation; require synthetic test data, approval-flow, Tally reconciliation, local files retention and threat-model review. No security certification or tax/audit advice claim; consent and owner approval required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/ComplyEaze/pack",
+    "status": "under-review",
+    "reason": "0 GitHub stars observed 2026-12-16; Apache-2.0. Manifest V3/WXT/TypeScript Chrome extension for downloading filed GSTR-1 and GSTR-3B documents from an already-authenticated GST Portal session. Publisher's official terms identify SPMS Comply Eaze Solutions LLP, registered in Rajasthan, India. Source and official policy state no GST password/OTP/CAPTCHA/session-token capture, no analytics, and local downloads only; permissions are limited to four GST hosts. Beta/pre-1.0; independent permission/source audit and extension-store release verification remain outstanding. It must not bypass portal controls or upload documents. No GSTN affiliation; candidate only pending consent and owner approval.",
+    "checked_on": "2026-12-16"
   }
 ]
