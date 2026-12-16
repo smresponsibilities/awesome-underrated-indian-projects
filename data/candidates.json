@@ -791,5 +791,17 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later collection of keyboard- and screen-reader-accessible REAPER JSFX tools by Dr. Narayan B Raikar. Includes 17 audio effects, three music tools including Swarmandal Arp and Raga AutoTune, source generators, manuals and release automation. The same Computer-access organization also publishes the previously reviewed Sulekhanee accessibility project, but explicit India affiliation of the author/organization still needs independent confirmation; REAPER/NVDA/JAWS compatibility and release testing remain manual gates.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/DevGurav/pahunch",
+    "status": "requires-manual-verification",
+    "reason": "MIT Playwright/axe-core tool that audits real tasks on Indian government portals for barriers affecting screen-reader users, with dated committed evidence and explicit caveats about automated testing. Creator India affiliation still needs independent confirmation, and live-site reproducibility plus maintainer permission remain admission gates.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/LaTeX-Builder",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0 accessible Windows LaTeX editor/builder with substantial source, build tooling, Indian-language templates and explicit blind-user/screen-reader workflows. Author/organization India affiliation remains unconfirmed independently; installer/runtime compatibility and maintainer permission remain manual gates.",
+    "checked_on": "2026-12-16"
   }
 ]
