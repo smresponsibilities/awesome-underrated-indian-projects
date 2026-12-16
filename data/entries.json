@@ -22,5 +22,72 @@
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466",
       "https://github.com/keshavbhatt/red/releases/tag/v10.4.2"
     ]
+  },
+  {
+    "name": "Cntrl",
+    "category": "Infrastructure",
+    "url": "https://github.com/azaek/cntrl",
+    "primary_source": "https://github.com/azaek/cntrl/blob/main/README.md",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456",
+    "affiliation_evidence": "Creator explicitly confirms being a developer from India.",
+    "description": "Rust agent to monitor and manage your own Linux, macOS and Windows machines from a browser without opening inbound ports.",
+    "verified_on": "2026-12-16",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 18,
+      "stars_observed": 18,
+      "implementation": "Source README and Rust agent path inspected; binary not executed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456"
+    },
+    "sources": [
+      "https://github.com/azaek/cntrl/blob/main/README.md",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456"
+    ]
+  },
+  {
+    "name": "dfwatcher",
+    "category": "Data science",
+    "url": "https://github.com/Abineshabee/watcher",
+    "primary_source": "https://github.com/Abineshabee/watcher/blob/main/README.md",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102",
+    "affiliation_evidence": "Creator explicitly identifies the project with Indian open-source development.",
+    "description": "Python decorators that trace row counts, schema changes and null changes across pandas data pipelines.",
+    "verified_on": "2026-12-16",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 14,
+      "stars_observed": 14,
+      "implementation": "README examples and published package instructions inspected; tests not executed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102",
+      "creator_review_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7764371979"
+    },
+    "sources": [
+      "https://github.com/Abineshabee/watcher/blob/main/README.md",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102"
+    ]
+  },
+  {
+    "name": "Sanderling",
+    "category": "Developer tools",
+    "url": "https://github.com/priyanshujain/sanderling",
+    "primary_source": "https://github.com/priyanshujain/sanderling/blob/master/README.md",
+    "affiliation_source": "https://github.com/priyanshujain",
+    "affiliation_evidence": "Creator GitHub profile lists Bangalore, India; explicit consent in listing issue.",
+    "description": "Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail.",
+    "verified_on": "2026-12-16",
+    "status": "documented",
+    "metadata": {
+      "license": "Apache-2.0",
+      "stars_at_admission": 20,
+      "stars_observed": 20,
+      "implementation": "README, spec example and documented replay workflow inspected; runtime not executed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7#issuecomment-7760271449"
+    },
+    "sources": [
+      "https://github.com/priyanshujain/sanderling/blob/master/README.md",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7#issuecomment-7760271449"
+    ]
   }
 ]
