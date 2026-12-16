@@ -322,5 +322,11 @@
     "status": "under-review",
     "reason": "78 stars and MIT in official Zerodha engineering catalog https://zerodha.tech/projects/ reviewed 2026-12-16; catalog last updated June 23 2026. Primary GitHub repository accessible; lightweight HTTP webhook forwarding from listmonk to messaging platforms. Confirm current GitHub star count, webhook authentication, secret handling, runtime and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/rajeshkumaravel/sheaf-browser",
+    "status": "under-review",
+    "reason": "1 star, MIT, 5 commits in primary GitHub snapshot crawled 2026-12-14 and reviewed 2026-12-16. Electron developer browser with header rules, JSON inspection, cookie editing and request mocking. Explicit Bengaluru affiliation https://gist.github.com/rajeshkumaravel. README documents unsigned builds; verify release assets, isolated browser sessions, Chromium patch cadence, original code and runtime; consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
