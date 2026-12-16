@@ -6,6 +6,8 @@ from datetime import date
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from autonomous_maintenance import Monitor, objective, repo_key, rotate, build_report
+from maintenance_adapters import adapter, parse_metadata
+from maintenance_publish import review_records, merge_ledger, apply_stars
 
 
 class MaintenanceTests(unittest.TestCase):
@@ -65,6 +67,34 @@ class MaintenanceTests(unittest.TestCase):
         self.assertNotIn("body", report["consent_issue_activity"]["7"]["metadata"])
         self.assertEqual((entries, candidates), original)
         self.assertEqual(len(report["stale_evidence"]), 1)
+
+    def test_adapters(self):
+        self.assertEqual(adapter("https://www.npmjs.com/package/@scope/name"),
+                         ("npm", "https://registry.npmjs.org/%40scope%2Fname/latest"))
+        self.assertEqual(adapter("https://addons.mozilla.org/en-US/firefox/addon/example/")[0], "amo")
+        self.assertIsNone(adapter("https://addons.mozilla.org@evil.com/en-US/firefox/addon/example/"))
+        self.assertIsNone(adapter("https://raw.githubusercontent.com/a/b/main/../hacs.json"))
+        self.assertEqual(parse_metadata("pypi", {"info": {"version": "1.2.3"}})["version"], "1.2.3")
+        self.assertEqual(parse_metadata("hacs", {"homeassistant": "2026.1"})["minimum_homeassistant"], "2026.1")
+        with self.assertRaises(ValueError):
+            parse_metadata("amo", {"current_version": {"version": None}})
+
+    def test_review_deduplication(self):
+        report = {"sources": {"https://example.com": {"state": "changed-review", "digest": "abc"}},
+                  "consent_issue_activity": {"7": {"metadata": {"state": "closed", "comments": 0}}}}
+        rows = review_records([], report)
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(merge_ledger(rows, rows), rows)
+        self.assertTrue(all(row["decision"] == "requires-human-review" for row in rows.values()))
+
+    def test_registry_change_pending(self):
+        replies = iter([(200, None, b'{"version":"1.0"}'), (200, None, b'{"version":"2.0"}'),
+                        (200, None, b'{"version":"2.0"}')])
+        mon = Monitor({}, fetch=lambda *args: next(replies))
+        url = "https://registry.npmjs.org/example/latest"
+        self.assertEqual(mon.get(url, adapter_kind="npm")[0]["state"], "baseline")
+        self.assertEqual(mon.get(url, adapter_kind="npm")[0]["state"], "changed-review")
+        self.assertEqual(mon.get(url, adapter_kind="npm")[0]["state"], "changed-review")
 
     def test_rotation(self):
         items = [str(i) for i in range(101)]
