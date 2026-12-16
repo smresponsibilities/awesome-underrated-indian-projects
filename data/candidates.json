@@ -139,20 +139,320 @@
   },
   {
     "url": "https://github.com/chitra-2d/chitra-d",
-    "status": "under-review",
-    "reason": "Editorial decision pending; no outreach or admission authorized.",
+    "status": "rejected",
+    "reason": "Editorial decision pending; no outreach or admission authorized. Directory-owner editorial decision: rejected 2026-12-16. Do not promote without new approval.",
     "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/udion/Neurapse",
-    "status": "under-review",
-    "reason": "Editorial decision pending; no outreach or admission authorized.",
+    "status": "rejected",
+    "reason": "Editorial decision pending; no outreach or admission authorized. Directory-owner editorial decision: rejected 2026-12-16. Do not promote without new approval.",
     "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/BIRDSgroup/NLCD",
+    "status": "rejected",
+    "reason": "Editorial decision pending; no outreach or admission authorized. Directory-owner editorial decision: rejected 2026-12-16. Do not promote without new approval.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/areycruzer/substrate-friction",
     "status": "under-review",
-    "reason": "Editorial decision pending; no outreach or admission authorized.",
+    "reason": "Substrate Friction: 2 stars, MIT license observed; regression test-selection benchmark and fail-closed verification gate; maintainer listed in https://www.fossunited.org/grants/directory . Verify India affiliation and reproduce benchmark. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Anooppandikashala/invoiso",
+    "status": "under-review",
+    "reason": "Invoiso: 66 stars, MIT license observed, offline invoicing desktop app with public releases; https://invoiso.co.in/about.html . Verify affiliation, release and runtime. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/anmolsah/firstissue.dev",
+    "status": "under-review",
+    "reason": "8 stars, MIT, 477 commits observed 2026-12-16; contributor issue health, onboarding and PR lifecycle tooling. Live site https://firstissue.dev/; explicit India affiliation https://fossunited.org/grants/directory/anmol_sah. Multi-forge support is roadmap, not verified implemented. Runtime and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/farhatkoka/tui-profile",
+    "status": "under-review",
+    "reason": "1 star, MIT, two commits observed 2026-12-16. Generates theme-adaptive CRT SVG profile cards without external APIs; local Python generator. README example identifies author and Kashmir, India; profile https://github.com/farhatkoka corroborates Kashmir. Verify original implementation, generated assets, dependencies, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/aniruddhaadak80/OpenFile",
+    "status": "under-review",
+    "reason": "45 stars and MIT license observed 2026-12-16. Browser file utilities, self-hosting and container documentation; developer explicitly states India affiliation at https://forum.fossunited.org/t/openfile-360-free-file-tools-that-run-fully-in-your-browser-mit-licensed/9567. Audit originality, dependencies, advertised local processing and optional API paths; runtime and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Covai-Labs/decant-browser-extension",
+    "status": "under-review",
+    "reason": "5 stars and AGPL-3.0 observed 2026-12-16; local web-to-Markdown clipper with regression fixtures. India affiliation https://github.com/Covai-Labs; store https://chromewebstore.google.com/detail/decant-web-to-markdown-cl/gaedmbipeogpcddnoedpmjcemgcoboaa. Runtime, privacy and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/uzerkayat2004-gif/AI-Productivity-Flow",
+    "status": "under-review",
+    "reason": "1 star and Apache-2.0 observed 2026-12-16; desktop speech/text/video productivity utilities, installer and checksum links. Self-stated India affiliation https://platform.fossunited.org/grants/directory?tags=desktop. Audit cloud/model requirements, dependencies, release artifacts, originality and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/mywebshortcuts/mywebshortcuts",
+    "status": "under-review",
+    "reason": "63 stars, MIT, 272 commits observed 2026-12-16; configurable keyboard actions targeting web page elements. Creator announcement https://forum.fossunited.org/t/chrome-extension-to-create-custom-keyboard-shortcuts-in-any-website/2590 and self-stated India https://dev.to/prakhartiwari0. Verify current source/store parity, permissions, maintenance, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Karthikshabari/PersonalPlanner",
+    "status": "under-review",
+    "reason": "35 stars, MIT, 207 commits observed 2026-12-16; Flutter/Riverpod/Drift offline planner compares planned versus actual time; optional BYO Supabase sync. Creator's https://forum.fossunited.org/t/personal-planner-i-kept-underestimating-tasks-so-i-built-a-planner-with-timers-and-reviews/9626 establishes authorship but not explicit India affiliation. Hold pending affiliation, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/lugvitc/whats4linux",
+    "status": "under-review",
+    "reason": "49 stars, AGPL-3.0 observed 2026-12-16 on primary GitHub page; native GTK4/Go unofficial WhatsApp client using whatsmeow, not web wrapper. India affiliation via https://github.com/lugvitc and https://lugvitc.tech/. Verify linked-device credential storage, protocol risks, release authenticity, native runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/opensourcebharat/lekhini",
+    "status": "under-review",
+    "reason": "6 stars, MIT, 28 commits observed 2026-12-16; explicit Made in India statement. Desktop annotation overlay with documented multi-display, undo/redo and screen capture architecture. Optional local/cloud AI; audit privacy, implementation, releases and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/KrishOjha1810/promptguard-mcp",
+    "status": "under-review",
+    "reason": "1 star, MIT on primary GitHub page crawled 3 days before review 2026-12-16. Local MCP/VS Code/browser prompt scanner for credentials, PII and token costs, including Indian identifier formats. Explicit India affiliation https://github.com/KrishOjha1810. Verify implementation, package provenance, detector accuracy and privacy; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/dugleelabs/copair",
+    "status": "under-review",
+    "reason": "3 stars and MIT on primary GitHub page reviewed 2026-12-16. CLI agent designed for local models with configurable tool-call formats and execution approval. Creator announcement https://forum.fossunited.org/t/copair-an-mit-licensed-cli-coding-agent-for-people-who-run-their-own-models/8216 establishes authorship but not explicit India affiliation; hold pending affiliation, safety/runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Hear2Read/hear2read-ng-nvda",
+    "status": "under-review",
+    "reason": "0 stars, 45 commits, Apache-2.0 plus separate license file observed 2026-12-16; Indic NVDA synthesizer with official distribution https://addonstore.nvaccess.org/?addonId=Hear2ReadNG&apiVersion=2026.3.2&channel=stable&language=en. India partnership https://daisyindia.org/development-partner/. Build requires external TTS engine DLL, voice and phonetic data; audit licenses and current implementation, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/Pspice-Kicad-Converter",
+    "status": "under-review",
+    "reason": "7 stars, 39 commits, MIT license with explicit IIT Bombay/FOSSEE attribution observed 2026-12-16. C++ schematic conversion utility with examples and Linux binary. Historical 2014 copyright; verify current maintenance and compatibility with modern KiCad, source build and consent. Not ready for admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/MaanasSehgal/Codeforces-Lite",
+    "status": "under-review",
+    "reason": "86 stars and MIT license observed 2026-12-16; Monaco-based Codeforces editor, templates, dark theme, submission workflow and timer. Coauthor Devendra explicitly self-states India at https://addons.mozilla.org/en-US/firefox/user/18973032/. Official Chrome and Firefox stores. Audit API-key storage, network requests and code submission behavior; runtime, maintenance and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/cvhariharan/checkpost",
+    "status": "under-review",
+    "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 16 stars, Apache-2.0, osquery manager, last updated 2026-11-08; primary repository accessible. India organizational association documented by official catalog; audit setup, endpoint permissions and runtime; consent pending. Counts are dated source observations, not live admission certification.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/joeirimpan/nomadboard",
+    "status": "under-review",
+    "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 10 stars, MIT, read-only Nomad status dashboard with restart detection and multi-DC support, last updated 2026-08-24. Primary repository accessible. Verify actual read-only permissions, auth, deployment and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vividvilla/gotp",
+    "status": "under-review",
+    "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 44 stars, MIT, Go template renderer and live preview in browser/CLI, last updated 2026-08-24. Primary repository accessible; inspect template execution boundaries, release/build and runtime; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/toriigateorg/torii",
+    "status": "under-review",
+    "reason": "Zerodha engineering catalog https://zerodha.tech/projects/ lists 12 stars, AGPL-3.0, identity-aware reverse proxy, last updated 2026-09-22; primary repository accessible. Verify threat model, identity provider support, configuration safety and runtime before admission; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/iamd3vil/hedwig",
+    "status": "under-review",
+    "reason": "80 stars, AGPL-3.0, 222 commits on primary GitHub page observed 2026-12-16; Rust SMTP relay with persistent queue, DKIM, MTA-STS, TLS, metrics and v0.14.0 binary/checksum links. Organizational association via https://zerodha.tech/projects/ (catalog count 79 differs from current GitHub 80). Verify actual release, secure relay configuration, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Nishthajain7/Vaani",
+    "status": "under-review",
+    "reason": "14 stars, MIT, 10 commits observed 2026-12-16; C++20/ONNX Hinglish intent and slot extraction with Android JNI wrapper, model and test files. Author announcement https://forum.fossunited.org/t/vaani-offline-first-indic-nlu-phonetic-normalization-engine-in-c-17-quantized-onnx/9707; independent explicit India affiliation not established. Benchmark claims unreplicated, Android packaging limitations, dataset/model licensing and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Yuvi-GD/Tether",
+    "status": "under-review",
+    "reason": "10 stars, Apache-2.0, 90 commits observed 2026-12-16; C99 entity-component UI engine with modular rendering, layout and source SDK. Author post https://forum.fossunited.org/t/tether-a-low-level-engine-for-building-ui-frameworks-in-c/9639. Default build uses Chitra, previously rejected as a separate candidate; do not reopen that decision. Verify independent project quality, dependency relationship, India affiliation, build and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smirk-dev/sotto",
+    "status": "under-review",
+    "reason": "21 stars, MIT, 15 commits observed 2026-12-16; Windows local dictation using Whisper/OpenVINO with English, Hindi and Hinglish support. Author's GitHub gist profile https://gist.github.com/smirk-dev states Noida, India. Downloadable Windows x64 ZIP documented; unsigned executable and initial model download; verify artifact provenance, originality, privacy, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/cvhariharan/mvm",
+    "status": "under-review",
+    "reason": "24 stars, MIT, 60 commits observed 2026-12-16 on primary repository; QEMU/KVM microVM development sandbox from container images, SSH, snapshots, 9p workspace mounts. India organizational association through https://zerodha.tech/projects/. Verify isolation, host mounts, image trust, release and runtime; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vocso-com/WorkBase",
+    "status": "under-review",
+    "reason": "7 stars, AGPL-3.0 observed 2026-12-16. Tauri local-first nested project management with flow view; README links signed/notarized universal macOS DMG; Windows/Linux source-build only. Faridabad affiliation via https://www.vocso.com/software-development-services-company and README. Verify actual signature, runtime and no-network claim; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/lebmatter/exampro",
+    "status": "under-review",
+    "reason": "72 stars, MIT, 533 commits on primary GitHub page observed 2026-12-16; Frappe examination platform with grading, question management and video proctoring; listed in https://zerodha.tech/projects/ as built/dogfooded at Zerodha. Hold for privacy and security review, recording consent/retention, accessibility and runtime verification; no efficacy/fairness claim. Maintainer consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/joeirimpan/listmonk-messenger",
+    "status": "under-review",
+    "reason": "78 stars and MIT in official Zerodha engineering catalog https://zerodha.tech/projects/ reviewed 2026-12-16; catalog last updated June 23 2026. Primary GitHub repository accessible; lightweight HTTP webhook forwarding from listmonk to messaging platforms. Confirm current GitHub star count, webhook authentication, secret handling, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/rajeshkumaravel/sheaf-browser",
+    "status": "under-review",
+    "reason": "1 star, MIT, 5 commits in primary GitHub snapshot crawled 2026-12-14 and reviewed 2026-12-16. Electron developer browser with header rules, JSON inspection, cookie editing and request mocking. Explicit Bengaluru affiliation https://gist.github.com/rajeshkumaravel. README documents unsigned builds; verify release assets, isolated browser sessions, Chromium patch cadence, original code and runtime; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/satyamyadav/zanto-rust",
+    "status": "under-review",
+    "reason": "3 stars, MIT in primary repository snapshot reviewed 2026-12-16; Rust/Tauri local-first AI desktop/CLI workspace, permission-gated file and shell tools, SQLite, optional remote providers. India affiliation not established by public GitHub profile. Unsigned Windows and unnotarized macOS builds; verify source, release, actual data flows, permission enforcement and consent. Hold pending affiliation.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/BipulRaman/AppNest",
+    "status": "under-review",
+    "reason": "3 stars, MIT in primary GitHub snapshot crawled two weeks before 2026-12-16; Rust/Axum local development process manager with dashboard, log streaming and build/run configuration. Explicit India affiliation https://bipul.in/ and https://gist.github.com/BipulRaman. Documented Windows/macOS/Linux release filenames but actual artifacts not verified. Audit localhost binding, command execution, logs, installation and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/phravins/QuantumBilling",
+    "status": "under-review",
+    "reason": "12 stars, MIT, 266 commits observed 2026-12-16. Elixir/Phoenix LiveView self-hosted Indian GST invoicing, e-invoicing and e-way bill tooling. Community project under https://osworks.in/; author announcement https://forum.fossunited.org/t/try-quantumbilling-open-source-gst-billing-for-indian-businesses/9745. Explicit maintainer India affiliation still requires confirmation. Verify tax calculations, credential storage, runtime, regulatory accuracy and consent; no compliance certification.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/venturial",
+    "status": "under-review",
+    "reason": "52 stars, GPL-3.0, 91 commits on GitHub observed 2026-12-16. IIT Bombay FOSSEE Blender add-on for OpenFOAM case preparation, research publications and installation instructions. README describes ongoing development with no stable release, recommends Blender 3.2.1 and Ubuntu 20.04/22.04. Verify modern compatibility, dependencies, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/nandanpugalia/FilingForge",
+    "status": "under-review",
+    "reason": "5 stars, MIT, GitHub snapshot reviewed 2026-12-16. Converts official BSE filings to local Markdown library with Python sidecar and Tauri UI; source includes security policy and build instructions. Maintainer's explicit India affiliation not established, Indian market focus alone insufficient. Verify BSE source terms, parsing accuracy, loopback API security, build and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/sharmaeklavya2/trin",
+    "status": "under-review",
+    "reason": "1 star, 55 commits, MIT explicitly declared in README; source and demo https://sharmaeklavya2.github.io/trin/ reviewed 2026-12-16. Indian-script transliteration library and browser extension with test fixtures. Developer's own https://sharmaeklavya2.github.io/ confirms past IISc Bangalore and BITS Pilani affiliation; currently studying in US. Verify scope for diaspora, script conversion correctness, maintenance, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/harshtandiya/ballot",
+    "status": "under-review",
+    "reason": "9 stars, MIT, 155 commits in GitHub snapshot reviewed 2026-12-16. Frappe application for community candidatures and endorsements, built for Indian FOSS United platform. Actual voting integration is explicitly future work, not verified implemented. Audit maintenance, installation, access control, privacy and consent; not a certified election system.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/fossunited/indiafoss",
+    "status": "under-review",
+    "reason": "33 stars, MIT per README, 98 commits in GitHub snapshot reviewed 2026-12-16. Frappe conference-management application from FOSS United India. Historical implementation; verify whether superseded by current platform, fix/verify stale install instructions, inspect actual workflows and consent before admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/LTSpiceToKiCadConverter",
+    "status": "under-review",
+    "reason": "14 stars, GPL-3.0, official IIT Bombay FOSSEE attribution on GitHub reviewed 2026-12-16. LTspice schematic and library conversion to KiCad/eSim. Distinct from PSpice converter. Historical instructions include overly permissive chmod 777; do not recommend. Verify modern KiCad compatibility, maintenance, output correctness and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vxlabs/KathaCut",
+    "status": "under-review",
+    "reason": "11 stars, GPL-3.0-or-later, 67 commits observed 2026-12-16. Caption editor for Malayalam/English mixed speech, timing, animation and video export. Explicit Made in India at https://kathacut.app/; Windows/macOS downloads https://kathacut.app/download/. Optional cloud transcription with user-provided keys distinct from local engines; verify engine licensing, runtime, release artifacts, privacy and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/shubhattin/lipilekhika",
+    "status": "under-review",
+    "reason": "7 stars, MIT observed 2026-12-16; multilingual transliteration engine with Rust/JS/Python/Go bindings, Windows/macOS/Linux input tools. Explicit India location https://github.com/shubhattin; package https://pypi.org/project/lipilekhika/. Verify conversion accuracy, original implementation, release provenance and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Codegres-com/Bhasini",
+    "status": "under-review",
+    "reason": "0 stars, MIT observed 2026-12-16. Blazor WASM rich-text editor with C# transliteration engine supporting 22 scheduled languages, derived from Kannada Nudi web editor. Bangalore company affiliation https://codegres.com/about/. Verify upstream attribution, actual language accuracy, Windows packaging, privacy (browser dictation may be remote), runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Naveen2070/min-mozhi",
+    "status": "under-review",
+    "reason": "4 stars, 889 commits, MIT and Apache-2.0 license files on primary GitHub page observed 2026-12-16. Tamil/Tanglish/English hardware description language, compiler to Verilog and event-driven simulator; native FPGA target is roadmap. Chennai affiliation self-stated at https://github.com/Naveen2070. Verify compiler and simulator correctness, license scope, releases and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/world-map-explorer-v2",
+    "status": "under-review",
+    "reason": "19 stars, AGPL-3.0, 178 commits observed 2026-12-16. Accessible educational map navigation using keyboard and speech, user manual https://map.zendalona.com/src/pages/user-guide/index.html. India affiliation https://zendalona.com/privacy-policy/. README documents IP-derived location; audit external services, privacy, accessibility, actual runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/ibus-braille",
+    "status": "under-review",
+    "reason": "8 stars, GPL-2.0 license shown on GitHub observed 2026-12-16. Six-key Braille input engine, Debian distribution https://packages.debian.org/en/trixie/ibus-braille; India affiliation https://zendalona.com/about-us/. Check current upstream versus package versions, language tables, keyboard behavior and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smc/font-installer",
+    "status": "under-review",
+    "reason": "Aksharashala, 0 stars, MIT application license, 43 commits on primary GitHub page reviewed 2026-12-16; Tauri/Rust/Svelte manager for 12 Malayalam fonts, offline installation, preview and update checks. SMC India affiliation https://old.smc.org.in/. Release v1.0.1 documents Windows x64/ARM64 and macOS Intel/ARM64 installers https://github.com/smc/font-installer/releases. Bundled fonts have separate OFL/GPL licenses; macOS app ad-hoc signed, not notarized. Verify actual assets, installation and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/indianic/dialout",
+    "status": "under-review",
+    "reason": "0 stars, MIT, GitHub snapshot reviewed 2026-12-16. Self-hosted remote development dashboard with outbound agent, terminals, file browser and process controls; official repository identifies IndiaNIC Ahmedabad. High-trust remote-access tooling: verify authentication, authorization, tunnel boundaries, secrets, release provenance and runtime before admission; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/npci/ainxt-cli",
+    "status": "under-review",
+    "reason": "50 stars, Apache-2.0, GitHub snapshot reviewed 2026-12-16. NPCI initiative: terminal coding agent supporting BYO API keys, approval workflow and optional organizational gateway. Windows/macOS/Linux install and checksum options documented. Verify fork/upstream attribution, installer provenance, sandbox enforcement, telemetry and runtime; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/maruakshay/miii-cli",
+    "status": "under-review",
+    "reason": "45 stars, MIT, GitHub snapshot reviewed 2026-12-16; README explicitly states independently built in India. Terminal coding agent with local and hosted models, checkpoints, approvals and localhost web UI. Audit originality, package provenance, tool permissions, network requests including version checks, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/hereisVaibhav/termfolio",
+    "status": "under-review",
+    "reason": "3 stars, MIT, one commit observed 2026-12-16. Single-file browser generator for animated terminal-style profile SVGs and Markdown with editable pixel art. India location self-stated https://github.com/hereisVaibhav. Early-stage; verify original assets, export correctness, offline behavior and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Danush-Aries/swara",
+    "status": "under-review",
+    "reason": "0 stars, MIT, GitHub snapshot reviewed 2026-12-16; developer self-states Bengaluru India https://github.com/Danush-Aries. Accessible web wrapper around AI4Bharat Indic Parler TTS for 13 languages. Default mock engine produces sine-tone WAV, not speech; real optional model requires multi-GB download. Verify real synthesis, model licensing, screen-reader behavior, runtime and consent.",
     "checked_on": "2026-12-16"
   }
 ]
