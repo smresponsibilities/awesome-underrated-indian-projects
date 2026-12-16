@@ -166,5 +166,17 @@
     "status": "under-review",
     "reason": "Invoiso: 66 stars, MIT license observed, offline invoicing desktop app with public releases; https://invoiso.co.in/about.html . Verify affiliation, release and runtime. New research lead only; no outreach authorized.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/anmolsah/firstissue.dev",
+    "status": "under-review",
+    "reason": "8 stars, MIT, 477 commits observed 2026-12-16; contributor issue health, onboarding and PR lifecycle tooling. Live site https://firstissue.dev/; explicit India affiliation https://fossunited.org/grants/directory/anmol_sah. Multi-forge support is roadmap, not verified implemented. Runtime and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/farhatkoka/tui-profile",
+    "status": "under-review",
+    "reason": "1 star, MIT, two commits observed 2026-12-16. Generates theme-adaptive CRT SVG profile cards without external APIs; local Python generator. README example identifies author and Kashmir, India; profile https://github.com/farhatkoka corroborates Kashmir. Verify original implementation, generated assets, dependencies, runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
