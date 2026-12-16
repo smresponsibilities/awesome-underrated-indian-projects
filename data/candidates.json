@@ -664,5 +664,11 @@
     "status": "under-review",
     "reason": "MIT-licensed application code with separately licensed CC BY-SA 4.0 historical dataset, an important distinction. Open, sourced atlas of Indian innovations with a 3D timeline, discipline transit maps, era-based rangoli view, daily rewind puzzle and source-linked entry pages. Stack Next.js static export, React Three Fiber, three.js, GSAP and SQLite. Dataset entries are stored as SQL files and schema-validated at build time. India relevance is inherent in the scope, but maintainer location/India affiliation not independently verified; hold owner approval pending. Verify primary sources for entries, claims and chronology, image/museum-item individual rights, attribution and ShareAlike obligations. No blanket license applies to third-party images or museum scans.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/ImpactMojo/ImpactMojo",
+    "status": "under-review",
+    "reason": "MIT-licensed application code; educational content is separately licensed CC BY-NC-ND 4.0 and must not be treated as MIT/open content. The project's own README describes free development education for India/South Asia, including MEAL, Theory of Change, research methods, gender studies and development economics. It documents 101 courses, 37 interactive studios, 135 games, 200 country case studies, 500+ curated research resources and a policy/document library, plus an accessibility page claiming WCAG 2.1 AA and automated axe-core checks. These are maintainer-published counts/claims; independently verify current course inventory, keyboard/screen-reader accessibility, axe coverage, third-party content rights and freshness before relying on them. GitHub search confirms fewer than 100 stars on 2026-12-16. Research candidate only: no developer/authorized-maintainer consent or directory-owner approval, so it must not enter published entries. No independent accessibility audit or runtime test performed.",
+    "checked_on": "2026-12-16"
   }
 ]
