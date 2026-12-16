@@ -358,5 +358,23 @@
     "status": "under-review",
     "reason": "5 stars, MIT, GitHub snapshot reviewed 2026-12-16. Converts official BSE filings to local Markdown library with Python sidecar and Tauri UI; source includes security policy and build instructions. Maintainer's explicit India affiliation not established, Indian market focus alone insufficient. Verify BSE source terms, parsing accuracy, loopback API security, build and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/sharmaeklavya2/trin",
+    "status": "under-review",
+    "reason": "1 star, 55 commits, MIT explicitly declared in README; source and demo https://sharmaeklavya2.github.io/trin/ reviewed 2026-12-16. Indian-script transliteration library and browser extension with test fixtures. Developer's own https://sharmaeklavya2.github.io/ confirms past IISc Bangalore and BITS Pilani affiliation; currently studying in US. Verify scope for diaspora, script conversion correctness, maintenance, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/harshtandiya/ballot",
+    "status": "under-review",
+    "reason": "9 stars, MIT, 155 commits in GitHub snapshot reviewed 2026-12-16. Frappe application for community candidatures and endorsements, built for Indian FOSS United platform. Actual voting integration is explicitly future work, not verified implemented. Audit maintenance, installation, access control, privacy and consent; not a certified election system.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/fossunited/indiafoss",
+    "status": "under-review",
+    "reason": "33 stars, MIT per README, 98 commits in GitHub snapshot reviewed 2026-12-16. Frappe conference-management application from FOSS United India. Historical implementation; verify whether superseded by current platform, fix/verify stale install instructions, inspect actual workflows and consent before admission.",
+    "checked_on": "2026-12-16"
   }
 ]
