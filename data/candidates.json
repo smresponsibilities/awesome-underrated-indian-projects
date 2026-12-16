@@ -526,5 +526,17 @@
     "status": "under-review",
     "reason": "MIT Windows Electron command center. Static source audit 2026-12-16: root package.json version 0.1.7 (blob 89b44e70), apps/desktop/package.json version 0.3.0 (blob 2a890dc0); earlier reported release v0.6.1 requires independent tag/artifact-to-source reconciliation. .github/workflows/release.yml blob 1bd44c07 builds Windows installer and uploads draft release on version tag, but workflow contains no explicit SHA-256 publishing, signing, provenance attestation or runtime security tests. Installer is described as unsigned; do not instruct bypass of SmartScreen as proof of safety. Review optional cloud integrations, command execution, vault, local network service, actual release assets and India affiliation before admission. No binary execution, hash check or consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/varnamproject/varnam-fcitx5",
+    "status": "under-review",
+    "reason": "Official Varnam C++17/Fcitx5 desktop input method integration with GPL-3.0 LICENSE and documented CMake build. Source and license inspected 2026-12-16. Separate from GoVarnam core. Current GitHub stars not obtained; verify <100 at admission, organization India affiliation, build/test behavior, maintenance and consent. Under-review only.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/frappe/ekyc_india",
+    "status": "under-review",
+    "reason": "Frappe organization India eKYC/eSign app. README inspected 2026-12-16: Digio sandbox/production settings, DocType integration and two-way webhook handling for identity verification/e-sign. Explicit India-focused service but repository licensing, current stars (<100 requirement), maintainer affiliation and implementation/security unverified. High-risk personal identity data: audit signature verification, secrets, retention, permissions, consent and applicable law; no production credentials, API calls or identity data handled.",
+    "checked_on": "2026-12-16"
   }
 ]
