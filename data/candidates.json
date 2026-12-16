@@ -346,5 +346,17 @@
     "status": "under-review",
     "reason": "12 stars, MIT, 266 commits observed 2026-12-16. Elixir/Phoenix LiveView self-hosted Indian GST invoicing, e-invoicing and e-way bill tooling. Community project under https://osworks.in/; author announcement https://forum.fossunited.org/t/try-quantumbilling-open-source-gst-billing-for-indian-businesses/9745. Explicit maintainer India affiliation still requires confirmation. Verify tax calculations, credential storage, runtime, regulatory accuracy and consent; no compliance certification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/venturial",
+    "status": "under-review",
+    "reason": "52 stars, GPL-3.0, 91 commits on GitHub observed 2026-12-16. IIT Bombay FOSSEE Blender add-on for OpenFOAM case preparation, research publications and installation instructions. README describes ongoing development with no stable release, recommends Blender 3.2.1 and Ubuntu 20.04/22.04. Verify modern compatibility, dependencies, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/nandanpugalia/FilingForge",
+    "status": "under-review",
+    "reason": "5 stars, MIT, GitHub snapshot reviewed 2026-12-16. Converts official BSE filings to local Markdown library with Python sidecar and Tauri UI; source includes security policy and build instructions. Maintainer's explicit India affiliation not established, Indian market focus alone insufficient. Verify BSE source terms, parsing accuracy, loopback API security, build and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
