@@ -80,7 +80,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          python3 scripts/autonomous_maintenance.py --mode daily --probe --cache "$RUNNER_TEMP/maintenance-live-cache.json" --output "$RUNNER_TEMP/maintenance-live-report.json"
+          python3 scripts/autonomous_maintenance.py --mode weekly --probe --cache "$RUNNER_TEMP/maintenance-live-cache.json" --output "$RUNNER_TEMP/maintenance-live-report.json"
+          python3 scripts/maintenance_publish.py --report "$RUNNER_TEMP/maintenance-live-report.json" --mode review --output "$RUNNER_TEMP/live-review-ledger.json"
+          python3 scripts/maintenance_live_acceptance.py "$RUNNER_TEMP/maintenance-live-report.json"
           git diff --exit-code
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
@@ -89,6 +91,7 @@ jobs:
           path: |
             ${{ runner.temp }}/directory-maintenance-report.json
             ${{ runner.temp }}/maintenance-live-report.json
+            ${{ runner.temp }}/live-review-ledger.json
           retention-days: 30
           if-no-files-found: error
   publish-review:
