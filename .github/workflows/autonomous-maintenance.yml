@@ -27,7 +27,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
-    if: github.event_name == 'push' || github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' || github.ref == 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/feat/autonomous-maintenance')
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -72,6 +72,9 @@ jobs:
           python3 scripts/maintenance_publish.py --report "$RUNNER_TEMP/directory-maintenance-report.json" --mode stars
           python3 scripts/maintenance_publish.py --report "$RUNNER_TEMP/directory-maintenance-report.json" --mode review
           git diff --exit-code
+          if [[ "$EVENT" == workflow_dispatch ]]; then
+            python3 scripts/maintenance_live_acceptance.py "$RUNNER_TEMP/directory-maintenance-report.json"
+          fi
       - name: Live API smoke on trusted feature push (read-only)
         if: github.event_name == 'push'
         env:
