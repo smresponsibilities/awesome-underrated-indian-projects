@@ -514,5 +514,17 @@
     "status": "under-review",
     "reason": "MIT, 1 star and 62 commits in repository snapshot retrieved 2026-12-16 (six-day-old crawl). India affiliation explicitly stated at https://github.com/anastomotic-ai. Electron/React/Vite desktop AI agent, local task history and optional remote or local models, source build commands for Windows/Linux and documented macOS support. Organization README says installers forthcoming, while project README links releases; packaged artifacts not independently verified. Audit sandbox boundaries, approval enforcement, prompt injection, credentials, connectors, scheduled tasks and remote content transfers; no runtime test or consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/david0154/Nexuzy-Ledger",
+    "status": "under-review",
+    "reason": "MIT, 0 stars in month-old repository snapshot accessed 2026-12-16. Publisher self-states Kolkata affiliation https://github.com/david0154. Local-server GST invoicing/accounting, stock and reporting; v1.10.93 release dated 2026-11-04 https://github.com/david0154/Nexuzy-Ledger/releases describes dedicated staff desktop apps and roles. Core uses browser UI; verify native staff artifacts, canonical repository identity, installation script/dependency provenance, local TLS trust, tax calculation, access control, optional cloud backups, current stars and consent. No runtime test or GST compliance claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Akshat978/DexNest",
+    "status": "under-review",
+    "reason": "MIT, 4 stars in repository snapshot accessed 2026-12-16. Windows Electron/React/TypeScript productivity command center. Official v0.6.1 release notes https://github.com/Akshat978/DexNest/releases describe unsigned installer with published SHA-256, Google Calendar write integration and optional external AI in v0.6.0; not entirely offline with these enabled. Self-authored project post linked to https://ca.linkedin.com/in/akshat-sharma18 surfaced in search, but India affiliation not independently established; hold admission. Release assets not independently downloaded or hash-checked; review remote transfers, command execution, credentials, vault and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
