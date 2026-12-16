@@ -418,5 +418,11 @@
     "status": "under-review",
     "reason": "8 stars, GPL-2.0 license shown on GitHub observed 2026-12-16. Six-key Braille input engine, Debian distribution https://packages.debian.org/en/trixie/ibus-braille; India affiliation https://zendalona.com/about-us/. Check current upstream versus package versions, language tables, keyboard behavior and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smc/font-installer",
+    "status": "under-review",
+    "reason": "Aksharashala, 0 stars, MIT application license, 43 commits on primary GitHub page reviewed 2026-12-16; Tauri/Rust/Svelte manager for 12 Malayalam fonts, offline installation, preview and update checks. SMC India affiliation https://old.smc.org.in/. Release v1.0.1 documents Windows x64/ARM64 and macOS Intel/ARM64 installers https://github.com/smc/font-installer/releases. Bundled fonts have separate OFL/GPL licenses; macOS app ad-hoc signed, not notarized. Verify actual assets, installation and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
