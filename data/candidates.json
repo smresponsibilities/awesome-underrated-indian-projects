@@ -424,5 +424,35 @@
     "status": "under-review",
     "reason": "Aksharashala, 0 stars, MIT application license, 43 commits on primary GitHub page reviewed 2026-12-16; Tauri/Rust/Svelte manager for 12 Malayalam fonts, offline installation, preview and update checks. SMC India affiliation https://old.smc.org.in/. Release v1.0.1 documents Windows x64/ARM64 and macOS Intel/ARM64 installers https://github.com/smc/font-installer/releases. Bundled fonts have separate OFL/GPL licenses; macOS app ad-hoc signed, not notarized. Verify actual assets, installation and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/indianic/dialout",
+    "status": "under-review",
+    "reason": "0 stars, MIT, GitHub snapshot reviewed 2026-12-16. Self-hosted remote development dashboard with outbound agent, terminals, file browser and process controls; official repository identifies IndiaNIC Ahmedabad. High-trust remote-access tooling: verify authentication, authorization, tunnel boundaries, secrets, release provenance and runtime before admission; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/npci/ainxt-cli",
+    "status": "under-review",
+    "reason": "50 stars, Apache-2.0, GitHub snapshot reviewed 2026-12-16. NPCI initiative: terminal coding agent supporting BYO API keys, approval workflow and optional organizational gateway. Windows/macOS/Linux install and checksum options documented. Verify fork/upstream attribution, installer provenance, sandbox enforcement, telemetry and runtime; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/maruakshay/miii-cli",
+    "status": "under-review",
+    "reason": "45 stars, MIT, GitHub snapshot reviewed 2026-12-16; README explicitly states independently built in India. Terminal coding agent with local and hosted models, checkpoints, approvals and localhost web UI. Audit originality, package provenance, tool permissions, network requests including version checks, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/hereisVaibhav/termfolio",
+    "status": "under-review",
+    "reason": "3 stars, MIT, one commit observed 2026-12-16. Single-file browser generator for animated terminal-style profile SVGs and Markdown with editable pixel art. India location self-stated https://github.com/hereisVaibhav. Early-stage; verify original assets, export correctness, offline behavior and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Danush-Aries/swara",
+    "status": "under-review",
+    "reason": "0 stars, MIT, GitHub snapshot reviewed 2026-12-16; developer self-states Bengaluru India https://github.com/Danush-Aries. Accessible web wrapper around AI4Bharat Indic Parler TTS for 13 languages. Default mock engine produces sine-tone WAV, not speech; real optional model requires multi-GB download. Verify real synthesis, model licensing, screen-reader behavior, runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
