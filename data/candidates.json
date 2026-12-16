@@ -304,5 +304,11 @@
     "status": "under-review",
     "reason": "24 stars, MIT, 60 commits observed 2026-12-16 on primary repository; QEMU/KVM microVM development sandbox from container images, SSH, snapshots, 9p workspace mounts. India organizational association through https://zerodha.tech/projects/. Verify isolation, host mounts, image trust, release and runtime; consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vocso-com/WorkBase",
+    "status": "under-review",
+    "reason": "7 stars, AGPL-3.0 observed 2026-12-16. Tauri local-first nested project management with flow view; README links signed/notarized universal macOS DMG; Windows/Linux source-build only. Faridabad affiliation via https://www.vocso.com/software-development-services-company and README. Verify actual signature, runtime and no-network claim; consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
