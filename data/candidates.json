@@ -232,5 +232,17 @@
     "status": "under-review",
     "reason": "3 stars and MIT on primary GitHub page reviewed 2026-12-16. CLI agent designed for local models with configurable tool-call formats and execution approval. Creator announcement https://forum.fossunited.org/t/copair-an-mit-licensed-cli-coding-agent-for-people-who-run-their-own-models/8216 establishes authorship but not explicit India affiliation; hold pending affiliation, safety/runtime and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Hear2Read/hear2read-ng-nvda",
+    "status": "under-review",
+    "reason": "0 stars, 45 commits, Apache-2.0 plus separate license file observed 2026-12-16; Indic NVDA synthesizer with official distribution https://addonstore.nvaccess.org/?addonId=Hear2ReadNG&apiVersion=2026.3.2&channel=stable&language=en. India partnership https://daisyindia.org/development-partner/. Build requires external TTS engine DLL, voice and phonetic data; audit licenses and current implementation, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/Pspice-Kicad-Converter",
+    "status": "under-review",
+    "reason": "7 stars, 39 commits, MIT license with explicit IIT Bombay/FOSSEE attribution observed 2026-12-16. C++ schematic conversion utility with examples and Linux binary. Historical 2014 copyright; verify current maintenance and compatibility with modern KiCad, source build and consent. Not ready for admission.",
+    "checked_on": "2026-12-16"
   }
 ]
