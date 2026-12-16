@@ -400,5 +400,23 @@
     "status": "under-review",
     "reason": "0 stars, MIT observed 2026-12-16. Blazor WASM rich-text editor with C# transliteration engine supporting 22 scheduled languages, derived from Kannada Nudi web editor. Bangalore company affiliation https://codegres.com/about/. Verify upstream attribution, actual language accuracy, Windows packaging, privacy (browser dictation may be remote), runtime and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Naveen2070/min-mozhi",
+    "status": "under-review",
+    "reason": "4 stars, 889 commits, MIT and Apache-2.0 license files on primary GitHub page observed 2026-12-16. Tamil/Tanglish/English hardware description language, compiler to Verilog and event-driven simulator; native FPGA target is roadmap. Chennai affiliation self-stated at https://github.com/Naveen2070. Verify compiler and simulator correctness, license scope, releases and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/world-map-explorer-v2",
+    "status": "under-review",
+    "reason": "19 stars, AGPL-3.0, 178 commits observed 2026-12-16. Accessible educational map navigation using keyboard and speech, user manual https://map.zendalona.com/src/pages/user-guide/index.html. India affiliation https://zendalona.com/privacy-policy/. README documents IP-derived location; audit external services, privacy, accessibility, actual runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/ibus-braille",
+    "status": "under-review",
+    "reason": "8 stars, GPL-2.0 license shown on GitHub observed 2026-12-16. Six-key Braille input engine, Debian distribution https://packages.debian.org/en/trixie/ibus-braille; India affiliation https://zendalona.com/about-us/. Check current upstream versus package versions, language tables, keyboard behavior and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
