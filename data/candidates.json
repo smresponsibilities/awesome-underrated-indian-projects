@@ -31,9 +31,9 @@
   },
   {
     "url": "https://github.com/azaek/cntrl",
-    "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Desktop API and remote device control; security and affiliation checks outstanding. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "status": "published",
+    "reason": "Published in README.md; maintainer consent evidence: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456. Previous under-review status was stale. This status reconciliation does not certify runtime/security claims.",
+    "checked_on": "2026-12-17"
   },
   {
     "url": "https://github.com/vishal2376/mindmap",
@@ -55,9 +55,9 @@
   },
   {
     "url": "https://github.com/priyanshujain/sanderling",
-    "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Property-based app testing; alpha, runtime review outstanding. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "status": "published",
+    "reason": "Published in README.md; maintainer consent evidence: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7#issuecomment-7760271449. Previous under-review status was stale. This status reconciliation does not certify runtime/security claims.",
+    "checked_on": "2026-12-17"
   },
   {
     "url": "https://github.com/bebhuvan/akshara-library",
@@ -67,9 +67,9 @@
   },
   {
     "url": "https://github.com/Abineshabee/watcher",
-    "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Pandas pipeline diagnostics; reproduce tests and benchmarks. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "status": "published",
+    "reason": "Published in README.md; maintainer consent evidence: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7764371979. Previous under-review status was stale. This status reconciliation does not certify runtime/security claims.",
+    "checked_on": "2026-12-17"
   },
   {
     "url": "https://github.com/bhashitva/bhash",
