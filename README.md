@@ -13,6 +13,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Productivity
 
+- [NodeDR POS](https://github.com/Raktim94/nodedr-pos) — Offline-first retail point-of-sale and inventory software for small shops, with barcode checkout, GST invoice fields, returns and customer credit. [Evidence](https://www.nodedr.com/about-us).
 - [PDF Linguist](https://github.com/NitinReddy-A/PDF_Linguist) — Python toolkit for translating digital, scanned and legacy-font PDFs into Indian languages, with Tesseract OCR, paragraph-level layout handling and HarfBuzz-shaped Indic text rendering. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162).
 
 ## Infrastructure
