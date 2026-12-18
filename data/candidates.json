@@ -64,8 +64,9 @@
   {
     "url": "https://github.com/bebhuvan/akshara-library",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Indian literary archive; reconcile licensing scope before outreach. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Indian literary archive; reconcile licensing scope before outreach. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #88; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/88"
   },
   {
     "url": "https://github.com/Abineshabee/watcher",
