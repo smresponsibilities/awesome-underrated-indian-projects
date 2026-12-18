@@ -90,8 +90,9 @@
   {
     "url": "https://github.com/safedep/xbom",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. AI dependency inventory generation; validate coverage and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. AI dependency inventory generation; validate coverage and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #84; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/84"
   },
   {
     "url": "https://github.com/fossee/esim-cloud",
@@ -117,14 +118,16 @@
   {
     "url": "https://github.com/tattle-made/feluda",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Multimedia analysis; near star threshold in earlier review, recheck at admission. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Multimedia analysis; near star threshold in earlier review, recheck at admission. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #85; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/85"
   },
   {
     "url": "https://github.com/hotosm/field-tm",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Humanitarian field mapping; project-level Indian affiliation unresolved. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Humanitarian field mapping; project-level Indian affiliation unresolved. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #86; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/86"
   },
   {
     "url": "https://github.com/osdag-admin/Osdag",
