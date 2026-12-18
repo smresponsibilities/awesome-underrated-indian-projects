@@ -998,5 +998,29 @@
     "status": "requires-manual-verification",
     "reason": "MIT browser privacy extension built around GoKwik tracking behavior on Indian D2C stores, with declarative blocking, local cleanup controls and documented smoke tests. Creator India affiliation, tracking claims, current rules, checkout compatibility and maintainer permission require independent verification.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/datameet/indian_village_boundaries",
+    "status": "under-review",
+    "checked_on": "2026-12-19",
+    "reason": "DataMeet community geospatial dataset of Indian village boundaries. Under-100-star filter checked on 2026-12-19; active repository. Explicit ODbL database licence in repository LICENSE and README. Project site linked by DataMeet describes source/coverage; do not assume every state/district is complete or current without dataset-level validation. ODbL share-alike and attribution obligations apply to derivative databases. Check administrative boundary vintages, source provenance, geometry validity/topology, village-name spelling and completeness before operational GIS use. The data is a civic geodata resource, not a geocoding API or official authoritative boundary service. No independent coverage or geometry audit."
+  },
+  {
+    "url": "https://github.com/datameet/pmgsy-geosadak",
+    "status": "under-review",
+    "checked_on": "2026-12-19",
+    "reason": "DataMeet community mirror/catalogue of PMGSY rural-connectivity GIS data from the Government of India's GeoSadak OpenData portal. Under-100-star filter checked on 2026-12-19. README identifies Ministry of Rural Development 2022 as source and explicitly cites the Government Open Data License India at data.gov.in and GeoSadak terms; no separate repository LICENSE file was present. Reuse requires source attribution and the portal's terms. Dataset is a dated snapshot, not a live road-condition/availability API. Verify current source portal, coverage vintage, geometry/attribute completeness and OSM import guidance before use. No independent geospatial validation."
+  },
+  {
+    "url": "https://github.com/datameet/indian-district-boundaries",
+    "status": "under-review",
+    "checked_on": "2026-12-19",
+    "reason": "MIT-licensed GeoJSON/TopoJSON boundary dataset for Indian districts, under-100-star filter checked on 2026-12-19. README says boundary set represents districts recognised in 2019 and explicitly omits Saitual, Mizoram; district names follow Registrar General of India and README warns that names contain errors, with alternative/local-name data still work in progress. Good for historical visualisation and research, not current administrative routing or legal boundaries without refreshing against authoritative sources. Verify geometry topology, district splits/renames, missing Saitual and licence applicability before derivative use. No independent map accuracy audit."
+  },
+  {
+    "url": "https://github.com/captn3m0/india-isin-data",
+    "status": "under-review",
+    "checked_on": "2026-12-19",
+    "reason": "CC0-licensed tabular dataset of Indian securities ISIN codes and issuer/security details, sourced from NSDL's public detailed ISIN search. Under-100-star filter checked on 2026-12-19; active repository with a scheduled weekday refresh at 18:00 IST and machine-readable datapackage metadata. README explains Indian ISIN composition/check digit and explicitly warns that NSDL returns zero results for INA/INB prefixes, so those are not tracked; it also states no guarantee of correctness/accuracy. Latest datapackage version observed 2026.12.15. Not a trading, settlement, security-status guarantee or investment recommendation. Verify current NSDL data, coverage exceptions, scheduled workflow health and use dates before operational or financial reference."
   }
 ]
