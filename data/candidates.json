@@ -968,5 +968,23 @@
     "status": "requires-manual-verification",
     "reason": "MIT Home Assistant integration for Atomberg fans, purifiers and locks, with documented local-only control for fans/purifiers and optional official cloud API features. Implementation, CI and release instructions are present. Creator India affiliation still needs independent confirmation; hardware/protocol testing, credential handling and maintainer permission remain gates.",
     "checked_on": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/amithbalan/carrier-ac-ir",
+    "status": "requires-manual-verification",
+    "reason": "MIT Home Assistant integration implementing the Carrier Midea India 48-bit IR protocol, with documented captured timings, checksums, real-hardware verification for core controls and CI tests against recorded remote frames. Creator India affiliation and broader model compatibility still need independent confirmation; maintainer permission remains required before publication.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/muhammedmusthafarvedappal/Ninada-tts-nvda",
+    "status": "requires-manual-verification",
+    "reason": "MIT NVDA neural TTS add-on with Indian-language support, voice downloads and an accessible voice manager. It is a concrete assistive-technology implementation, but creator India affiliation, voice/model licenses, download/privacy behavior and current NVDA compatibility need independent verification; maintainer permission remains a gate.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/AI4Bharat/indic-numtowords",
+    "status": "requires-manual-verification",
+    "reason": "MIT AI4Bharat Python package converting numbers to words across English and 22 Indian/Indic languages, including language-specific variations and digit-by-digit output. Institutional provenance, package implementation and PyPI-style usage documentation are explicit. Linguistic accuracy, current maintenance and maintainer permission remain manual gates.",
+    "checked_on": "2026-12-19"
   }
 ]
