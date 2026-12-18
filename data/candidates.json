@@ -679,9 +679,10 @@
   {
     "url": "https://github.com/Raktim94/nodedr-pos",
     "status": "under-review",
-    "reason": "AGPL-3.0; GitHub page showed 45 stars and 178 commits when checked 2026-12-16. Built by NODEDR INFOTECH PRIVATE LIMITED; official publisher page and maintainer's site identify Raktim Ranjit and the Indian retail focus. Offline-first retail POS for one shop: barcode checkout, GST-inclusive MRP, CGST/SGST receipt breakup, inventory, returns, customer udhaar ledger and loyalty. Stack includes Next.js, Express, SQLite/Prisma and Docker; distribution includes Microsoft Store and Docker-backed Linux/Windows setup. Not a multi-tenant chain POS. Review tax arithmetic/rounding, backup/restore, user roles, updater integrity, local network exposure and receipt/device compatibility. GST calculations are product claims, not statutory compliance certification. No physical store workflow test or independent security audit; consent and directory-owner approval required. Creator permission requested in issue #49: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49. No permission response yet; this is not a published listing.",
-    "checked_on": "2026-12-16",
-    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49"
+    "reason": "AGPL-3.0; GitHub page showed 45 stars and 178 commits when checked 2026-12-16. Built by NODEDR INFOTECH PRIVATE LIMITED; official publisher page and maintainer's site identify Raktim Ranjit and the Indian retail focus. Offline-first retail POS for one shop: barcode checkout, GST-inclusive MRP, CGST/SGST receipt breakup, inventory, returns, customer udhaar ledger and loyalty. Stack includes Next.js, Express, SQLite/Prisma and Docker; distribution includes Microsoft Store and Docker-backed Linux/Windows setup. Not a multi-tenant chain POS. Review tax arithmetic/rounding, backup/restore, user roles, updater integrity, local network exposure and receipt/device compatibility. GST calculations are product claims, not statutory compliance certification. No physical store workflow test or independent security audit; consent and directory-owner approval required. Creator permission requested in issue #49: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49. No permission response yet; this is not a published listing. Maintainer update 2026-12-17: Maintainer @Raktim94 explicitly approved the proposed description and listing in issue #49. Security and GST calculations not independently audited; owner approval pending.",
+    "checked_on": "2026-12-17",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49",
+    "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49"
   },
   {
     "url": "https://github.com/Raktim94/schoolkick",
@@ -866,9 +867,10 @@
   {
     "url": "https://github.com/knadh/dictpress",
     "status": "requires-manual-verification",
-    "reason": "AGPL-3.0 single-binary dictionary publishing server, currently a Rust rewrite with SQLite storage. README documents multilingual dictionaries, paginated glossaries, HTTP/JSON search APIs, Lua-pluggable tokenizers, CSV import, admin curation and moderation. Linked examples include Olam (English/Malayalam and Malayalam/Malayalam), Alar (Kannada/English) and Sourashtra dictionary. Repository owner is knadh; India-developer affiliation is not established from the repository evidence reviewed. Permission and India-scope confirmation requested in issue #47. No claim that example dictionaries are owned by Dictpress or independently audited; runtime/security and dataset rights not tested.",
-    "checked_on": "2026-12-16",
-    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/47"
+    "reason": "AGPL-3.0 single-binary dictionary publishing server, currently a Rust rewrite with SQLite storage. README documents multilingual dictionaries, paginated glossaries, HTTP/JSON search APIs, Lua-pluggable tokenizers, CSV import, admin curation and moderation. Linked examples include Olam (English/Malayalam and Malayalam/Malayalam), Alar (Kannada/English) and Sourashtra dictionary. Repository owner is knadh; India-developer affiliation is not established from the repository evidence reviewed. Permission and India-scope confirmation requested in issue #47. No claim that example dictionaries are owned by Dictpress or independently audited; runtime/security and dataset rights not tested. Maintainer update 2026-12-17: Consent and Indian project affiliation confirmed by @knadh in issue #47. Runtime, security, and dataset rights remain unverified; owner approval pending.",
+    "checked_on": "2026-12-17",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/47",
+    "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/47"
   },
   {
     "url": "https://github.com/jjkavalam/malayalam-typing-tutor",
