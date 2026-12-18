@@ -103,14 +103,16 @@
   {
     "url": "https://github.com/eagledot/malhar",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Fuzzy search engine; README license declaration needs scope reconciliation. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Fuzzy search engine; README license declaration needs scope reconciliation. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #80; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/80"
   },
   {
     "url": "https://github.com/WRI-Cities/payanam",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Transit mapping; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Transit mapping; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #81; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/81"
   },
   {
     "url": "https://github.com/tattle-made/feluda",
@@ -133,8 +135,9 @@
   {
     "url": "https://github.com/FOSSEE/OMChemSim",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Chemical process models; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Chemical process models; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #82; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/82"
   },
   {
     "url": "https://github.com/pypr/automan",
