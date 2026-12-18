@@ -986,5 +986,17 @@
     "status": "requires-manual-verification",
     "reason": "MIT AI4Bharat Python package converting numbers to words across English and 22 Indian/Indic languages, including language-specific variations and digit-by-digit output. Institutional provenance, package implementation and PyPI-style usage documentation are explicit. Linguistic accuracy, current maintenance and maintainer permission remain manual gates.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/bhvsh/isp-website-block-status",
+    "status": "requires-manual-verification",
+    "reason": "MIT Chrome extension for checking whether the current site appears on periodically updated ACT Fibernet and Airtel India block lists. It has a concrete Manifest V3 implementation and documented source/store installation. Creator India affiliation, block-list provenance/freshness, current store status and maintainer permission remain manual gates.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/vagxrth/leave-me-alone",
+    "status": "requires-manual-verification",
+    "reason": "MIT browser privacy extension built around GoKwik tracking behavior on Indian D2C stores, with declarative blocking, local cleanup controls and documented smoke tests. Creator India affiliation, tracking claims, current rules, checkout compatibility and maintainer permission require independent verification.",
+    "checked_on": "2026-12-19"
   }
 ]
