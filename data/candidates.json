@@ -83,8 +83,9 @@
   {
     "url": "https://github.com/gnulinuxindia/internet-chowkidar",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Indian ISP censorship measurement; verify current operation and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Indian ISP censorship measurement; verify current operation and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #76; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/76"
   },
   {
     "url": "https://github.com/safedep/xbom",
@@ -95,8 +96,9 @@
   {
     "url": "https://github.com/fossee/esim-cloud",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. IIT Bombay circuit simulation; verify repository license scope and demo. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. IIT Bombay circuit simulation; verify repository license scope and demo. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #78; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/78"
   },
   {
     "url": "https://github.com/eagledot/malhar",
@@ -137,8 +139,9 @@
   {
     "url": "https://github.com/pypr/automan",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Computational research workflow automation; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Computational research workflow automation; verify current maintenance and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #77; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/77"
   },
   {
     "url": "https://github.com/chitra-2d/chitra-d",
