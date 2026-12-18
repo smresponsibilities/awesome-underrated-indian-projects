@@ -44,14 +44,16 @@
   {
     "url": "https://github.com/oore-ci/oore",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Self-hosted mobile CI; verify maintainer and build isolation. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Self-hosted mobile CI; verify maintainer and build isolation. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #72; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/72"
   },
   {
     "url": "https://github.com/karyalabs/gpuicn",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Native Rust UI components; verify maintainer and sample builds. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Native Rust UI components; verify maintainer and sample builds. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #73; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/73"
   },
   {
     "url": "https://github.com/priyanshujain/sanderling",
@@ -74,8 +76,9 @@
   {
     "url": "https://github.com/bhashitva/bhash",
     "status": "under-review",
-    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Devanagari programming language; verify compiler targets and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent not yet requested. Final eligibility and consent required.",
-    "checked_on": "2026-12-16"
+    "reason": "Directory-owner shortlist approved 2026-12-16; not admitted. Devanagari programming language; verify compiler targets and maintainer. GitHub search confirmed fewer than 100 stars and non-archived repository on 2026-12-16. Consent requested in issue #74; no response yet. Final eligibility and consent required.",
+    "checked_on": "2026-12-18",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/74"
   },
   {
     "url": "https://github.com/gnulinuxindia/internet-chowkidar",
