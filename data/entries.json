@@ -140,5 +140,30 @@
       "https://github.com/denispaul2406/india-business-mcp-server/blob/main/package.json",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290"
     ]
+  },
+  {
+    "name": "NodeDR POS",
+    "category": "Productivity",
+    "url": "https://github.com/Raktim94/nodedr-pos",
+    "primary_source": "https://github.com/Raktim94/nodedr-pos/blob/master/README.md",
+    "affiliation_source": "https://www.nodedr.com/about-us",
+    "affiliation_evidence": "Official publisher identifies its co-founder Raktim Ranjit and registered office in West Bengal, India; repository README links his official portfolio.",
+    "description": "Offline-first retail point-of-sale and inventory software for small shops, with barcode checkout, GST invoice fields, returns and customer credit.",
+    "verified_on": "2026-12-18",
+    "status": "documented",
+    "metadata": {
+      "license": "AGPL-3.0",
+      "stars_at_admission": 45,
+      "stars_observed": 45,
+      "implementation": "README and LICENSE inspected; Docker and Microsoft Store distribution documented, not installed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955",
+      "limitations": "Tax calculations, security, backups, payment workflows and hardware compatibility have not been independently tested. Not a tax-compliance certification."
+    },
+    "sources": [
+      "https://github.com/Raktim94/nodedr-pos/blob/master/README.md",
+      "https://github.com/Raktim94/nodedr-pos/blob/master/LICENSE",
+      "https://www.nodedr.com/about-us",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955"
+    ]
   }
 ]
