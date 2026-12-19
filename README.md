@@ -9,6 +9,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 ## Developer tools
 
 - [India Business MCP Server](https://github.com/denispaul2406/india-business-mcp-server) — TypeScript MCP server for Indian contractor and business onboarding, with IFSC and PIN-code lookups, GSTIN/PAN structural checks, and local GST/TDS helper tools. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290).
+- [Oore](https://github.com/oore-ci/oore) — Self-hosted, Flutter-first mobile CI with repository-defined build pipelines and private build distribution for testers. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/72#issuecomment-7863017926).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
 ## Productivity
