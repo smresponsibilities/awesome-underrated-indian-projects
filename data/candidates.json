@@ -1022,5 +1022,23 @@
     "status": "under-review",
     "checked_on": "2026-12-19",
     "reason": "CC0-licensed tabular dataset of Indian securities ISIN codes and issuer/security details, sourced from NSDL's public detailed ISIN search. Under-100-star filter checked on 2026-12-19; active repository with a scheduled weekday refresh at 18:00 IST and machine-readable datapackage metadata. README explains Indian ISIN composition/check digit and explicitly warns that NSDL returns zero results for INA/INB prefixes, so those are not tracked; it also states no guarantee of correctness/accuracy. Latest datapackage version observed 2026.12.15. Not a trading, settlement, security-status guarantee or investment recommendation. Verify current NSDL data, coverage exceptions, scheduled workflow health and use dates before operational or financial reference."
+  },
+  {
+    "url": "https://github.com/Yogeshwaran73/bharat-utils",
+    "status": "requires-manual-verification",
+    "reason": "MIT zero-dependency TypeScript package for India-specific developer primitives: PAN/GSTIN/Aadhaar/IFSC/CIN/UPI/vehicle/licence validation and parsing, GST splitting, INR lakh/crore formatting, Indian financial years and multilingual README material. Published package, tests/typecheck/build scripts and explicit format-only caveats are documented. Verify creator India affiliation, regulatory/format edge cases, test coverage and maintainer permission before admission.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/DigitalIndiaArchiver/NammaYatriStats",
+    "status": "requires-manual-verification",
+    "reason": "MIT archival project that automatically preserves Namma Yatri's published Bengaluru/Mysuru aggregate mobility statistics for time-series analysis, including ward and assembly-constituency metrics. README documents source URLs, update frequencies and archived raw data. Verify maintainer India affiliation, source/API terms, current workflow health, data completeness/provenance and maintainer permission before admission.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/Eren-Jaeger-DEV/India-Procurement-Watch",
+    "status": "requires-manual-verification",
+    "reason": "MIT local procurement-analysis stack for Indian e-procurement exports using React/Flask, anomaly/risk analysis, graph-based contractor links, OpenSanctions cross-reference and optional LLM-to-SQL investigation. README explicitly warns anomalies are not evidence of guilt and identity matches require official verification. Verify creator India affiliation, government-data provenance/terms, model validity/false-positive controls, security/privacy and maintainer permission before admission.",
+    "checked_on": "2026-12-19"
   }
 ]
