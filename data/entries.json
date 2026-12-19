@@ -165,5 +165,33 @@
       "https://www.nodedr.com/about-us",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955"
     ]
+  },
+  {
+    "name": "gpuicn",
+    "category": "Developer tools",
+    "url": "https://github.com/karyalabs/gpuicn",
+    "primary_source": "https://github.com/karyalabs/gpuicn/tree/v0.15.5",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/73#issuecomment-7863025413",
+    "affiliation_evidence": "Collaborator @devaryakjha confirmed Indian project scope and approved listing; their merged organization-branch maintainer work is visible in the upstream repository.",
+    "description": "An experimental catalog and CLI that copy editable Rust UI components into GPUI projects.",
+    "verified_on": "2026-12-19",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 28,
+      "stars_observed": 28,
+      "implementation": "Tagged project documentation and Rust CLI package source reviewed; GitHub release v0.15.5 verified. No components executed.",
+      "release": "v0.15.5",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/73#issuecomment-7863025413",
+      "limitations": "Experimental API and styling; the upstream WebAssembly canvas does not expose a browser accessibility tree. Runtime and installation not independently tested."
+    },
+    "sources": [
+      "https://github.com/karyalabs/gpuicn",
+      "https://github.com/karyalabs/gpuicn/releases/tag/v0.15.5",
+      "https://github.com/karyalabs/gpuicn/blob/v0.15.5/LICENSE",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/73#issuecomment-7863025413",
+      "https://github.com/karyalabs/gpuicn/pull/304",
+      "https://karyalabs.dev/gpuicn/"
+    ]
   }
 ]
