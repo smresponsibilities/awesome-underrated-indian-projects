@@ -165,5 +165,29 @@
       "https://www.nodedr.com/about-us",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955"
     ]
+  },
+  {
+    "name": "fastglue",
+    "category": "Developer tools",
+    "url": "https://github.com/zerodha/fastglue",
+    "primary_source": "https://github.com/zerodha/fastglue",
+    "affiliation_source": "https://github.com/zerodha/fastglue/blob/master/LICENSE",
+    "affiliation_evidence": "The repository licence identifies Zerodha Technology Pvt. Ltd. (India).",
+    "description": "Go HTTP framework from Zerodha that combines fasthttp routing with pre- and post-handler hooks, form, JSON and XML request decoding, and structured JSON responses.",
+    "verified_on": "2026-12-19",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 98,
+      "stars_observed": 98,
+      "implementation": "Reviewed the Go implementation and upstream examples; no runtime, performance or production-readiness claim.",
+      "release": "v1.8.1",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/100#issuecomment-7864694202"
+    },
+    "sources": [
+      "https://github.com/zerodha/fastglue/blob/master/fastglue.go",
+      "https://github.com/zerodha/fastglue/releases/tag/v1.8.1",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/100#issuecomment-7864694202"
+    ]
   }
 ]
