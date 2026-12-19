@@ -8,6 +8,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Developer tools
 
+- [gpuicn](https://github.com/karyalabs/gpuicn) — An experimental catalog and CLI that copy editable Rust UI components into GPUI projects. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/73#issuecomment-7863025413).
 - [India Business MCP Server](https://github.com/denispaul2406/india-business-mcp-server) — TypeScript MCP server for Indian contractor and business onboarding, with IFSC and PIN-code lookups, GSTIN/PAN structural checks, and local GST/TDS helper tools. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
