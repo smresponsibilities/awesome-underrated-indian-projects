@@ -165,5 +165,33 @@
       "https://www.nodedr.com/about-us",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955"
     ]
+  },
+  {
+    "name": "Oore",
+    "category": "Developer tools",
+    "url": "https://github.com/oore-ci/oore",
+    "primary_source": "https://github.com/oore-ci/oore/tree/v0.1.53",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/72#issuecomment-7863017926",
+    "affiliation_evidence": "Collaborator @devaryakjha confirmed Indian project scope and approved listing; Zerodha Engineering includes Oore in its project catalog.",
+    "description": "Self-hosted, Flutter-first mobile CI with repository-defined build pipelines and private build distribution for testers.",
+    "verified_on": "2026-12-19",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 32,
+      "stars_observed": 32,
+      "implementation": "Tagged project docs and Rust runner package source reviewed. Native release v0.1.53 verified; platform tools, runner and distribution not run.",
+      "release": "v0.1.53",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/72#issuecomment-7863017926",
+      "limitations": "The managed installation is for macOS hosts; upstream documents a Linux web node separately. No unverified universal runner or device-compatibility claims."
+    },
+    "sources": [
+      "https://github.com/oore-ci/oore",
+      "https://github.com/oore-ci/oore/releases/tag/v0.1.53",
+      "https://github.com/oore-ci/oore/blob/v0.1.53/LICENSE",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/72#issuecomment-7863017926",
+      "https://github.com/oore-ci/oore/pull/1147",
+      "https://zerodha.tech/projects/"
+    ]
   }
 ]
