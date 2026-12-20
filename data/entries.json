@@ -165,5 +165,82 @@
       "https://www.nodedr.com/about-us",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955"
     ]
+  },
+  {
+    "name": "bharatlas",
+    "category": "Civic technology",
+    "url": "https://bharatlas.com/layers",
+    "primary_source": "https://github.com/urbanmorph/geodata",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483",
+    "affiliation_evidence": "Maintainer approved the listing and confirmed each layer shows its source and licence; project is India's open geo data catalogue by Urban Morph.",
+    "description": "Catalogue of Indian geodata layers that can be previewed, checked against their source and licence, and downloaded, with a free API and MCP server.",
+    "verified_on": "2026-12-20",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 47,
+      "stars_observed": 47,
+      "implementation": "README and MIT LICENSE inspected; live catalogue, API and MCP server documented, not independently tested.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483",
+      "limitations": "Code is MIT-licensed; each dataset retains its own source terms and licence, shown on its layer page."
+    },
+    "sources": [
+      "https://bharatlas.com/layers",
+      "https://github.com/urbanmorph/geodata",
+      "https://github.com/urbanmorph/geodata/blob/main/LICENSE",
+      "https://bharatlas.com/mcp",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483"
+    ]
+  },
+  {
+    "name": "Simple Invoicing",
+    "category": "Productivity",
+    "url": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
+    "primary_source": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577",
+    "affiliation_evidence": "Maintainer approved the listing and confirmed the app is built for Indian small businesses.",
+    "description": "MIT-licensed, browser-based GST invoicing and inventory software with GSTR-1 export (JSON, CSV, PDF), UPI payment QR codes on invoices and Docker self-hosting. Built with FastAPI, React and PostgreSQL.",
+    "verified_on": "2026-12-20",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 63,
+      "stars_observed": 63,
+      "implementation": "README and MIT LICENSE inspected; tax exports and hosted service not independently tested.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577",
+      "limitations": "Exports the GSTR-1 file but does not file the return, and does not process payments itself."
+    },
+    "sources": [
+      "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
+      "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/blob/main/LICENSE",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577"
+    ]
+  },
+  {
+    "name": "ColdGuard",
+    "category": "Scientific computing",
+    "url": "https://github.com/Santhosh-zeta/ColdGuard",
+    "primary_source": "https://github.com/Santhosh-zeta/ColdGuard",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927",
+    "affiliation_evidence": "Maintainer approved the listing, confirmed it is maintained from India for Indian cold-chain conditions, and confirmed the canonical repository.",
+    "description": "MIT-licensed research prototype for modelling vaccine cold-chain temperature excursions in India, combining vaccine-specific potency estimates with uncertainty reporting and offline web, Android and CLI interfaces. Not a certified medical device; partly synthetic validation data, and decisions must remain with official SOPs and qualified cold-chain staff.",
+    "verified_on": "2026-12-20",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 4,
+      "stars_observed": 4,
+      "implementation": "README, MIT LICENSE and SECURITY.md inspected; runtime and scientific models not independently validated.",
+      "release": "v0.2.0",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927",
+      "limitations": "Research prototype only: not a certified medical device, part of the validation dataset is synthetic, real published vaccine stability data are incomplete, and it must never replace official SOPs or qualified cold-chain officer judgment. No clinical safety, efficacy or wastage-reduction claim."
+    },
+    "sources": [
+      "https://github.com/Santhosh-zeta/ColdGuard",
+      "https://github.com/Santhosh-zeta/ColdGuard/releases/tag/v0.2.0",
+      "https://github.com/Santhosh-zeta/ColdGuard/blob/main/SECURITY.md",
+      "https://github.com/Santhosh-zeta/ColdGuard/blob/main/LICENSE",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927"
+    ]
   }
 ]
