@@ -15,6 +15,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [NodeDR POS](https://github.com/Raktim94/nodedr-pos) — Offline-first retail point-of-sale and inventory software for small shops, with barcode checkout, GST invoice fields, returns and customer credit. [Evidence](https://www.nodedr.com/about-us).
 - [PDF Linguist](https://github.com/NitinReddy-A/PDF_Linguist) — Python toolkit for translating digital, scanned and legacy-font PDFs into Indian languages, with Tesseract OCR, paragraph-level layout handling and HarfBuzz-shaped Indic text rendering. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162).
+- [Simple Invoicing](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) — MIT-licensed, browser-based GST invoicing and inventory software with GSTR-1 export (JSON, CSV, PDF), UPI payment QR codes on invoices and Docker self-hosting. Built with FastAPI, React and PostgreSQL. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577).
 
 ## Infrastructure
 
@@ -27,6 +28,14 @@ Only categories with documented entries appear below. [Research queue](data/cand
 ## Data science
 
 - [dfwatcher](https://github.com/Abineshabee/watcher) — Python decorators that trace row counts, schema changes and null changes across pandas data pipelines. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102).
+
+## Scientific computing
+
+- [ColdGuard](https://github.com/Santhosh-zeta/ColdGuard) — MIT-licensed research prototype for modelling vaccine cold-chain temperature excursions in India, combining vaccine-specific potency estimates with uncertainty reporting and offline web, Android and CLI interfaces. Not a certified medical device; partly synthetic validation data, and decisions must remain with official SOPs and qualified cold-chain staff. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927).
+
+## Civic technology
+
+- [bharatlas](https://bharatlas.com/layers) — Catalogue of Indian geodata layers that can be previewed, checked against their source and licence, and downloaded, with a free API and MCP server. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483).
 
 ## Contribute
 
