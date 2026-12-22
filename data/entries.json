@@ -242,5 +242,29 @@
       "https://github.com/Santhosh-zeta/ColdGuard/blob/main/LICENSE",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927"
     ]
+  },
+  {
+    "name": "FirstIssue.dev",
+    "category": "Developer tools",
+    "url": "https://github.com/anmolsah/firstissue.dev",
+    "primary_source": "https://firstissue.dev",
+    "affiliation_source": "https://fossunited.org/grants/directory/anmol_sah",
+    "affiliation_evidence": "FOSS United grant directory lists creator Anmol Sah; creator accepted listing and credited wording in issue #108.",
+    "description": "Open-source tool that helps newcomers find active GitHub issues, get set up to contribute, and track their pull requests through merge.",
+    "verified_on": "2026-12-22",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 10,
+      "stars_observed": 10,
+      "implementation": "Repository, MIT licence and live site inspected; runtime not executed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/108#issuecomment-7917446213"
+    },
+    "sources": [
+      "https://firstissue.dev",
+      "https://github.com/anmolsah/firstissue.dev",
+      "https://fossunited.org/grants/directory/anmol_sah",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/108#issuecomment-7917446213"
+    ]
   }
 ]

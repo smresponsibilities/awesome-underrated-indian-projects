@@ -8,6 +8,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Developer tools
 
+- [FirstIssue.dev](https://github.com/anmolsah/firstissue.dev) — Open-source tool that helps newcomers find active GitHub issues, get set up to contribute, and track their pull requests through merge. [Evidence](https://fossunited.org/grants/directory/anmol_sah).
 - [India Business MCP Server](https://github.com/denispaul2406/india-business-mcp-server) — TypeScript MCP server for Indian contractor and business onboarding, with IFSC and PIN-code lookups, GSTIN/PAN structural checks, and local GST/TDS helper tools. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
