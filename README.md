@@ -25,6 +25,10 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
 
+## Mobile applications
+
+- [BhashaSarthi](https://github.com/theshivam7/BhashaSarthi) — React Native app for translation between English and 21 Indian languages, with typed or voice input, text-to-speech and on-device history. Uses Gemini through Firebase AI Logic; v1.0.0 is source-only and live translation remains untested. [Evidence](https://github.com/theshivam7/BhashaSarthi/blob/main/README.md).
+
 ## Data science
 
 - [dfwatcher](https://github.com/Abineshabee/watcher) — Python decorators that trace row counts, schema changes and null changes across pandas data pipelines. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102).
