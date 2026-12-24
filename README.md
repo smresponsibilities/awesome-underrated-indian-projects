@@ -14,7 +14,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Productivity
 
-- [Bhasini](https://github.com/Codegres-com/Bhasini) — GPL-3.0 multilingual editor for typing in 17+ Indian languages, with transliteration and an on-screen keyboard. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46).
+- [Bhasini](https://github.com/Codegres-com/Bhasini) — MIT-licensed Blazor editor for typing in India's 22 scheduled languages with transliteration, script conversion and an on-screen keyboard. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46).
 - [NodeDR POS](https://github.com/Raktim94/nodedr-pos) — Offline-first retail point-of-sale and inventory software for small shops, with barcode checkout, GST invoice fields, returns and customer credit. [Evidence](https://www.nodedr.com/about-us).
 - [PDF Linguist](https://github.com/NitinReddy-A/PDF_Linguist) — Python toolkit for translating digital, scanned and legacy-font PDFs into Indian languages, with Tesseract OCR, paragraph-level layout handling and HarfBuzz-shaped Indic text rendering. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162).
 - [Simple Invoicing](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) — MIT-licensed, browser-based GST invoicing and inventory software with GSTR-1 export (JSON, CSV, PDF), UPI payment QR codes on invoices and Docker self-hosting. Built with FastAPI, React and PostgreSQL. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577).
