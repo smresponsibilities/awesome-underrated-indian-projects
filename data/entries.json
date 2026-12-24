@@ -242,5 +242,29 @@
       "https://github.com/Santhosh-zeta/ColdGuard/blob/main/LICENSE",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927"
     ]
+  },
+  {
+    "name": "BhashaSarthi",
+    "category": "Mobile applications",
+    "url": "https://github.com/theshivam7/BhashaSarthi",
+    "primary_source": "https://github.com/theshivam7/BhashaSarthi/blob/main/README.md",
+    "affiliation_source": "https://github.com/theshivam7/BhashaSarthi/blob/main/README.md",
+    "affiliation_evidence": "Project explicitly documents translation between English and 21 Indian languages; developer's IIT Madras association is noted in consent issue #14. Indian developer residence not independently verified.",
+    "description": "React Native app for translation between English and 21 Indian languages, with typed or voice input, text-to-speech and on-device history. Uses Gemini through Firebase AI Logic; v1.0.0 is source-only and live translation remains untested.",
+    "verified_on": "2026-12-24",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 5,
+      "stars_observed": 5,
+      "implementation": "README and release documentation inspected; only iOS Simulator run reported by maintainer; no packaged app or independently verified live translation.",
+      "release": "v1.0.0 source-only",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/14"
+    },
+    "sources": [
+      "https://github.com/theshivam7/BhashaSarthi/blob/main/README.md",
+      "https://github.com/theshivam7/BhashaSarthi/releases/tag/v1.0.0",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/14"
+    ]
   }
 ]
