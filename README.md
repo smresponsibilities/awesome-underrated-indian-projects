@@ -9,10 +9,12 @@ Only categories with documented entries appear below. [Research queue](data/cand
 ## Developer tools
 
 - [India Business MCP Server](https://github.com/denispaul2406/india-business-mcp-server) — TypeScript MCP server for Indian contractor and business onboarding, with IFSC and PIN-code lookups, GSTIN/PAN structural checks, and local GST/TDS helper tools. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290).
+- [Mindmap](https://github.com/vishal2376/mindmap) — Android Studio plugin that generates interactive call-graph visualizations for Kotlin functions. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/6).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
 ## Productivity
 
+- [Bhasini](https://github.com/Codegres-com/Bhasini) — GPL-3.0 multilingual editor for typing in 17+ Indian languages, with transliteration and an on-screen keyboard. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46).
 - [NodeDR POS](https://github.com/Raktim94/nodedr-pos) — Offline-first retail point-of-sale and inventory software for small shops, with barcode checkout, GST invoice fields, returns and customer credit. [Evidence](https://www.nodedr.com/about-us).
 - [PDF Linguist](https://github.com/NitinReddy-A/PDF_Linguist) — Python toolkit for translating digital, scanned and legacy-font PDFs into Indian languages, with Tesseract OCR, paragraph-level layout handling and HarfBuzz-shaped Indic text rendering. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162).
 - [Simple Invoicing](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) — MIT-licensed, browser-based GST invoicing and inventory software with GSTR-1 export (JSON, CSV, PDF), UPI payment QR codes on invoices and Docker self-hosting. Built with FastAPI, React and PostgreSQL. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577).
@@ -28,6 +30,10 @@ Only categories with documented entries appear below. [Research queue](data/cand
 ## Data science
 
 - [dfwatcher](https://github.com/Abineshabee/watcher) — Python decorators that trace row counts, schema changes and null changes across pandas data pipelines. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102).
+
+## Education
+
+- [ExamShortcut](https://github.com/king1484/examshortcut) — MIT-licensed study software for Indian competitive exams, with lessons, timed mocks, quizzes and progress tracking; bundled content is not all MIT-licensed. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/66).
 
 ## Scientific computing
 
