@@ -1,5 +1,26 @@
 [
   {
+    "name": "BhashaSarthi",
+    "category": "Language tools",
+    "url": "https://github.com/theshivam7/BhashaSarthi",
+    "primary_source": "https://github.com/theshivam7/BhashaSarthi",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/14#issuecomment-7760459175",
+    "affiliation_evidence": "Creator Shivam Kumar (@theshivam7) accepted listing in issue #14.",
+    "description": "Source-only React Native app for translation between English and 21 Indian languages (Kashmiri unsupported); requires your own Firebase project, verified only on iOS Simulator, and live translation was not tested.",
+    "verified_on": "2026-12-25",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 5,
+      "stars_observed": 5,
+      "implementation": "Source-only; requires your own Firebase project; verified only on iOS Simulator; live translation not tested.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/14#issuecomment-7760459175"
+    },
+    "sources": [
+      "https://github.com/theshivam7/BhashaSarthi",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/14#issuecomment-7760459175"
+    ]
+  },{
     "name": "Red",
     "category": "Desktop software",
     "url": "https://github.com/keshavbhatt/red",
