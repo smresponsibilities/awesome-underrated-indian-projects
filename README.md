@@ -32,6 +32,10 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [bharatlas](https://bharatlas.com/layers) — Catalogue of Indian geodata layers that can be previewed, checked against their source and licence, and downloaded, with a free API and MCP server. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483).
 
+## Language tools
+
+- [BhashaSarthi](https://github.com/theshivam7/BhashaSarthi) — Source-only React Native app for translation between English and 21 Indian languages (Kashmiri unsupported); requires your own Firebase project, verified only on iOS Simulator, and live translation was not tested. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/14#issuecomment-7760459175).
+
 ## Contribute
 
 Read [contribution guidelines](contributing.md), [inclusion criteria](docs/inclusion-criteria.md) and [research methodology](docs/research-methodology.md).
