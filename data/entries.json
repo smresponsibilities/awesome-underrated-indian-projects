@@ -217,6 +217,29 @@
     ]
   },
   {
+    "name": "Bhasini",
+    "category": "Language tools",
+    "url": "https://github.com/Codegres-com/Bhasini",
+    "primary_source": "https://bhasini.codegres.com/",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46#issuecomment-7773105659",
+    "affiliation_evidence": "Codegres-com accepted listing in issue #46 and confirmed Bhasini grew out of the Indian KannadaNudiEditor/KannadaNudiWeb work.",
+    "description": "Browser-based multilingual Indic typing editor for India's 22 scheduled languages, grown out of KannadaNudiEditor/KannadaNudiWeb.",
+    "verified_on": "2026-12-25",
+    "status": "documented",
+    "metadata": {
+      "license": "No licence file found",
+      "stars_at_admission": 0,
+      "stars_observed": 0,
+      "implementation": "Repository and live-site description inspected; runtime not executed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46#issuecomment-7773105659"
+    },
+    "sources": [
+      "https://bhasini.codegres.com/",
+      "https://github.com/Codegres-com/Bhasini",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/46#issuecomment-7773105659"
+    ]
+  },
+  {
     "name": "ColdGuard",
     "category": "Scientific computing",
     "url": "https://github.com/Santhosh-zeta/ColdGuard",
