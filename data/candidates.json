@@ -1040,5 +1040,11 @@
     "status": "requires-manual-verification",
     "reason": "MIT local procurement-analysis stack for Indian e-procurement exports using React/Flask, anomaly/risk analysis, graph-based contractor links, OpenSanctions cross-reference and optional LLM-to-SQL investigation. README explicitly warns anomalies are not evidence of guilt and identity matches require official verification. Verify creator India affiliation, government-data provenance/terms, model validity/false-positive controls, security/privacy and maintainer permission before admission.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/pun1th01/click-to-source-3d",
+    "status": "under-review",
+    "reason": "Maintainer approved feature and attribution in https://github.com/pun1th01/click-to-source-3d/issues/23; user supplied showcase link. GitHub repository reports MIT license, 3 stars on 2026-12-25, and published npm packages. Attribution requested: Click-to-Source 3D by Punith P (@pun1th01), with repository and https://www.npmjs.com/org/click-to-source-3d links. Before admission: independently establish India affiliation, inspect implementation/release and verify historical star count and directory-owner approval. Do not publish yet.",
+    "checked_on": "2026-12-25"
   }
 ]
