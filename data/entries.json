@@ -117,31 +117,6 @@
     ]
   },
   {
-    "name": "India Business MCP Server",
-    "category": "Developer tools",
-    "url": "https://github.com/denispaul2406/india-business-mcp-server",
-    "primary_source": "https://github.com/denispaul2406/india-business-mcp-server",
-    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290",
-    "affiliation_evidence": "Maintainer @denispaul2406 explicitly approved the listing and requested attribution to the GitHub handle.",
-    "description": "TypeScript MCP server for Indian contractor and business onboarding, with IFSC and PIN-code lookups, GSTIN/PAN structural checks, and local GST/TDS helper tools.",
-    "verified_on": "2026-12-16",
-    "status": "documented",
-    "metadata": {
-      "license": "MIT",
-      "stars_at_admission": 1,
-      "stars_observed": 1,
-      "implementation": "README, package.json and MIT LICENSE inspected; package metadata version 1.0.4. Runtime and financial calculations not independently tested.",
-      "release": "1.0.4 (package.json)",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290",
-      "limitations": "GSTIN/PAN checks validate structure and checksums; they do not query official registries. IFSC/PIN lookups use external APIs. GST/TDS rules are not legal or tax advice and require current official-source review."
-    },
-    "sources": [
-      "https://github.com/denispaul2406/india-business-mcp-server",
-      "https://github.com/denispaul2406/india-business-mcp-server/blob/main/package.json",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290"
-    ]
-  },
-  {
     "name": "NodeDR POS",
     "category": "Productivity",
     "url": "https://github.com/Raktim94/nodedr-pos",
@@ -217,33 +192,6 @@
     ]
   },
   {
-    "name": "ColdGuard",
-    "category": "Scientific computing",
-    "url": "https://github.com/Santhosh-zeta/ColdGuard",
-    "primary_source": "https://github.com/Santhosh-zeta/ColdGuard",
-    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927",
-    "affiliation_evidence": "Maintainer approved the listing, confirmed it is maintained from India for Indian cold-chain conditions, and confirmed the canonical repository.",
-    "description": "MIT-licensed research prototype for modelling vaccine cold-chain temperature excursions in India, combining vaccine-specific potency estimates with uncertainty reporting and offline web, Android and CLI interfaces. Not a certified medical device; partly synthetic validation data, and decisions must remain with official SOPs and qualified cold-chain staff.",
-    "verified_on": "2026-12-20",
-    "status": "documented",
-    "metadata": {
-      "license": "MIT",
-      "stars_at_admission": 4,
-      "stars_observed": 4,
-      "implementation": "README, MIT LICENSE and SECURITY.md inspected; runtime and scientific models not independently validated.",
-      "release": "v0.2.0",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927",
-      "limitations": "Research prototype only: not a certified medical device, part of the validation dataset is synthetic, real published vaccine stability data are incomplete, and it must never replace official SOPs or qualified cold-chain officer judgment. No clinical safety, efficacy or wastage-reduction claim."
-    },
-    "sources": [
-      "https://github.com/Santhosh-zeta/ColdGuard",
-      "https://github.com/Santhosh-zeta/ColdGuard/releases/tag/v0.2.0",
-      "https://github.com/Santhosh-zeta/ColdGuard/blob/main/SECURITY.md",
-      "https://github.com/Santhosh-zeta/ColdGuard/blob/main/LICENSE",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927"
-    ]
-  },
-  {
     "name": "Mindmap",
     "category": "Developer tools",
     "url": "https://github.com/vishal2376/mindmap",
@@ -265,3 +213,5 @@
     ]
   }
 ]
+  
+    
