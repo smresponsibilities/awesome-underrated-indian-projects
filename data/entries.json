@@ -242,5 +242,26 @@
       "https://github.com/Santhosh-zeta/ColdGuard/blob/main/LICENSE",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927"
     ]
+  },
+  {
+    "name": "Mindmap",
+    "category": "Developer tools",
+    "url": "https://github.com/vishal2376/mindmap",
+    "primary_source": "https://github.com/vishal2376/mindmap",
+    "affiliation_source": "https://github.com/vishal2376",
+    "affiliation_evidence": "Creator profile lists India as location.",
+    "description": "Android Studio plugin that generates interactive call-graph visualizations for Kotlin functions.",
+    "verified_on": "2026-12-25",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 42,
+      "stars_observed": 42,
+      "implementation": "Repository README inspected; plugin not executed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/6"
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/6"
+    ]
   }
 ]
