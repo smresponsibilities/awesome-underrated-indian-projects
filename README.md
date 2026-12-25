@@ -8,6 +8,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Developer tools
 
+- [Mindmap](https://github.com/vishal2376/mindmap) — Android Studio plugin that generates interactive call-graph visualizations for Kotlin functions. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/6).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
 ## Productivity
@@ -43,3 +44,4 @@ Read [contribution guidelines](contributing.md), [inclusion criteria](docs/inclu
 ## License
 
 Original directory metadata and editorial descriptions: [CC0-1.0](LICENSE). Linked resources retain their own licenses.
+

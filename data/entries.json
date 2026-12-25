@@ -190,6 +190,27 @@
       "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/blob/main/LICENSE",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577"
     ]
+  },
+  {
+    "name": "Mindmap",
+    "category": "Developer tools",
+    "url": "https://github.com/vishal2376/mindmap",
+    "primary_source": "https://github.com/vishal2376/mindmap",
+    "affiliation_source": "https://github.com/vishal2376",
+    "affiliation_evidence": "Creator profile lists India as location.",
+    "description": "Android Studio plugin that generates interactive call-graph visualizations for Kotlin functions.",
+    "verified_on": "2026-12-25",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 42,
+      "stars_observed": 42,
+      "implementation": "Repository README inspected; plugin not executed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/6"
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/6"
+    ]
   }
 ]
   
