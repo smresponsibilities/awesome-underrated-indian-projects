@@ -8,7 +8,6 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Developer tools
 
-- [India Business MCP Server](https://github.com/denispaul2406/india-business-mcp-server) — TypeScript MCP server for Indian contractor and business onboarding, with IFSC and PIN-code lookups, GSTIN/PAN structural checks, and local GST/TDS helper tools. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/61#issuecomment-7772262290).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
 ## Productivity
@@ -28,10 +27,6 @@ Only categories with documented entries appear below. [Research queue](data/cand
 ## Data science
 
 - [dfwatcher](https://github.com/Abineshabee/watcher) — Python decorators that trace row counts, schema changes and null changes across pandas data pipelines. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102).
-
-## Scientific computing
-
-- [ColdGuard](https://github.com/Santhosh-zeta/ColdGuard) — MIT-licensed research prototype for modelling vaccine cold-chain temperature excursions in India, combining vaccine-specific potency estimates with uncertainty reporting and offline web, Android and CLI interfaces. Not a certified medical device; partly synthetic validation data, and decisions must remain with official SOPs and qualified cold-chain staff. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/40#issuecomment-7783080927).
 
 ## Civic technology
 
