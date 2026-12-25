@@ -217,6 +217,29 @@
     ]
   },
   {
+    "name": "ExamShortcut",
+    "category": "Education",
+    "url": "https://github.com/king1484/examshortcut",
+    "primary_source": "https://examshortcut.in",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/66#issuecomment-7949238798",
+    "affiliation_evidence": "Creator Vinay Singirikonda (@king1484) accepted listing in issue #66 and confirmed he is from India and created ExamShortcut.",
+    "description": "Open-source study platform for Indian competitive exams with lessons, timed mocks, quizzes and progress tracking.",
+    "verified_on": "2026-12-25",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "stars_at_admission": 2,
+      "stars_observed": 2,
+      "implementation": "Repository, MIT licence and live site inspected; runtime not executed.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/66#issuecomment-7949238798"
+    },
+    "sources": [
+      "https://examshortcut.in",
+      "https://github.com/king1484/examshortcut",
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/66#issuecomment-7949238798"
+    ]
+  },
+  {
     "name": "ColdGuard",
     "category": "Scientific computing",
     "url": "https://github.com/Santhosh-zeta/ColdGuard",
