@@ -10,6 +10,8 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
+- [Click-to-Source 3D](https://github.com/pun1th01/click-to-source-3d) by Punith P ([@pun1th01](https://github.com/pun1th01)) — Vite inspector for three.js and React Three Fiber: click a mesh to trace its source code, inspect changing values and edit them. [npm](https://www.npmjs.com/org/click-to-source-3d) · [Maintainer permission](https://github.com/pun1th01/click-to-source-3d/issues/23#issuecomment-7889113089).
+
 ## Productivity
 
 - [NodeDR POS](https://github.com/Raktim94/nodedr-pos) — Offline-first retail point-of-sale and inventory software for small shops, with barcode checkout, GST invoice fields, returns and customer credit. [Evidence](https://www.nodedr.com/about-us).
