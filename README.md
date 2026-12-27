@@ -8,6 +8,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Developer tools
 
+- [gpuicn](https://github.com/karyalabs/gpuicn) — An experimental catalog and CLI that copy editable Rust UI components into GPUI projects. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/73#issuecomment-7863025413).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
 ## Productivity
