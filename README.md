@@ -28,6 +28,10 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [dfwatcher](https://github.com/Abineshabee/watcher) — Python decorators that trace row counts, schema changes and null changes across pandas data pipelines. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102).
 
+## Education
+
+- [ExamShortcut](https://github.com/king1484/examshortcut) — Open-source study platform for Indian competitive exams with lessons, timed mocks, quizzes and progress tracking. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/66#issuecomment-7949238798).
+
 ## Civic technology
 
 - [bharatlas](https://bharatlas.com/layers) — Catalogue of Indian geodata layers that can be previewed, checked against their source and licence, and downloaded, with a free API and MCP server. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483).
