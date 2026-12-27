@@ -8,6 +8,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Developer tools
 
+- [fastglue](https://github.com/zerodha/fastglue) — Go HTTP framework from Zerodha that combines fasthttp routing with pre- and post-handler hooks, form, JSON and XML request decoding, and structured JSON responses. [Evidence](https://github.com/zerodha/fastglue/blob/master/LICENSE).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
 ## Productivity
