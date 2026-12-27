@@ -8,6 +8,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Developer tools
 
+- [Oore](https://github.com/oore-ci/oore) — Self-hosted, Flutter-first mobile CI with repository-defined build pipelines and private build distribution for testers. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/72#issuecomment-7863017926).
 - [Sanderling](https://github.com/priyanshujain/sanderling) — Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail. [Evidence](https://github.com/priyanshujain).
 
 ## Productivity
