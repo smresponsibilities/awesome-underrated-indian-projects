@@ -1,196 +1,210 @@
 [
-  {
-    "name": "Red",
-    "category": "Desktop software",
-    "url": "https://github.com/keshavbhatt/red",
-    "primary_source": "https://github.com/keshavbhatt/red",
-    "affiliation_source": "https://ktechpit.com/USS/public/index.php",
-    "affiliation_evidence": "Developer studio identifies Kotdwara, Uttarakhand, India.",
-    "description": "Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue.",
-    "verified_on": "2026-12-15",
-    "status": "documented",
-    "metadata": {
-      "license": "GPL-3.0",
-      "stars_at_admission": 89,
-      "stars_observed": 89,
-      "implementation": "README and source tree inspected; binary not executed.",
-      "release": "v10.4.2",
-      "release_date": "2026-12-12",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466"
-    },
-    "sources": [
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466",
-      "https://github.com/keshavbhatt/red/releases/tag/v10.4.2"
-    ]
+ {
+  "name": "Red",
+  "category": "Desktop software",
+  "url": "https://github.com/keshavbhatt/red",
+  "primary_source": "https://github.com/keshavbhatt/red",
+  "affiliation_source": "https://ktechpit.com/USS/public/index.php",
+  "affiliation_evidence": "Developer studio identifies Kotdwara, Uttarakhand, India.",
+  "description": "Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue.",
+  "verified_on": "2026-12-15",
+  "status": "documented",
+  "metadata": {
+   "license": "GPL-3.0",
+   "stars_at_admission": 89,
+   "stars_observed": 89,
+   "implementation": "README and source tree inspected; binary not executed.",
+   "release": "v10.4.2",
+   "release_date": "2026-12-12",
+   "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466"
   },
-  {
-    "name": "Cntrl",
-    "category": "Infrastructure",
-    "url": "https://github.com/azaek/cntrl",
-    "primary_source": "https://github.com/azaek/cntrl/blob/main/README.md",
-    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456",
-    "affiliation_evidence": "Creator explicitly confirms being a developer from India.",
-    "description": "Rust agent to monitor and manage your own Linux, macOS and Windows machines from a browser without opening inbound ports.",
-    "verified_on": "2026-12-16",
-    "status": "documented",
-    "metadata": {
-      "license": "MIT",
-      "stars_at_admission": 18,
-      "stars_observed": 18,
-      "implementation": "Source README and Rust agent path inspected; binary not executed.",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456"
-    },
-    "sources": [
-      "https://github.com/azaek/cntrl/blob/main/README.md",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456"
-    ]
+  "sources": [
+   "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466",
+   "https://github.com/keshavbhatt/red/releases/tag/v10.4.2"
+  ]
+ },
+ {
+  "name": "Cntrl",
+  "category": "Infrastructure",
+  "url": "https://github.com/azaek/cntrl",
+  "primary_source": "https://github.com/azaek/cntrl/blob/main/README.md",
+  "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456",
+  "affiliation_evidence": "Creator explicitly confirms being a developer from India.",
+  "description": "Rust agent to monitor and manage your own Linux, macOS and Windows machines from a browser without opening inbound ports.",
+  "verified_on": "2026-12-16",
+  "status": "documented",
+  "metadata": {
+   "license": "MIT",
+   "stars_at_admission": 18,
+   "stars_observed": 18,
+   "implementation": "Source README and Rust agent path inspected; binary not executed.",
+   "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456"
   },
-  {
-    "name": "dfwatcher",
-    "category": "Data science",
-    "url": "https://github.com/Abineshabee/watcher",
-    "primary_source": "https://github.com/Abineshabee/watcher/blob/main/README.md",
-    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102",
-    "affiliation_evidence": "Creator explicitly identifies the project with Indian open-source development.",
-    "description": "Python decorators that trace row counts, schema changes and null changes across pandas data pipelines.",
-    "verified_on": "2026-12-16",
-    "status": "documented",
-    "metadata": {
-      "license": "MIT",
-      "stars_at_admission": 14,
-      "stars_observed": 14,
-      "implementation": "README examples and published package instructions inspected; tests not executed.",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102",
-      "creator_review_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7764371979"
-    },
-    "sources": [
-      "https://github.com/Abineshabee/watcher/blob/main/README.md",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102"
-    ]
+  "sources": [
+   "https://github.com/azaek/cntrl/blob/main/README.md",
+   "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/9#issuecomment-7759098456"
+  ]
+ },
+ {
+  "name": "dfwatcher",
+  "category": "Data science",
+  "url": "https://github.com/Abineshabee/watcher",
+  "primary_source": "https://github.com/Abineshabee/watcher/blob/main/README.md",
+  "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102",
+  "affiliation_evidence": "Creator explicitly identifies the project with Indian open-source development.",
+  "description": "Python decorators that trace row counts, schema changes and null changes across pandas data pipelines.",
+  "verified_on": "2026-12-16",
+  "status": "documented",
+  "metadata": {
+   "license": "MIT",
+   "stars_at_admission": 14,
+   "stars_observed": 14,
+   "implementation": "README examples and published package instructions inspected; tests not executed.",
+   "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102",
+   "creator_review_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7764371979"
   },
-  {
-    "name": "Sanderling",
-    "category": "Developer tools",
-    "url": "https://github.com/priyanshujain/sanderling",
-    "primary_source": "https://github.com/priyanshujain/sanderling/blob/master/README.md",
-    "affiliation_source": "https://github.com/priyanshujain",
-    "affiliation_evidence": "Creator GitHub profile lists Bangalore, India; explicit consent in listing issue.",
-    "description": "Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail.",
-    "verified_on": "2026-12-16",
-    "status": "documented",
-    "metadata": {
-      "license": "Apache-2.0",
-      "stars_at_admission": 20,
-      "stars_observed": 20,
-      "implementation": "README, spec example and documented replay workflow inspected; runtime not executed.",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7#issuecomment-7760271449"
-    },
-    "sources": [
-      "https://github.com/priyanshujain/sanderling/blob/master/README.md",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7#issuecomment-7760271449"
-    ]
+  "sources": [
+   "https://github.com/Abineshabee/watcher/blob/main/README.md",
+   "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102"
+  ]
+ },
+ {
+  "name": "Sanderling",
+  "category": "Developer tools",
+  "url": "https://github.com/priyanshujain/sanderling",
+  "primary_source": "https://github.com/priyanshujain/sanderling/blob/master/README.md",
+  "affiliation_source": "https://github.com/priyanshujain",
+  "affiliation_evidence": "Creator GitHub profile lists Bangalore, India; explicit consent in listing issue.",
+  "description": "Alpha property-based app explorer for Android, iOS and web that records replayable traces when invariants fail.",
+  "verified_on": "2026-12-16",
+  "status": "documented",
+  "metadata": {
+   "license": "Apache-2.0",
+   "stars_at_admission": 20,
+   "stars_observed": 20,
+   "implementation": "README, spec example and documented replay workflow inspected; runtime not executed.",
+   "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7#issuecomment-7760271449"
   },
-  {
-    "name": "PDF Linguist",
-    "category": "Productivity",
-    "url": "https://github.com/NitinReddy-A/PDF_Linguist",
-    "primary_source": "https://github.com/NitinReddy-A/PDF_Linguist",
-    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162",
-    "affiliation_evidence": "Maintainer confirms being the maintainer and based in Bengaluru, India.",
-    "description": "Python toolkit for translating digital, scanned and legacy-font PDFs into Indian languages, with Tesseract OCR, paragraph-level layout handling and HarfBuzz-shaped Indic text rendering.",
-    "verified_on": "2026-12-16",
-    "status": "documented",
-    "metadata": {
-      "license": "MIT",
-      "stars_at_admission": 8,
-      "stars_observed": 8,
-      "implementation": "README, pyproject.toml and tests/CI documentation inspected; runtime not executed. Source manifest version 2.0.0; no GitHub release. GitHub API license metadata is NOASSERTION; repository LICENSE file itself contains the MIT licence.",
-      "release": "2.0.0 (pyproject.toml)",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162",
-      "limitations": "Google Translate mode sends document text to an external service. Offline IndicTrans2 needs separate model downloads and its own model/data licence review. OCR and layout fidelity have not been independently benchmarked on representative documents."
-    },
-    "sources": [
-      "https://github.com/NitinReddy-A/PDF_Linguist",
-      "https://github.com/NitinReddy-A/PDF_Linguist/blob/main/pyproject.toml",
-      "https://github.com/NitinReddy-A/PDF_Linguist/blob/main/tests",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162"
-    ]
+  "sources": [
+   "https://github.com/priyanshujain/sanderling/blob/master/README.md",
+   "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/7#issuecomment-7760271449"
+  ]
+ },
+ {
+  "name": "PDF Linguist",
+  "category": "Productivity",
+  "url": "https://github.com/NitinReddy-A/PDF_Linguist",
+  "primary_source": "https://github.com/NitinReddy-A/PDF_Linguist",
+  "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162",
+  "affiliation_evidence": "Maintainer confirms being the maintainer and based in Bengaluru, India.",
+  "description": "Python toolkit for translating digital, scanned and legacy-font PDFs into Indian languages, with Tesseract OCR, paragraph-level layout handling and HarfBuzz-shaped Indic text rendering.",
+  "verified_on": "2026-12-16",
+  "status": "documented",
+  "metadata": {
+   "license": "MIT",
+   "stars_at_admission": 8,
+   "stars_observed": 8,
+   "implementation": "README, pyproject.toml and tests/CI documentation inspected; runtime not executed. Source manifest version 2.0.0; no GitHub release. GitHub API license metadata is NOASSERTION; repository LICENSE file itself contains the MIT licence.",
+   "release": "2.0.0 (pyproject.toml)",
+   "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162",
+   "limitations": "Google Translate mode sends document text to an external service. Offline IndicTrans2 needs separate model downloads and its own model/data licence review. OCR and layout fidelity have not been independently benchmarked on representative documents."
   },
-  {
-    "name": "NodeDR POS",
-    "category": "Productivity",
-    "url": "https://github.com/Raktim94/nodedr-pos",
-    "primary_source": "https://github.com/Raktim94/nodedr-pos/blob/master/README.md",
-    "affiliation_source": "https://www.nodedr.com/about-us",
-    "affiliation_evidence": "Official publisher identifies its co-founder Raktim Ranjit and registered office in West Bengal, India; repository README links his official portfolio.",
-    "description": "Offline-first retail point-of-sale and inventory software for small shops, with barcode checkout, GST invoice fields, returns and customer credit.",
-    "verified_on": "2026-12-18",
-    "status": "documented",
-    "metadata": {
-      "license": "AGPL-3.0",
-      "stars_at_admission": 45,
-      "stars_observed": 45,
-      "implementation": "README and LICENSE inspected; Docker and Microsoft Store distribution documented, not installed.",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955",
-      "limitations": "Tax calculations, security, backups, payment workflows and hardware compatibility have not been independently tested. Not a tax-compliance certification."
-    },
-    "sources": [
-      "https://github.com/Raktim94/nodedr-pos/blob/master/README.md",
-      "https://github.com/Raktim94/nodedr-pos/blob/master/LICENSE",
-      "https://www.nodedr.com/about-us",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955"
-    ]
+  "sources": [
+   "https://github.com/NitinReddy-A/PDF_Linguist",
+   "https://github.com/NitinReddy-A/PDF_Linguist/blob/main/pyproject.toml",
+   "https://github.com/NitinReddy-A/PDF_Linguist/blob/main/tests",
+   "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/31#issuecomment-7771804162"
+  ]
+ },
+ {
+  "name": "NodeDR POS",
+  "category": "Productivity",
+  "url": "https://github.com/Raktim94/nodedr-pos",
+  "primary_source": "https://github.com/Raktim94/nodedr-pos/blob/master/README.md",
+  "affiliation_source": "https://www.nodedr.com/about-us",
+  "affiliation_evidence": "Official publisher identifies its co-founder Raktim Ranjit and registered office in West Bengal, India; repository README links his official portfolio.",
+  "description": "Offline-first retail point-of-sale and inventory software for small shops, with barcode checkout, GST invoice fields, returns and customer credit.",
+  "verified_on": "2026-12-18",
+  "status": "documented",
+  "metadata": {
+   "license": "AGPL-3.0",
+   "stars_at_admission": 45,
+   "stars_observed": 45,
+   "implementation": "README and LICENSE inspected; Docker and Microsoft Store distribution documented, not installed.",
+   "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955",
+   "limitations": "Tax calculations, security, backups, payment workflows and hardware compatibility have not been independently tested. Not a tax-compliance certification."
   },
-  {
-    "name": "bharatlas",
-    "category": "Civic technology",
-    "url": "https://bharatlas.com/layers",
-    "primary_source": "https://github.com/urbanmorph/geodata",
-    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483",
-    "affiliation_evidence": "Maintainer approved the listing and confirmed each layer shows its source and licence; project is India's open geo data catalogue by Urban Morph.",
-    "description": "Catalogue of Indian geodata layers that can be previewed, checked against their source and licence, and downloaded, with a free API and MCP server.",
-    "verified_on": "2026-12-20",
-    "status": "documented",
-    "metadata": {
-      "license": "MIT",
-      "stars_at_admission": 47,
-      "stars_observed": 47,
-      "implementation": "README and MIT LICENSE inspected; live catalogue, API and MCP server documented, not independently tested.",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483",
-      "limitations": "Code is MIT-licensed; each dataset retains its own source terms and licence, shown on its layer page."
-    },
-    "sources": [
-      "https://bharatlas.com/layers",
-      "https://github.com/urbanmorph/geodata",
-      "https://github.com/urbanmorph/geodata/blob/main/LICENSE",
-      "https://bharatlas.com/mcp",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483"
-    ]
+  "sources": [
+   "https://github.com/Raktim94/nodedr-pos/blob/master/README.md",
+   "https://github.com/Raktim94/nodedr-pos/blob/master/LICENSE",
+   "https://www.nodedr.com/about-us",
+   "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/49#issuecomment-7774397955"
+  ]
+ },
+ {
+  "name": "bharatlas",
+  "category": "Civic technology",
+  "url": "https://bharatlas.com/layers",
+  "primary_source": "https://github.com/urbanmorph/geodata",
+  "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483",
+  "affiliation_evidence": "Maintainer approved the listing and confirmed each layer shows its source and licence; project is India's open geo data catalogue by Urban Morph.",
+  "description": "Catalogue of Indian geodata layers that can be previewed, checked against their source and licence, and downloaded, with a free API and MCP server.",
+  "verified_on": "2026-12-20",
+  "status": "documented",
+  "metadata": {
+   "license": "MIT",
+   "stars_at_admission": 47,
+   "stars_observed": 47,
+   "implementation": "README and MIT LICENSE inspected; live catalogue, API and MCP server documented, not independently tested.",
+   "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483",
+   "limitations": "Code is MIT-licensed; each dataset retains its own source terms and licence, shown on its layer page."
   },
-  {
-    "name": "Simple Invoicing",
-    "category": "Productivity",
-    "url": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
-    "primary_source": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
-    "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577",
-    "affiliation_evidence": "Maintainer approved the listing and confirmed the app is built for Indian small businesses.",
-    "description": "MIT-licensed, browser-based GST invoicing and inventory software with GSTR-1 export (JSON, CSV, PDF), UPI payment QR codes on invoices and Docker self-hosting. Built with FastAPI, React and PostgreSQL.",
-    "verified_on": "2026-12-20",
-    "status": "documented",
-    "metadata": {
-      "license": "MIT",
-      "stars_at_admission": 63,
-      "stars_observed": 63,
-      "implementation": "README and MIT LICENSE inspected; tax exports and hosted service not independently tested.",
-      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577",
-      "limitations": "Exports the GSTR-1 file but does not file the return, and does not process payments itself."
-    },
-    "sources": [
-      "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
-      "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/blob/main/LICENSE",
-      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577"
-    ]
+  "sources": [
+   "https://bharatlas.com/layers",
+   "https://github.com/urbanmorph/geodata",
+   "https://github.com/urbanmorph/geodata/blob/main/LICENSE",
+   "https://bharatlas.com/mcp",
+   "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/106#issuecomment-7867147483"
+  ]
+ },
+ {
+  "name": "Simple Invoicing",
+  "category": "Productivity",
+  "url": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
+  "primary_source": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
+  "affiliation_source": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577",
+  "affiliation_evidence": "Maintainer approved the listing and confirmed the app is built for Indian small businesses.",
+  "description": "MIT-licensed, browser-based GST invoicing and inventory software with GSTR-1 export (JSON, CSV, PDF), UPI payment QR codes on invoices and Docker self-hosting. Built with FastAPI, React and PostgreSQL.",
+  "verified_on": "2026-12-20",
+  "status": "documented",
+  "metadata": {
+   "license": "MIT",
+   "stars_at_admission": 63,
+   "stars_observed": 63,
+   "implementation": "README and MIT LICENSE inspected; tax exports and hosted service not independently tested.",
+   "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577",
+   "limitations": "Exports the GSTR-1 file but does not file the return, and does not process payments itself."
+  },
+  "sources": [
+   "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software",
+   "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/blob/main/LICENSE",
+   "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577"
+  ]
+ },
+ {
+  "name": "BloodKit",
+  "category": "Developer tools",
+  "url": "https://github.com/z99wE/BloodKit",
+  "primary_source": "https://github.com/z99wE/BloodKit/blob/main/README.md",
+  "affiliation_source": "https://github.com/z99wE",
+  "affiliation_evidence": "Creator profile @z99wE; project listed via contributor submission (under-100-stars welcome per contributing).",
+  "description": "Zero-dependency CLI and GitHub Action that packages Blood-language code as WebAssembly npm modules with generated JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).",
+  "verified_on": "2026-12-27",
+  "status": "documented",
+  "metadata": {
+   "license": "MIT",
+   "stars": 0,
+   "language": "TypeScript"
   }
+ }
 ]
-  
-    
