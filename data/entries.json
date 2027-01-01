@@ -190,7 +190,33 @@
       "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/blob/main/LICENSE",
       "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/23#issuecomment-7774924577"
     ]
+  },
+  {
+    "name": "Tara",
+    "category": "Mobile applications",
+    "url": "https://github.com/akhileshchandaluri/Tara",
+    "primary_source": "https://github.com/akhileshchandaluri/Tara",
+    "affiliation_source": "https://github.com/akhileshchandaluri/Tara/blob/main/README.md#made-by",
+    "affiliation_evidence": "Akhilesh Chandaluri identifies himself as the maker in the directory submission; the project README states it was made in India.",
+    "description": "Android voice navigator by Akhilesh Chandaluri. Its on-device speech recognizer handles Indian names; guide mode points to an app control and waits for the user to tap. Optional cloud assistance can use request and screen text.",
+    "verified_on": "2027-01-02",
+    "status": "documented",
+    "metadata": {
+      "license": "Apache-2.0",
+      "stars_at_admission": 19,
+      "stars_observed": 19,
+      "implementation": "Inspected the Android speech input implementation, Kotlin guide-mode tests and Android permission declarations. Upstream published a v0.10.8 APK; it was not run for this review.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/122",
+      "limitations": "Android accessibility and microphone access are sensitive. The maintainer reports that recent versions were tested only on an emulator. This review does not certify privacy, payment safeguards or device compatibility. The bundled speech model has separate licence terms; see NOTICE."
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/122",
+      "https://github.com/akhileshchandaluri/Tara/releases/tag/v0.10.8",
+      "https://github.com/akhileshchandaluri/Tara/blob/main/engine/src/test/kotlin/dev/tara/engine/GuideTest.kt",
+      "https://github.com/akhileshchandaluri/Tara/blob/main/app/src/main/kotlin/dev/tara/app/phone/Ears.kt",
+      "https://github.com/akhileshchandaluri/Tara/blob/main/app/src/main/AndroidManifest.xml",
+      "https://github.com/akhileshchandaluri/Tara/blob/main/LICENSE",
+      "https://github.com/akhileshchandaluri/Tara/blob/main/NOTICE"
+    ]
   }
 ]
-  
-    
