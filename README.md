@@ -24,6 +24,10 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
 
+## Mobile applications
+
+- [Tara](https://github.com/akhileshchandaluri/Tara) — Android voice navigator by Akhilesh Chandaluri. Its on-device speech recognizer handles Indian names; guide mode points to an app control and waits for the user to tap. Optional cloud assistance can use request and screen text. [Evidence](https://github.com/akhileshchandaluri/Tara/blob/main/README.md#made-by).
+
 ## Data science
 
 - [dfwatcher](https://github.com/Abineshabee/watcher) — Python decorators that trace row counts, schema changes and null changes across pandas data pipelines. [Evidence](https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/8#issuecomment-7759449102).
